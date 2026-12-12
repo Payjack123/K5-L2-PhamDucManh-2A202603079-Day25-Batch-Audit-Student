@@ -122,3 +122,10 @@ Hiện đo trên bản xuất CVAT của lo1, lo2, lo3, lo4, lo6; các lô chưa
 Đã xem sáu mẫu; xóa bốn E6 pp207/364 (Cyclist), pp634 (Pedestrian) và pp316 (Car), đều bao cây hoặc dải phân cách. Đối chứng Car pp851 có vật thật nhưng bị xe khác che, đã bật occluded=true. Mẫu pp234 bị hàng cây che, chưa đủ tách box ma với vật khuất/lệch tâm nên giữ nguyên. Không xoay Cyclist cả class từ hướng xe Car và không sửa độ cao của box ma. Toàn bộ hình học các box giữ lại không đổi; bản xuất còn 178 box.
 
 Hiện đo trên bản xuất CVAT của lo1, lo2, lo3, lo4, lo5, lo6; các lô chưa xuất dùng prelabel.json gốc. Sau đo có 979 box trong 50 m, 1072 dòng cờ trên 826 box khác nhau. Nhật ký có 40 lượt kiểm mới (lo1=7, lo2=5, lo3=6, lo4=6, lo5=6, lo6=10); lượt cũ ba frame đầu lo1 vẫn chưa rõ. Không dùng tổng này để khẳng định đã tuân thủ ngân sách 40. Các lô/mục còn chờ: không còn lô chưa có mẫu T4; còn các trường hợp chưa rõ; QC cuối chưa làm.
+
+
+## Tiến độ QC T6
+
+T6 đã xem đủ 60 mẫu theo seed SOLO trên các tệp lo1–lo6_fixed.json không đổi: 51 dòng chấm được, 9 dòng chưa rõ. Trong phần đã chấm có 8 OK, 30 lỗi chinh và 13 lỗi nhe; chưa ghi lỗi nang nhưng không suy ra chín mẫu chưa rõ không có lỗi nặng. Các dòng chưa rõ giữ code/level trống, không tự tính OK. Chưa có đủ 60 kết luận hoặc phán quyết cuối; xem qc_status.md và qc_pending.md. Lượt T6 tách riêng, không cộng vào 40 lượt T4 mới đã ghi; lượt T4 cũ lo1 vẫn chưa rõ.
+
+Mẫu rút lại bằng cùng seed và cùng nguồn khớp đủ 60 định danh/hash. qc_sample.py summary chỉ tính 51 dòng có mã hợp lệ và bỏ chín dòng chưa chấm. Không dùng điều đó để báo đủ 60 QC hoặc khóa bài.

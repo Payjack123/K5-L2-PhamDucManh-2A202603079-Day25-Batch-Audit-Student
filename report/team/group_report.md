@@ -1,6 +1,6 @@
 # Báo cáo Day 25 · SOLO
 
-Mã vai P1 · hình thức cá nhân, phụ trách cả sáu lô. Phân công và thông tin thành viên ở [TEAM.md](../../TEAM.md). Đây là bản dự thảo tại mốc đã đo và xuất nhãn lo1/lo4/lo6; còn các mục kiểm trực quan, ngân sách và QC chưa hoàn tất.
+Mã vai P1 · hình thức cá nhân, phụ trách cả sáu lô. Phân công và thông tin thành viên ở [TEAM.md](../../TEAM.md). Đây là bản dự thảo sau kiểm T4 đủ sáu lô và lượt xem 60 mẫu QC; còn chín kết luận QC, lịch sử ngân sách và mốc Day24 v1 chưa hoàn tất.
 
 ## 1. Mục tiêu và cách làm
 
@@ -14,19 +14,19 @@ Tôi dùng thống kê theo class, khoảng cách và lô để chọn mẫu có
 | T2 | Kế hoạch, giả thuyết, ngân sách 40 lượt; đã push | Đối chiếu lượt đã thực sự dùng |
 | T3 | 1060 box trong 50 m; 1228 dòng cờ trên 900 box; 11 kiểm tra đạt | Xác nhận cảnh báo bằng mẫu T4 |
 | T4 | Đã kiểm theo kế hoạch lo1, lo2, lo3, lo4, lo5, lo6; nhật ký mới 40 lượt, giữ các sửa có bằng chứng | Lượt cũ lo1, các mẫu chưa rõ và QC cuối |
-| T5 | Báo cáo số liệu và 7 phiếu lỗi | Bằng chứng và mức lỗi cuối cho các nghi vấn |
-| T6 | Chưa rút/kiểm mẫu QC cuối | Ít nhất 60 box, ít nhất 8 mỗi lô; quyết định và diagnosis.json |
+| T5 | Báo cáo số liệu và 8 phiếu lỗi | Bằng chứng và mức lỗi cuối cho các nghi vấn |
+| T6 | Đã xem 60 mẫu, chấm 51: 8 OK, 30 chinh, 13 nhe | 9 mẫu chưa rõ; phán quyết và diagnosis.json chưa chốt |
 
 ## 3. Sáu lô sau phần sửa đã lưu
 
 | Lô | Chẩn đoán ban đầu | Phép sửa đã giữ | Đo lại | QC / quyết định |
 | --- | --- | --- | --- | --- |
-| lo1 | Nghi L-XY trên Cyclist | Giữ ba frame đầu sau chuẩn hóa; phần còn lại xóa 3 E6, sửa riêng y pp732 và occluded pp823 | 150 box; vẫn có ứng viên L-XY | Chưa hoàn tất |
-| lo2 | Chưa xác nhận lỗi cả class | Sửa 1 class, 3 che khuất; xóa 0 box | 145 box; chưa có phán quyết QC | Chưa hoàn tất |
-| lo3 | Chưa xác nhận lỗi cả class | Xóa 2 E6; giữ hình học và các trường hợp chưa rõ | 181 box; chưa có phán quyết QC | Chưa hoàn tất |
-| lo4 | Kích thước Car nhỏ, sát ngưỡng 15% | Xóa 2 E6; không giữ thử tăng kích thước 130 box | Còn 168 box; hình học các box giữ lại không đổi | Chưa hoàn tất |
-| lo5 | Chưa xác nhận lỗi cả class | Xóa 4 E6; bật occluded pp851; không xoay cả class | 178 box; chưa có phán quyết QC | Chưa hoàn tất |
-| lo6 | Nghi L-Z trên Car/Cyclist | Giữ dz=-0,45 cho 118 Car và 1 Cyclist; xóa 3 E6; hoàn tác dịch cả class Cyclist | Car không còn đạt ngưỡng L-Z; Cyclist còn cảnh báo | Chưa hoàn tất |
+| lo1 | Nghi L-XY trên Cyclist | Giữ ba frame đầu sau chuẩn hóa; phần còn lại xóa 3 E6, sửa riêng y pp732 và occluded pp823 | 150 box; vẫn có ứng viên L-XY | 7/10 đã chấm; 3 chưa rõ |
+| lo2 | Chưa xác nhận lỗi cả class | Sửa 1 class, 3 che khuất; xóa 0 box | 145 box; chưa có phán quyết QC | 8/9 đã chấm; 1 chưa rõ |
+| lo3 | Chưa xác nhận lỗi cả class | Xóa 2 E6; giữ hình học và các trường hợp chưa rõ | 181 box; chưa có phán quyết QC | 9/10 đã chấm; 1 chưa rõ |
+| lo4 | Kích thước Car nhỏ, sát ngưỡng 15% | Xóa 2 E6; không giữ thử tăng kích thước 130 box | Còn 168 box; hình học các box giữ lại không đổi | 9/11 đã chấm; 2 chưa rõ |
+| lo5 | Chưa xác nhận lỗi cả class | Xóa 4 E6; bật occluded pp851; không xoay cả class | 178 box; chưa có phán quyết QC | 9/10 đã chấm; 1 chưa rõ |
+| lo6 | Nghi L-Z trên Car/Cyclist | Giữ dz=-0,45 cho 118 Car và 1 Cyclist; xóa 3 E6; hoàn tác dịch cả class Cyclist | Car không còn đạt ngưỡng L-Z; Cyclist còn cảnh báo | 9/10 đã chấm; 1 chưa rõ |
 
 ## 4. Sửa và kiểm chứng
 
@@ -38,12 +38,9 @@ Sau khi dùng các bản xuất hiện tại, còn 979 box trong 50 m, 1072 dòn
 
 ## 5. Giới hạn và phần cần hoàn tất
 
-Hiện đo trên bản xuất CVAT của lo1, lo2, lo3, lo4, lo6; các lô chưa xuất dùng prelabel.json gốc. Sau đo có 983 box trong 50 m, 1077 dòng cờ trên 830 box khác nhau. Nhật ký có 34 lượt kiểm mới (lo1=7, lo2=5, lo3=6, lo4=6, lo6=10); lượt cũ ba frame đầu lo1 vẫn chưa rõ. Không dùng tổng này để khẳng định đã tuân thủ ngân sách 40. Các lô/mục còn chờ: lo5; QC cuối chưa làm. Làm cá nhân nên chưa có kiểm tra độc lập giữa ba người.
+T6 đã xem đủ 60 mẫu theo seed SOLO trên các tệp lo1–lo6_fixed.json không đổi: 51 dòng chấm được, 9 dòng chưa rõ. Trong phần đã chấm có 8 OK, 30 lỗi chinh và 13 lỗi nhe; chưa ghi lỗi nang nhưng không suy ra chín mẫu chưa rõ không có lỗi nặng. Các dòng chưa rõ giữ code/level trống, không tự tính OK. Chưa có đủ 60 kết luận hoặc phán quyết cuối; xem qc_status.md và qc_pending.md. Lượt T6 tách riêng, không cộng vào 40 lượt T4 mới đã ghi; lượt T4 cũ lo1 vẫn chưa rõ.
 
-Kết quả sau phản biện và điều bỏ sót sẽ được bổ sung sau lượt kiểm thực tế; hiện chưa có phản biện để ghi thành kết luận.
-
-Nguồn: [báo cáo lỗi](../../ket-qua/model_defect_report.md), [ghi chú script](../../ket-qua/script_note.md), [nhật ký sửa](../../ket-qua/fix_log.csv), [phiếu lỗi](../../ket-qua/tickets/). Bài nộp chỉ dùng văn bản và số liệu nhãn.
-
+Mốc Day24 v1 được chỉ định và lý do/lượt mở cũ ở lo1 vẫn chưa đối chiếu xong. Làm cá nhân nên chưa có kiểm tra độc lập giữa ba người. Chưa có đáp án Coach hoặc phiên phản biện để ghi thành kết luận. Nguồn: [QC](../../ket-qua/qc.csv), [mẫu chưa rõ](../../ket-qua/qc_pending.md), [báo cáo lỗi](../../ket-qua/model_defect_report.md) và [nhật ký sửa](../../ket-qua/fix_log.csv).
 
 ## 6. Kiểm sau sửa lo6
 
@@ -75,3 +72,9 @@ Hiện đo trên bản xuất CVAT của lo1, lo2, lo3, lo4, lo6; các lô chưa
 Đã xem sáu mẫu; xóa bốn E6 pp207/364 (Cyclist), pp634 (Pedestrian) và pp316 (Car), đều bao cây hoặc dải phân cách. Đối chứng Car pp851 có vật thật nhưng bị xe khác che, đã bật occluded=true. Mẫu pp234 bị hàng cây che, chưa đủ tách box ma với vật khuất/lệch tâm nên giữ nguyên. Không xoay Cyclist cả class từ hướng xe Car và không sửa độ cao của box ma. Toàn bộ hình học các box giữ lại không đổi; bản xuất còn 178 box.
 
 Hiện đo trên bản xuất CVAT của lo1, lo2, lo3, lo4, lo5, lo6; các lô chưa xuất dùng prelabel.json gốc. Sau đo có 979 box trong 50 m, 1072 dòng cờ trên 826 box khác nhau. Nhật ký có 40 lượt kiểm mới (lo1=7, lo2=5, lo3=6, lo4=6, lo5=6, lo6=10); lượt cũ ba frame đầu lo1 vẫn chưa rõ. Không dùng tổng này để khẳng định đã tuân thủ ngân sách 40. Các lô/mục còn chờ: không còn lô chưa có mẫu T4; còn các trường hợp chưa rõ; QC cuối chưa làm.
+
+## Tiến độ QC T6
+
+T6 đã xem đủ 60 mẫu theo seed SOLO trên các tệp lo1–lo6_fixed.json không đổi: 51 dòng chấm được, 9 dòng chưa rõ. Trong phần đã chấm có 8 OK, 30 lỗi chinh và 13 lỗi nhe; chưa ghi lỗi nang nhưng không suy ra chín mẫu chưa rõ không có lỗi nặng. Các dòng chưa rõ giữ code/level trống, không tự tính OK. Chưa có đủ 60 kết luận hoặc phán quyết cuối; xem qc_status.md và qc_pending.md. Lượt T6 tách riêng, không cộng vào 40 lượt T4 mới đã ghi; lượt T4 cũ lo1 vẫn chưa rõ.
+
+Các mục kiểm và sửa trước đó là lịch sử của từng phiên. Chưa thêm kết quả phản biện, đáp án Coach hoặc phán quyết cuối khi chưa có dữ liệu thực tế.

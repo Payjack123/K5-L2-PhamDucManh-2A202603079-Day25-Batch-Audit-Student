@@ -56,13 +56,13 @@ Tổng số dòng theo mã trên đầu vào: E1=32, E2=400, E3=66, E6=50, E7=68
 
 Các thao tác từng box ở T1 và ba frame đầu lo1 khác với giả thuyết lỗi lặp cả class trong T3. Một lỗi lẻ hoặc một cảnh báo script chưa đủ để kết luận lỗi cả lô.
 
-## 5. Kết quả đo lại và phần chưa kiểm
+## 5. Kết quả đo lại và tiến độ kiểm
 
-Sau khi dùng các bản xuất hiện tại, còn 979 box trong 50 m, 1072 dòng cảnh báo trên 826 box. Lo1 còn ứng viên L-XY và lo6 còn L-Z; giảm cờ không chứng minh chất lượng tăng. Không xóa hay dịch thêm box để làm hết cờ.
+Nguồn hiện tại là sáu tệp lo1–lo6_fixed.json xuất từ CVAT, tổng 1.011 box, trong đó 979 box trong 50 m. Có 1.072 dòng cảnh báo trên 826 box khác nhau; còn ứng viên L-XY lo1 và L-Z Cyclist lo6. Giảm cờ không chứng minh chất lượng tăng; không xóa/dịch thêm box để làm hết cờ.
 
-Nguồn đo lại: batch_report_sau_sua.json; Hiện đo trên bản xuất CVAT của lo1, lo2, lo4, lo6; các lô chưa xuất dùng prelabel.json gốc. Sau đo có 985 box trong 50 m, 1078 dòng cờ trên 831 box khác nhau. Nhật ký có 28 lượt kiểm mới (lo1=7, lo2=5, lo4=6, lo6=10); lượt cũ ba frame đầu lo1 vẫn chưa rõ. Không dùng tổng này để khẳng định đã tuân thủ ngân sách 40. Các lô/mục còn chờ: lo3, lo5; QC cuối chưa làm.
+Nhật ký T4 ghi 40 lượt mới: lo1=7, lo2=5, lo3=6, lo4=6, lo5=6, lo6=10. Lượt cũ ở ba frame đầu lo1 chưa xác định nên tổng thực tế chưa rõ. Cả sáu lô đã có mẫu T4; các mẫu chưa đủ bằng chứng được nêu rõ trong nhật ký, không tự ghi OK.
 
-Hiện đo trên bản xuất CVAT của lo1, lo2, lo3, lo4, lo6; các lô chưa xuất dùng prelabel.json gốc. Sau đo có 983 box trong 50 m, 1077 dòng cờ trên 830 box khác nhau. Nhật ký có 34 lượt kiểm mới (lo1=7, lo2=5, lo3=6, lo4=6, lo6=10); lượt cũ ba frame đầu lo1 vẫn chưa rõ. Không dùng tổng này để khẳng định đã tuân thủ ngân sách 40. Các lô/mục còn chờ: lo5; QC cuối chưa làm.
+T6 đã xem đủ 60 mẫu theo seed SOLO trên các tệp lo1–lo6_fixed.json không đổi: 51 dòng chấm được, 9 dòng chưa rõ. Trong phần đã chấm có 8 OK, 30 lỗi chinh và 13 lỗi nhe; chưa ghi lỗi nang nhưng không suy ra chín mẫu chưa rõ không có lỗi nặng. Các dòng chưa rõ giữ code/level trống, không tự tính OK. Chưa có đủ 60 kết luận hoặc phán quyết cuối; xem qc_status.md và qc_pending.md. Lượt T6 tách riêng, không cộng vào 40 lượt T4 mới đã ghi; lượt T4 cũ lo1 vẫn chưa rõ.
 
 ## 6. Phương pháp và kiểm chứng
 
@@ -123,3 +123,10 @@ Hiện đo trên bản xuất CVAT của lo1, lo2, lo3, lo4, lo6; các lô chưa
 Đã xem sáu mẫu; xóa bốn E6 pp207/364 (Cyclist), pp634 (Pedestrian) và pp316 (Car), đều bao cây hoặc dải phân cách. Đối chứng Car pp851 có vật thật nhưng bị xe khác che, đã bật occluded=true. Mẫu pp234 bị hàng cây che, chưa đủ tách box ma với vật khuất/lệch tâm nên giữ nguyên. Không xoay Cyclist cả class từ hướng xe Car và không sửa độ cao của box ma. Toàn bộ hình học các box giữ lại không đổi; bản xuất còn 178 box. Bản xuất lo5_fixed.json có 178 box.
 
 Hiện đo trên bản xuất CVAT của lo1, lo2, lo3, lo4, lo5, lo6; các lô chưa xuất dùng prelabel.json gốc. Sau đo có 979 box trong 50 m, 1072 dòng cờ trên 826 box khác nhau. Nhật ký có 40 lượt kiểm mới (lo1=7, lo2=5, lo3=6, lo4=6, lo5=6, lo6=10); lượt cũ ba frame đầu lo1 vẫn chưa rõ. Không dùng tổng này để khẳng định đã tuân thủ ngân sách 40. Các lô/mục còn chờ: không còn lô chưa có mẫu T4; còn các trường hợp chưa rõ; QC cuối chưa làm.
+
+
+## Tiến độ QC T6
+
+T6 đã xem đủ 60 mẫu theo seed SOLO trên các tệp lo1–lo6_fixed.json không đổi: 51 dòng chấm được, 9 dòng chưa rõ. Trong phần đã chấm có 8 OK, 30 lỗi chinh và 13 lỗi nhe; chưa ghi lỗi nang nhưng không suy ra chín mẫu chưa rõ không có lỗi nặng. Các dòng chưa rõ giữ code/level trống, không tự tính OK. Chưa có đủ 60 kết luận hoặc phán quyết cuối; xem qc_status.md và qc_pending.md. Lượt T6 tách riêng, không cộng vào 40 lượt T4 mới đã ghi; lượt T4 cũ lo1 vẫn chưa rõ.
+
+Các mục phiên sửa ở trên ghi kết quả tại từng thời điểm trước QC. QC phát hiện thêm lỗi còn trong bản đóng băng; không coi những lỗi này đã được sửa hoặc xóa. Hai trường hợp gán Car lên thân Bus và Cyclist lên SUV cần đo hộp đúng vật, không thể chỉ thay class với kích thước cũ. E3 ghi theo Bảng 4.3 được nêu rõ trong từng dòng, không tự coi là phép giãn chung đã xác nhận.
