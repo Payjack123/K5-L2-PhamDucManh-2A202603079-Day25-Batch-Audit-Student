@@ -115,3 +115,10 @@ Hiện đo trên bản xuất CVAT của lo1, lo2, lo4, lo6; các lô chưa xu�
 Đã xem sáu mẫu, xóa Pedestrian pp735/s01f33 bao trụ/thiết bị cổng và Cyclist pp882/s01f33 bao cây/bụi. pp882 chỉ có Cam05 có hình chiếu trong ảnh; không ghi thành xác nhận hai camera. Car pp723 có vật thật và footprint phù hợp; đối chứng pp224, hướng Cyclist pp787 và tình trạng người đi/xe đỗ pp802 còn chưa đủ rõ, giữ nguyên. Không thay bất kỳ hình học hoặc thuộc tính nào của 181 box còn lại, không xoay cả class từ hướng Car lân cận.
 
 Hiện đo trên bản xuất CVAT của lo1, lo2, lo3, lo4, lo6; các lô chưa xuất dùng prelabel.json gốc. Sau đo có 983 box trong 50 m, 1077 dòng cờ trên 830 box khác nhau. Nhật ký có 34 lượt kiểm mới (lo1=7, lo2=5, lo3=6, lo4=6, lo6=10); lượt cũ ba frame đầu lo1 vẫn chưa rõ. Không dùng tổng này để khẳng định đã tuân thủ ngân sách 40. Các lô/mục còn chờ: lo5; QC cuối chưa làm.
+
+
+## Kiểm và lưu lo5
+
+Đã xem sáu mẫu; xóa bốn E6 pp207/364 (Cyclist), pp634 (Pedestrian) và pp316 (Car), đều bao cây hoặc dải phân cách. Đối chứng Car pp851 có vật thật nhưng bị xe khác che, đã bật occluded=true. Mẫu pp234 bị hàng cây che, chưa đủ tách box ma với vật khuất/lệch tâm nên giữ nguyên. Không xoay Cyclist cả class từ hướng xe Car và không sửa độ cao của box ma. Toàn bộ hình học các box giữ lại không đổi; bản xuất còn 178 box.
+
+Hiện đo trên bản xuất CVAT của lo1, lo2, lo3, lo4, lo5, lo6; các lô chưa xuất dùng prelabel.json gốc. Sau đo có 979 box trong 50 m, 1072 dòng cờ trên 826 box khác nhau. Nhật ký có 40 lượt kiểm mới (lo1=7, lo2=5, lo3=6, lo4=6, lo5=6, lo6=10); lượt cũ ba frame đầu lo1 vẫn chưa rõ. Không dùng tổng này để khẳng định đã tuân thủ ngân sách 40. Các lô/mục còn chờ: không còn lô chưa có mẫu T4; còn các trường hợp chưa rõ; QC cuối chưa làm.

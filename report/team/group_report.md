@@ -13,8 +13,8 @@ Tôi dùng thống kê theo class, khoảng cách và lô để chọn mẫu có
 | T1 | s05f01: 19 pre-label → 10 box được giữ; công sửa 4,0 | Day 24 v1 được chỉ định và lý do trực quan chi tiết |
 | T2 | Kế hoạch, giả thuyết, ngân sách 40 lượt; đã push | Đối chiếu lượt đã thực sự dùng |
 | T3 | 1060 box trong 50 m; 1228 dòng cờ trên 900 box; 11 kiểm tra đạt | Xác nhận cảnh báo bằng mẫu T4 |
-| T4 | Đã kiểm theo kế hoạch lo1, lo2, lo3, lo4, lo6; nhật ký mới 34 lượt, giữ các sửa có bằng chứng | Lượt cũ lo1, các mẫu chưa rõ và QC cuối |
-| T5 | Báo cáo số liệu và 6 phiếu lỗi | Bằng chứng và mức lỗi cuối cho các nghi vấn |
+| T4 | Đã kiểm theo kế hoạch lo1, lo2, lo3, lo4, lo5, lo6; nhật ký mới 40 lượt, giữ các sửa có bằng chứng | Lượt cũ lo1, các mẫu chưa rõ và QC cuối |
+| T5 | Báo cáo số liệu và 7 phiếu lỗi | Bằng chứng và mức lỗi cuối cho các nghi vấn |
 | T6 | Chưa rút/kiểm mẫu QC cuối | Ít nhất 60 box, ít nhất 8 mỗi lô; quyết định và diagnosis.json |
 
 ## 3. Sáu lô sau phần sửa đã lưu
@@ -25,7 +25,7 @@ Tôi dùng thống kê theo class, khoảng cách và lô để chọn mẫu có
 | lo2 | Chưa xác nhận lỗi cả class | Sửa 1 class, 3 che khuất; xóa 0 box | 145 box; chưa có phán quyết QC | Chưa hoàn tất |
 | lo3 | Chưa xác nhận lỗi cả class | Xóa 2 E6; giữ hình học và các trường hợp chưa rõ | 181 box; chưa có phán quyết QC | Chưa hoàn tất |
 | lo4 | Kích thước Car nhỏ, sát ngưỡng 15% | Xóa 2 E6; không giữ thử tăng kích thước 130 box | Còn 168 box; hình học các box giữ lại không đổi | Chưa hoàn tất |
-| lo5 | Chưa vượt ngưỡng | Chưa sửa | Chưa vượt ngưỡng | Chưa hoàn tất |
+| lo5 | Chưa xác nhận lỗi cả class | Xóa 4 E6; bật occluded pp851; không xoay cả class | 178 box; chưa có phán quyết QC | Chưa hoàn tất |
 | lo6 | Nghi L-Z trên Car/Cyclist | Giữ dz=-0,45 cho 118 Car và 1 Cyclist; xóa 3 E6; hoàn tác dịch cả class Cyclist | Car không còn đạt ngưỡng L-Z; Cyclist còn cảnh báo | Chưa hoàn tất |
 
 ## 4. Sửa và kiểm chứng
@@ -34,7 +34,7 @@ Tôi đã xác nhận có xóa box không thấy vật thật, chỉnh vị trí
 
 Bảy box có roll/pitch khác 0 được chuyển về hộp đứng bao trọn tám góc cũ để phù hợp công cụ xuất. Tâm, yaw và class giữ nguyên. Số điểm trong bảy box từ 5852 thành 5901; toàn bộ điểm cũ được giữ. Riêng lần chuẩn hóa lo1, API xác nhận chỉ bảy shape thay đổi; các shape còn lại và job 46–51 không đổi tại thời điểm đó. Sau đó lo6 được xử lý trong phiên riêng. Phép này xử lý định dạng, chưa chứng minh nhãn đúng về mặt vật lý.
 
-Sau khi dùng các bản xuất hiện tại, còn 983 box trong 50 m, 1077 dòng cờ trên 830 box. Cảnh báo lo1 và lo6 vẫn còn. Phần lo6 chỉ giữ phép hạ cho nhóm Car đủ điều kiện và một Cyclist đã xác nhận; 53 phép hạ thử Cyclist đã được hoàn tác. Chưa quyết định Release.
+Sau khi dùng các bản xuất hiện tại, còn 979 box trong 50 m, 1072 dòng cờ trên 826 box. Cảnh báo lo1 và lo6 vẫn còn. Phần lo6 chỉ giữ phép hạ cho nhóm Car đủ điều kiện và một Cyclist đã xác nhận; 53 phép hạ thử Cyclist đã được hoàn tác. Chưa quyết định Release.
 
 ## 5. Giới hạn và phần cần hoàn tất
 
@@ -69,3 +69,9 @@ Hiện đo trên bản xuất CVAT của lo1, lo2, lo4, lo6; các lô chưa xu�
 Đã xem sáu mẫu, xóa Pedestrian pp735/s01f33 bao trụ/thiết bị cổng và Cyclist pp882/s01f33 bao cây/bụi. pp882 chỉ có Cam05 có hình chiếu trong ảnh; không ghi thành xác nhận hai camera. Car pp723 có vật thật và footprint phù hợp; đối chứng pp224, hướng Cyclist pp787 và tình trạng người đi/xe đỗ pp802 còn chưa đủ rõ, giữ nguyên. Không thay bất kỳ hình học hoặc thuộc tính nào của 181 box còn lại, không xoay cả class từ hướng Car lân cận.
 
 Hiện đo trên bản xuất CVAT của lo1, lo2, lo3, lo4, lo6; các lô chưa xuất dùng prelabel.json gốc. Sau đo có 983 box trong 50 m, 1077 dòng cờ trên 830 box khác nhau. Nhật ký có 34 lượt kiểm mới (lo1=7, lo2=5, lo3=6, lo4=6, lo6=10); lượt cũ ba frame đầu lo1 vẫn chưa rõ. Không dùng tổng này để khẳng định đã tuân thủ ngân sách 40. Các lô/mục còn chờ: lo5; QC cuối chưa làm.
+
+## Kiểm và lưu lo5
+
+Đã xem sáu mẫu; xóa bốn E6 pp207/364 (Cyclist), pp634 (Pedestrian) và pp316 (Car), đều bao cây hoặc dải phân cách. Đối chứng Car pp851 có vật thật nhưng bị xe khác che, đã bật occluded=true. Mẫu pp234 bị hàng cây che, chưa đủ tách box ma với vật khuất/lệch tâm nên giữ nguyên. Không xoay Cyclist cả class từ hướng xe Car và không sửa độ cao của box ma. Toàn bộ hình học các box giữ lại không đổi; bản xuất còn 178 box.
+
+Hiện đo trên bản xuất CVAT của lo1, lo2, lo3, lo4, lo5, lo6; các lô chưa xuất dùng prelabel.json gốc. Sau đo có 979 box trong 50 m, 1072 dòng cờ trên 826 box khác nhau. Nhật ký có 40 lượt kiểm mới (lo1=7, lo2=5, lo3=6, lo4=6, lo5=6, lo6=10); lượt cũ ba frame đầu lo1 vẫn chưa rõ. Không dùng tổng này để khẳng định đã tuân thủ ngân sách 40. Các lô/mục còn chờ: không còn lô chưa có mẫu T4; còn các trường hợp chưa rõ; QC cuối chưa làm.

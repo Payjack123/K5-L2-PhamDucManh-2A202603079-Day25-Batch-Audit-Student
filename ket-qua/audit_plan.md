@@ -119,3 +119,10 @@ Lo2 dùng năm lượt: Bus shape6827, Truck shape6715, đối chứng Car shape
 Giữ đúng sáu mẫu lo3 đã chọn: pp735, pp787, pp723, đối chứng pp224 và hai mẫu khác pp802/882. Chỉ xóa hai E6 rõ; ba trường hợp chưa rõ không tự ghi OK và không dùng cờ hướng để áp dụng xoay cả class. Ngưỡng T2 giữ nguyên.
 
 Đã ghi thêm 6 lượt, tổng nhật ký mới 34; lượt cũ lo1 vẫn chưa xác định, không kết luận đây là toàn bộ ngân sách thực tế. QC cuối chưa làm.
+
+
+### Bổ sung phiên kiểm lo5 · thay đổi 09:50 ngày 12/12/2026 (Asia/Saigon)
+
+Giữ đúng sáu mẫu lo5 theo kế hoạch: pp207, pp634, pp316, đối chứng pp851 và hai mẫu khác pp364/234. Bốn E6 được xóa; pp851 sửa che khuất; pp234 còn mơ hồ và không tự ghi OK. Hoàn tất 40 lượt mới được ghi (lo1=7, lo2=5, lo3=6, lo4=6, lo5=6, lo6=10); lượt cũ lo1 còn chưa rõ nên không khẳng định tổng thực tế bằng 40. Dừng mở thêm mẫu T4; tiếp theo rút và kiểm mẫu T6 riêng, không tính vào ngân sách soi T4.
+
+Đã ghi thêm 6 lượt, tổng nhật ký mới 40; lượt cũ lo1 vẫn chưa xác định, không kết luận đây là toàn bộ ngân sách thực tế. QC cuối chưa làm.
