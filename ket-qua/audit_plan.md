@@ -112,3 +112,10 @@ Giữ nguyên ngưỡng T2 và ba frame đầu đã lưu. Bảy lượt mới g�
 Lo2 dùng năm lượt: Bus shape6827, Truck shape6715, đối chứng Car shape6804 theo seed, hai mẫu khác Bus6811 và Truck6813. Mẫu Cyclist6750 được hoãn theo phân bổ đã ghi ở phiên lo1. Chỉ sửa class/che khuất ở bốn box đã thấy; không thay ngưỡng T2 hoặc suy rộng phép sửa hình học.
 
 Đã ghi thêm 5 lượt, tổng nhật ký mới 28; lượt cũ lo1 vẫn chưa xác định, không kết luận đây là toàn bộ ngân sách thực tế. QC cuối chưa làm.
+
+
+### Bổ sung phiên kiểm lo3 · thay đổi 09:46 ngày 12/12/2026 (Asia/Saigon)
+
+Giữ đúng sáu mẫu lo3 đã chọn: pp735, pp787, pp723, đối chứng pp224 và hai mẫu khác pp802/882. Chỉ xóa hai E6 rõ; ba trường hợp chưa rõ không tự ghi OK và không dùng cờ hướng để áp dụng xoay cả class. Ngưỡng T2 giữ nguyên.
+
+Đã ghi thêm 6 lượt, tổng nhật ký mới 34; lượt cũ lo1 vẫn chưa xác định, không kết luận đây là toàn bộ ngân sách thực tế. QC cuối chưa làm.

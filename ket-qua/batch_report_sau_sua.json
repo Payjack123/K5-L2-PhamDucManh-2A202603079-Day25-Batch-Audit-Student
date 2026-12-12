@@ -1838,21 +1838,21 @@
           }
         },
         "Cyclist": {
-          "n": 38,
-          "median_base": -1.54595,
+          "n": 37,
+          "median_base": -1.4981499999999999,
           "median_size": {
-            "l": 1.88785,
-            "w": 0.7099500000000001,
-            "h": 1.7414999999999998
+            "l": 1.8947,
+            "w": 0.7105,
+            "h": 1.7409
           },
-          "inside_table_ratio": 0.9736842105263158,
+          "inside_table_ratio": 0.972972972972973,
           "outside_size_ratio": {
             "l": {
               "below": 0.0,
               "above": 0.0
             },
             "w": {
-              "below": 0.02631578947368421,
+              "below": 0.02702702702702703,
               "above": 0.0
             },
             "h": {
@@ -1860,61 +1860,61 @@
               "above": 0.0
             }
           },
-          "median_point_count": 72.0,
+          "median_point_count": 70.0,
           "ground": {
-            "n": 37,
+            "n": 36,
             "missing": 1,
-            "median_residual": 0.064513627243042,
-            "positive_ratio": 0.2972972972972973,
-            "negative_ratio": 0.10810810810810811
+            "median_residual": 0.06606519088745122,
+            "positive_ratio": 0.3055555555555556,
+            "negative_ratio": 0.1111111111111111
           },
           "xy": {
-            "n": 38,
+            "n": 37,
             "median_vector_kitti": [
-              0.004136591339112261,
-              -0.002793354797363534
+              0.02002420806884775,
+              -0.0027302856445317047
             ],
             "median_vector_vf": [
-              -0.002793354797363534,
-              -0.004136591339112261
+              -0.0027302856445317047,
+              -0.02002420806884775
             ],
-            "median_norm": 0.004991414522034054,
-            "coherent_ratio": 0.3157894736842105,
+            "median_norm": 0.020209487091097666,
+            "coherent_ratio": 0.2702702702702703,
             "median_vector_local": [
-              0.06374367726142396,
-              -0.010225159072671387
+              0.06503490422622375,
+              -0.010538244144107999
             ]
           },
           "heading": {
-            "n": 17,
+            "n": 16,
             "missing": 21,
-            "opposite_ratio": 0.4117647058823529
+            "opposite_ratio": 0.375
           },
           "candidate_rates": {
             "E1": {
-              "count": 7,
-              "eligible": 17,
-              "rate": 0.4117647058823529
+              "count": 6,
+              "eligible": 16,
+              "rate": 0.375
             },
             "E2": {
               "count": 15,
-              "eligible": 37,
-              "rate": 0.40540540540540543
+              "eligible": 36,
+              "rate": 0.4166666666666667
             },
             "E3": {
               "count": 0,
-              "eligible": 38,
+              "eligible": 37,
               "rate": 0.0
             },
             "E6": {
               "count": 0,
-              "eligible": 38,
+              "eligible": 37,
               "rate": 0.0
             },
             "E7": {
               "count": 2,
-              "eligible": 38,
-              "rate": 0.05263157894736842
+              "eligible": 37,
+              "rate": 0.05405405405405406
             }
           },
           "by_range": {
@@ -1939,9 +1939,9 @@
               }
             },
             "30-50m": {
-              "n": 14,
+              "n": 13,
               "candidate_counts": {
-                "E1": 2,
+                "E1": 1,
                 "E2": 6,
                 "E3": 0,
                 "E6": 0,
@@ -1951,18 +1951,18 @@
           }
         },
         "Pedestrian": {
-          "n": 7,
-          "median_base": -1.7304,
+          "n": 6,
+          "median_base": -1.822625,
           "median_size": {
-            "l": 0.879,
-            "w": 0.7803,
-            "h": 1.7832
+            "l": 0.88645,
+            "w": 0.7815,
+            "h": 1.7849
           },
-          "inside_table_ratio": 0.7142857142857143,
+          "inside_table_ratio": 0.6666666666666666,
           "outside_size_ratio": {
             "l": {
               "below": 0.0,
-              "above": 0.2857142857142857
+              "above": 0.3333333333333333
             },
             "w": {
               "below": 0.0,
@@ -1973,29 +1973,29 @@
               "above": 0.0
             }
           },
-          "median_point_count": 21.0,
+          "median_point_count": 19.0,
           "ground": {
-            "n": 7,
+            "n": 6,
             "missing": 0,
-            "median_residual": 0.004827409362793134,
+            "median_residual": -0.10552798414230335,
             "positive_ratio": 0.0,
-            "negative_ratio": 0.2857142857142857
+            "negative_ratio": 0.3333333333333333
           },
           "xy": {
-            "n": 5,
+            "n": 4,
             "median_vector_kitti": [
-              -0.011245867156982392,
-              0.018627325439453557
+              0.016348128509521054,
+              0.012795333862305469
             ],
             "median_vector_vf": [
-              0.018627325439453557,
-              0.011245867156982392
+              0.012795333862305469,
+              -0.016348128509521054
             ],
-            "median_norm": 0.021758832255886547,
-            "coherent_ratio": 0.4,
+            "median_norm": 0.020760102948002835,
+            "coherent_ratio": 0.5,
             "median_vector_local": [
-              0.044683489251036886,
-              0.016708649591901315
+              0.027218581438359216,
+              0.030531918867508293
             ]
           },
           "heading": {
@@ -2011,22 +2011,22 @@
             },
             "E2": {
               "count": 2,
-              "eligible": 7,
-              "rate": 0.2857142857142857
+              "eligible": 6,
+              "rate": 0.3333333333333333
             },
             "E3": {
               "count": 1,
-              "eligible": 7,
-              "rate": 0.14285714285714285
+              "eligible": 6,
+              "rate": 0.16666666666666666
             },
             "E6": {
               "count": 0,
-              "eligible": 7,
+              "eligible": 6,
               "rate": 0.0
             },
             "E7": {
               "count": 0,
-              "eligible": 5,
+              "eligible": 4,
               "rate": 0.0
             }
           },
@@ -2042,7 +2042,7 @@
               }
             },
             "15-30m": {
-              "n": 3,
+              "n": 2,
               "candidate_counts": {
                 "E1": 0,
                 "E2": 1,
@@ -2093,11 +2093,11 @@
                 "reference_base_warning": false
               },
               "Cyclist": {
-                "n": 37,
+                "n": 36,
                 "missing": 1,
-                "median_residual": 0.064513627243042,
-                "positive_ratio": 0.2972972972972973,
-                "negative_ratio": 0.10810810810810811,
+                "median_residual": 0.06606519088745122,
+                "positive_ratio": 0.3055555555555556,
+                "negative_ratio": 0.1111111111111111,
                 "peer_median_residual": 0.212536392402649,
                 "peer_lots": [
                   "lo1",
@@ -2106,26 +2106,26 @@
                   "lo5",
                   "lo6"
                 ],
-                "peer_difference": 0.148022765159607,
-                "same_sign_ratio": 0.2972972972972973,
+                "peer_difference": 0.14647120151519777,
+                "same_sign_ratio": 0.3055555555555556,
                 "candidate": false,
                 "status": "below_threshold",
                 "reference_base": -1.56,
                 "reference_base_warning": false
               },
               "Pedestrian": {
-                "n": 7,
+                "n": 6,
                 "missing": 0,
-                "median_residual": 0.004827409362793134,
+                "median_residual": -0.10552798414230335,
                 "positive_ratio": 0.0,
-                "negative_ratio": 0.2857142857142857,
+                "negative_ratio": 0.3333333333333333,
                 "peer_median_residual": 0.33131862368583676,
                 "peer_lots": [
                   "lo2",
                   "lo5"
                 ],
-                "peer_difference": 0.3264912143230436,
-                "same_sign_ratio": 0.0,
+                "peer_difference": 0.4368466078281401,
+                "same_sign_ratio": 0.3333333333333333,
                 "candidate": false,
                 "status": "insufficient_samples",
                 "reference_base": -1.46,
@@ -2142,10 +2142,10 @@
             "requires_visual_confirmation": true,
             "median_base_car": -1.71925,
             "n_car": 138,
-            "median_base_cyclist": -1.54595,
-            "n_cyclist": 38,
-            "median_base_pedestrian": -1.7304,
-            "n_pedestrian": 7
+            "median_base_cyclist": -1.4981499999999999,
+            "n_cyclist": 37,
+            "median_base_pedestrian": -1.822625,
+            "n_pedestrian": 6
           }
         },
         {
@@ -2205,10 +2205,10 @@
                 "status": "below_threshold"
               },
               "Cyclist": {
-                "n": 38,
+                "n": 37,
                 "axes": {
                   "l": {
-                    "median": 1.88785,
+                    "median": 1.8947,
                     "table_range": [
                       1.6,
                       3.5
@@ -2216,11 +2216,11 @@
                     "direction": null,
                     "outside_same_side_ratio": 0.0,
                     "peer_median": 1.886,
-                    "relative_difference": 0.0009809119830328505,
+                    "relative_difference": 0.004612937433722264,
                     "candidate": false
                   },
                   "w": {
-                    "median": 0.7099500000000001,
+                    "median": 0.7105,
                     "table_range": [
                       0.5,
                       1.5
@@ -2228,11 +2228,11 @@
                     "direction": null,
                     "outside_same_side_ratio": 0.0,
                     "peer_median": 0.69525,
-                    "relative_difference": 0.021143473570658156,
+                    "relative_difference": 0.021934555915138487,
                     "candidate": false
                   },
                   "h": {
-                    "median": 1.7414999999999998,
+                    "median": 1.7409,
                     "table_range": [
                       1.4,
                       2.0
@@ -2240,7 +2240,7 @@
                     "direction": null,
                     "outside_same_side_ratio": 0.0,
                     "peer_median": 1.7512,
-                    "relative_difference": 0.005539058931018914,
+                    "relative_difference": 0.005881681132937522,
                     "candidate": false
                   }
                 },
@@ -2255,10 +2255,10 @@
                 "status": "below_threshold"
               },
               "Pedestrian": {
-                "n": 7,
+                "n": 6,
                 "axes": {
                   "l": {
-                    "median": 0.879,
+                    "median": 0.88645,
                     "table_range": [
                       0.3,
                       0.9
@@ -2266,11 +2266,11 @@
                     "direction": null,
                     "outside_same_side_ratio": 0.0,
                     "peer_median": 0.851125,
-                    "relative_difference": 0.03275077103833168,
+                    "relative_difference": 0.04150389190776904,
                     "candidate": false
                   },
                   "w": {
-                    "median": 0.7803,
+                    "median": 0.7815,
                     "table_range": [
                       0.3,
                       0.9
@@ -2278,11 +2278,11 @@
                     "direction": null,
                     "outside_same_side_ratio": 0.0,
                     "peer_median": 0.70965,
-                    "relative_difference": 0.09955611921369689,
+                    "relative_difference": 0.10124709363770878,
                     "candidate": false
                   },
                   "h": {
-                    "median": 1.7832,
+                    "median": 1.7849,
                     "table_range": [
                       0.9,
                       1.95
@@ -2290,7 +2290,7 @@
                     "direction": null,
                     "outside_same_side_ratio": 0.0,
                     "peer_median": 1.7116,
-                    "relative_difference": 0.04183220378593133,
+                    "relative_difference": 0.042825426501519104,
                     "candidate": false
                   }
                 },
@@ -2349,20 +2349,20 @@
                 "status": "below_threshold"
               },
               "Cyclist": {
-                "n": 38,
+                "n": 37,
                 "median_vector_kitti": [
-                  0.004136591339112261,
-                  -0.002793354797363534
+                  0.02002420806884775,
+                  -0.0027302856445317047
                 ],
                 "median_vector_vf": [
-                  -0.002793354797363534,
-                  -0.004136591339112261
+                  -0.0027302856445317047,
+                  -0.02002420806884775
                 ],
-                "median_norm": 0.004991414522034054,
-                "coherent_ratio": 0.3157894736842105,
+                "median_norm": 0.020209487091097666,
+                "coherent_ratio": 0.2702702702702703,
                 "median_vector_local": [
-                  0.06374367726142396,
-                  -0.010225159072671387
+                  0.06503490422622375,
+                  -0.010538244144107999
                 ],
                 "peer_vector_vf": [
                   0.02104730682372935,
@@ -2375,25 +2375,25 @@
                   "lo5",
                   "lo6"
                 ],
-                "peer_difference_m": 0.029313800792848507,
+                "peer_difference_m": 0.040628611260259906,
                 "candidate": false,
                 "status": "below_threshold"
               },
               "Pedestrian": {
-                "n": 5,
+                "n": 4,
                 "median_vector_kitti": [
-                  -0.011245867156982392,
-                  0.018627325439453557
+                  0.016348128509521054,
+                  0.012795333862305469
                 ],
                 "median_vector_vf": [
-                  0.018627325439453557,
-                  0.011245867156982392
+                  0.012795333862305469,
+                  -0.016348128509521054
                 ],
-                "median_norm": 0.021758832255886547,
-                "coherent_ratio": 0.4,
+                "median_norm": 0.020760102948002835,
+                "coherent_ratio": 0.5,
                 "median_vector_local": [
-                  0.044683489251036886,
-                  0.016708649591901315
+                  0.027218581438359216,
+                  0.030531918867508293
                 ],
                 "peer_vector_vf": [
                   0.021660913085938205,
@@ -2402,7 +2402,7 @@
                 "peer_lots": [
                   "lo2"
                 ],
-                "peer_difference_m": 0.021423293249941924,
+                "peer_difference_m": 0.010926426246921674,
                 "candidate": false,
                 "status": "insufficient_samples"
               }
@@ -2425,9 +2425,9 @@
           "evidence": {
             "classes": {
               "Cyclist": {
-                "n": 17,
+                "n": 16,
                 "missing": 21,
-                "opposite_ratio": 0.4117647058823529,
+                "opposite_ratio": 0.375,
                 "peer_ratio": 0.24285714285714285,
                 "peer_lots": [
                   "lo1",
@@ -2435,7 +2435,7 @@
                   "lo5",
                   "lo6"
                 ],
-                "peer_difference": 0.16890756302521007,
+                "peer_difference": 0.13214285714285715,
                 "candidate": false,
                 "status": "below_threshold"
               }
@@ -3700,8 +3700,8 @@
                     ],
                     "direction": null,
                     "outside_same_side_ratio": 0.0,
-                    "peer_median": 1.88785,
-                    "relative_difference": 0.0009799507376115901,
+                    "peer_median": 1.8947,
+                    "relative_difference": 0.0045917559508101835,
                     "candidate": false
                   },
                   "w": {

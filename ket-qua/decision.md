@@ -6,7 +6,7 @@ Mã vai P1. Bản dự thảo, chưa chốt phán quyết T6 vì chưa có QC cu
 | --- | --- | --- | --- | --- |
 | lo1 | 150 box; xóa 3 E6, sửa riêng tâm/che khuất; L-XY còn cần xác nhận | Chưa thực hiện | Chưa quyết định | Chưa xác định |
 | lo2 | 145 box; đã kiểm/sửa một số trường hợp, chưa xác nhận lỗi cả class | Chưa thực hiện | Chưa quyết định | Chưa xác định |
-| lo3 | Chưa vượt ngưỡng | Chưa thực hiện | Chưa quyết định | Chưa xác định |
+| lo3 | 181 box; đã kiểm/sửa một số trường hợp, chưa xác nhận lỗi cả class | Chưa thực hiện | Chưa quyết định | Chưa xác định |
 | lo4 | Xóa 2 E6; thử tăng kích thước bị loại, chưa xác nhận L-SIZE | Chưa thực hiện | Chưa quyết định | Chưa xác định |
 | lo5 | Chưa vượt ngưỡng | Chưa thực hiện | Chưa quyết định | Chưa xác định |
 | lo6 | Đã sửa phần Car, xóa 3 E6; Cyclist còn L-Z | Chưa thực hiện | Chưa quyết định | Chưa xác định |
