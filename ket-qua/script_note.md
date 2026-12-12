@@ -94,3 +94,10 @@ Lần đo trước phiên lo4, với lo1/lo6 đã xuất: 990 box trong 50 m, 1.
 Bản thử chỉ trong local/ tăng l/w/h 1/0,85, giữ đáy, trên 130 Car ngoài vùng sát cảm biến. Bản thử giữ toàn bộ điểm cũ và tăng điểm trong box 16.166 → 38.474, nhưng hai mẫu kiểm khác cho thấy E6 và che khuất, không đủ xác nhận phép sửa chung. Chưa từng áp dụng tăng kích thước lên CVAT. Ngưỡng H2 trên 15% giữ nguyên; chưa xác nhận L-SIZE.
 
 Sau lo4, các tệp cuối đang dùng là lo1_fixed.json, lo4_fixed.json và lo6_fixed.json; lo2/lo3/lo5 vẫn dùng pre-label gốc. Báo cáo sau sửa có 988 box trong 50 m, 1.085 dòng cờ trên 834 box. Vẫn còn L-XY ở lo1 và L-Z ở Cyclist lo6. Nhật ký mới có 16 lượt (lo4=6, lo6=10), chưa gồm lượt cũ lo1 chưa rõ; không suy ra ngân sách thực tế còn 24. QC và quyết định cuối chưa hoàn tất.
+
+
+## 10. Kiểm phần còn lại lo1
+
+Bảy lượt thực tế mới (sáu box, một lần mở lại) đã ghi trong audit_log.csv. Xóa ba Cyclist bao cây/bụi pp676/231/658; riêng pp732/s04f15 sửa KITTI y thêm 0,3718 m, số điểm trong box 64 → 101, giữ 62/64 điểm cũ. pp823/s03f49 sửa occluded=true vì hàng rào che phần dưới. Không đổi yaw hoặc dịch toàn class từ vector trung vị. Ba frame đầu và các job khác giữ nguyên trong phiên này; bản lo1 xuất khớp 150 shape đã lưu.
+
+Đo lại sau lo1: 985 box trong 50 m; 1078 dòng cờ trên 831 box, còn ứng viên lo1 L-XY và lo6 L-Z. Các số 988/1085 ở phần lo4 phía trên là mốc trước phiên lo1. Tổng nhật ký mới 23 lượt; lượt cũ chưa rõ, không khẳng định còn 17 lượt hoặc đã tuân thủ ngân sách 40. Sự kiện CVAT không đủ dựng lại số lượt soi. QC cuối chưa thực hiện.

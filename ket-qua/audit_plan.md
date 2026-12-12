@@ -98,3 +98,10 @@ Có 10 lượt mới đã ghi thật trong audit_log.csv; các lượt người 
 Giữ nguyên ngưỡng H2 trên 15% và đối chứng ngẫu nhiên s03f52 pp1. Trước khi xem ảnh hai mẫu mục tiêu, thay pp416/s04f27 và pp13/s02f27 bằng pp691 và pp324 vì tọa độ hai mẫu cũ quá gần gốc cảm biến, không đại diện xe mục tiêu. Giữ pp777 để kiểm riêng vùng ego. Vòng 2 có bốn lượt, vòng 3 xem hai box khác trên bản thử local: pp255 và pp792. Bản tăng kích thước 130 box bị loại, chưa từng áp dụng CVAT; chỉ xóa hai E6 đã xác nhận. Không đổi ngưỡng để ép L-SIZE và chưa xác nhận lỗi kích thước cả class.
 
 Đã ghi thêm sáu lượt, tổng nhật ký mới là 16; lượt cũ lo1 chưa rõ nên tổng ngân sách thực tế vẫn cần đối chiếu.
+
+
+### Bổ sung phiên kiểm phần còn lại lo1 · thay đổi 09:35 ngày 12/12/2026 (Asia/Saigon)
+
+Giữ nguyên ngưỡng T2 và ba frame đầu đã lưu. Bảy lượt mới gồm bốn mẫu theo kế hoạch, một lần mở lại bản thử riêng pp732/s04f15 và hai box khác pp658/s05f39, pp823/s03f49. Ba mẫu là cây/bụi được xóa; chỉ sửa y riêng pp732 và thuộc tính che khuất pp823. Chưa đủ bằng chứng giữ dịch toàn class Cyclist.
+
+Điều chuyển một lượt mục tiêu Cyclist tương lai của lo2 sang lần mở lại ở lo1; lo2 giữ Bus, Truck, đối chứng ngẫu nhiên và hai mẫu kiểm bổ sung. Phân bổ các lượt mới: lo1=7, lo2=5, lo3=6, lo4=6, lo5=6, lo6=10, tổng 40. Đây là kế hoạch phần mới, chưa chứng minh tổng thực tế không vượt 40 vì các lượt cũ ở ba frame đầu lo1 chưa xác định. Nhật ký hiện có 23 lượt mới. Sự kiện CVAT ghi 68 lệnh xóa và một lần vẽ nhưng không đủ định danh lượt soi; không dùng số lệnh xóa thay số lượt mở.

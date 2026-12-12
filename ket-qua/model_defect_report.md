@@ -6,7 +6,7 @@ Mã vai: P1. Bản dự thảo theo số liệu đã lưu; các nghi vấn cả 
 
 Tôi phụ trách sáu lô của nhóm SOLO. Bộ đầu vào có 1.092 box; trong bán kính 50 m có 1,060 box. Script tạo 1,228 dòng cảnh báo trên 900 box khác nhau, vì một box có thể mang nhiều mã. Lo1 có ứng viên L-XY trên Cyclist; lo6 có ứng viên L-Z trên Car và Cyclist. Lo4 có kích thước Car nhỏ, nhưng chưa đạt điều kiện lệch trên 15% của kế hoạch đã khóa.
 
-Tôi đã sửa ba frame đầu lo1: s01f29, s01f59 và s03f21, gồm xóa box không có vật thật, chỉnh vị trí/kích thước và đổi class. Lý do từng box và số lượt soi đang được đối chiếu. Bản CVAT đã lưu của lo1 có 153 box trên đủ sáu frame và đã xuất sang lo1_fixed.json. Chưa kết luận rằng ba frame này hoặc toàn lô đều đúng.
+Tôi đã sửa ba frame đầu lo1: s01f29, s01f59 và s03f21, gồm xóa box không có vật thật, chỉnh vị trí/kích thước và đổi class. Lý do từng box và số lượt soi đang được đối chiếu. Bản CVAT đã lưu của lo1 có 150 box trên đủ sáu frame và đã xuất sang lo1_fixed.json. Chưa kết luận rằng ba frame này hoặc toàn lô đều đúng.
 
 Phần chuẩn hóa để xuất gồm 7 box nghiêng: giữ tâm, yaw và class, chuyển về hộp đứng bao trọn tám góc cũ. Toàn bộ 5,852 điểm LiDAR vốn ở trong bảy box được giữ; sau chuẩn hóa có 5,901 điểm trong box. Thể tích tăng tối đa 11.13%. Đây là xử lý tương thích định dạng, không thay cho xác nhận vị trí, kích thước hay class bằng quan sát.
 
@@ -58,17 +58,17 @@ Các thao tác từng box ở T1 và ba frame đầu lo1 khác với giả thuy�
 
 ## 5. Kết quả đo lại và phần chưa kiểm
 
-Sau khi dùng lo1_fixed.json, lo4_fixed.json và lo6_fixed.json, còn 988 box trong 50 m, 1085 dòng cảnh báo trên 834 box. Lo1 vẫn có ứng viên L-XY và lo6 vẫn có ứng viên L-Z. Việc số cờ giảm từ 1228 xuống 1085 xảy ra cùng các thao tác xóa/sửa ở lo1, lo4 và lo6, không tự chứng minh chất lượng tăng. Không xóa hay dịch thêm box để làm hết cờ.
+Sau khi dùng lo1_fixed.json, lo4_fixed.json và lo6_fixed.json, còn 985 box trong 50 m, 1078 dòng cảnh báo trên 831 box. Lo1 vẫn có ứng viên L-XY và lo6 vẫn có ứng viên L-Z. Việc số cờ giảm từ 1228 xuống 1078 xảy ra cùng các thao tác xóa/sửa ở lo1, lo4 và lo6, không tự chứng minh chất lượng tăng. Không xóa hay dịch thêm box để làm hết cờ.
 
 Nguồn đo lại: batch_report_sau_sua.json; lo1, lo4 và lo6 dùng tệp đã xuất từ CVAT; lo2, lo3 và lo5 vẫn dùng prelabel.json gốc. Đó chưa phải kết quả QC hoặc quyết định Release.
 
-Đã ghi 16 lượt kiểm mới: 10 lượt lo6 và 6 lượt lo4, gồm bản thử và kiểm sau sửa. Các lượt được thực hiện theo quy trình ủy quyền, đối chiếu ảnh camera với góc nhìn LiDAR, không phải nhật ký tự soi trước đó của P1. Lượt cũ của ba frame đầu lo1 còn chưa rõ số lượng, nên không kết luận tổng thực tế là 16 hoặc còn 24 lượt. Lo2, lo3, lo5 và nghi vấn lo1 còn thiếu kiểm theo kế hoạch; kích thước lo4 chưa đủ bằng chứng; QC 60 box và tối thiểu tám box mỗi lô chưa làm. Có bốn phiếu: TK-1/TK-3 cần thêm bằng chứng; TK-2 đã sửa phần Car, còn nghi vấn Cyclist; TK-4 ghi năm E6 đã xác nhận và xóa ở lo4/lo6.
+Đã ghi 23 lượt kiểm mới: lo1=7, lo4=6, lo6=10, gồm bản thử và kiểm sau sửa. Các lượt được thực hiện theo quy trình ủy quyền, đối chiếu ảnh camera với góc nhìn LiDAR, không phải nhật ký tự soi trước đó của P1. Lượt cũ của ba frame đầu lo1 còn chưa rõ số lượng, nên không kết luận tổng thực tế là 23 hoặc còn 17 lượt. Lo2, lo3 và lo5 còn thiếu kiểm theo kế hoạch; dịch toàn class lo1 và kích thước lo4 chưa đủ bằng chứng; QC 60 box và tối thiểu tám box mỗi lô chưa làm. Có bốn phiếu: TK-1/TK-3 cần thêm bằng chứng; TK-2 đã sửa phần Car, còn nghi vấn Cyclist; TK-4 ghi tám E6 đã xác nhận và xóa ở lo1/lo4/lo6.
 
 ## 6. Phương pháp và kiểm chứng
 
 Quy tắc giữ nguyên ngưỡng kế hoạch T2 đã push ở commit 02761ad. Sáu kiểm tra point cloud mô phỏng và năm kiểm tra công cụ đều đạt. Các ca kiểm gồm phân biệt bốn lỗi cài riêng, sai lệch chung của model, thiếu mẫu, thiếu đối chứng, tách frame, đổi đúng trục KITTI/VF, sửa lô giả lập rồi đo lại và đếm đúng lượt mở.
 
-Phép chuẩn hóa bảy box được đối chiếu với ma trận renderer CVAT thật; kiểm tám góc cũ và toàn bộ điểm trong box trước/sau. Riêng thao tác chuẩn hóa lo1, API xác nhận chỉ bảy shape đổi góc/kích thước; các shape khác và job 46–51 giữ nguyên tại thời điểm đó. Sau đó lo6 được sửa trong phiên riêng như mục 7. Bản xuất được đối chiếu đủ 153 shape về tọa độ, kích thước và class. Cách kiểm này xác nhận xử lý hình học và định dạng, không thay cho đánh giá đúng/sai của nhãn bằng camera.
+Phép chuẩn hóa bảy box được đối chiếu với ma trận renderer CVAT thật; kiểm tám góc cũ và toàn bộ điểm trong box trước/sau. Riêng thao tác chuẩn hóa lo1, API xác nhận chỉ bảy shape đổi góc/kích thước; các shape khác và job 46–51 giữ nguyên tại thời điểm đó. Sau đó lo6 được sửa trong phiên riêng như mục 7. Bản xuất ở mốc chuẩn hóa được đối chiếu đủ 153 shape về tọa độ, kích thước và class. Cách kiểm này xác nhận xử lý hình học và định dạng, không thay cho đánh giá đúng/sai của nhãn bằng camera.
 
 Tài liệu số liệu: batch_report.json, flags.csv, batch_report_sau_sua.json, fix_log.csv, lo1_fixed.json. Bản sao và số đo chi tiết giữ ở local/t4/, không đưa ảnh hoặc point cloud vào bài nộp.
 
@@ -95,3 +95,12 @@ Các lượt có mã E2/E6/OK nằm trong audit_log.csv; OK ở lượt kiểm s
 Bản thử trong local/ tăng l/w/h theo 1/0,85, giữ đáy, trên 130 Car ngoài vùng sát cảm biến. Mọi điểm cũ được giữ, số điểm trong box tăng 16.166 → 38.474; trung vị kích thước về gần mốc liên lô. Tuy nhiên, kiểm hai mẫu khác cho thấy pp255 là box ma, pp792 bị hàng cây che thân. Các chỉ số đẹp hơn không đủ để giữ phép sửa. Bản tăng kích thước chưa từng áp dụng CVAT; không có 130 box nào cần hoàn tác trên server.
 
 Bản lo4_fixed.json hiện có 168 box: 133 Car, 30 Cyclist và 5 Pedestrian. Chỉ hai E6 bị xóa; toàn bộ tọa độ, góc, kích thước, class và thuộc tính của 168 box giữ lại khớp bản trước kiểm. Ngưỡng H2 trên 15% không đổi; chưa xác nhận L-SIZE cả lô và chưa chọn Release. QC cuối vẫn cần thực hiện trên phiên bản nhãn được khóa.
+
+
+## 9. Kiểm phần còn lại lo1
+
+Bảy lượt mới gồm sáu box khác nhau và một lần mở lại bản thử riêng. Đã xóa ba Cyclist E6: pp676/s05f39 (Cam05/Cam06), pp231/s03f49 (Cam08/Cam09), pp658/s05f39 (Cam07/Cam08), đều bao cây/bụi thay vì người/xe hai bánh. Đối chứng Car pp628/s04f15 có xe thật nhưng ở xa và bị che một phần; không tự ghi OK toàn box.
+
+Cyclist pp732/s04f15 có người và xe thật. Chỉ sửa KITTI y=1,9894 → 2,3612 m, dy=+0,3718 m; x/z, kích thước, yaw và class giữ nguyên. Bản thử được mở lại: hình chiếu phù hợp hơn, điểm trong box 64 → 101, giữ 62/64 điểm cũ. Đây là sửa riêng E7, không chứng minh vector dịch của cả class. Cyclist pp823/s03f49 bị hàng rào che bánh/phần dưới xe, đã sửa E8 bằng occluded=false → true, giữ nguyên hình học. Các mẫu cây/bụi và che khuất không đủ để giữ dịch toàn class dù T3 vẫn có L-XY.
+
+Lo1 hiện có 150 box: 118 Car, 24 Cyclist, 7 Pedestrian và 1 Truck. Đối chiếu API xác nhận ba frame đầu và tất cả shape ngoài năm shape nêu trên giữ nguyên so với đầu phiên này; các job khác cũng giữ nguyên. Việc chuẩn hóa bảy box đã xảy ra trước phiên này, không tính thành sửa mới ở ba frame đầu. Số lượt cũ vẫn chưa xác định: sự kiện CVAT có 68 lệnh xóa và một lần vẽ nhưng thiếu định danh lượt soi, không thể dùng chúng để dựng nhật ký quan sát. Chưa thực hiện QC cuối.

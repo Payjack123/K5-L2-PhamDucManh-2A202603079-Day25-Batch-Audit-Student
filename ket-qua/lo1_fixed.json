@@ -613,20 +613,6 @@
         "occluded": false
       },
       {
-        "x": -10.4222,
-        "y": -11.0776,
-        "z": -0.3113,
-        "length": 1.7822,
-        "width": 0.7165,
-        "height": 1.7342,
-        "yaw": 6.2042,
-        "label": "Cyclist",
-        "score": null,
-        "pp_id": "231",
-        "warn": "",
-        "occluded": false
-      },
-      {
         "x": 19.258,
         "y": -17.3741,
         "z": 0.1955,
@@ -680,7 +666,7 @@
         "score": null,
         "pp_id": "823",
         "warn": "",
-        "occluded": false
+        "occluded": true
       },
       {
         "x": -26.74,
@@ -1232,7 +1218,7 @@
       },
       {
         "x": -21.5526,
-        "y": 1.9894,
+        "y": 2.3612,
         "z": -0.6469,
         "length": 1.9861,
         "width": 0.7329,
@@ -1859,34 +1845,6 @@
         "label": "Car",
         "score": null,
         "pp_id": "328",
-        "warn": "",
-        "occluded": false
-      },
-      {
-        "x": -3.6791,
-        "y": 19.4194,
-        "z": -0.167,
-        "length": 1.9398,
-        "width": 0.6485,
-        "height": 1.7928,
-        "yaw": 6.1455,
-        "label": "Cyclist",
-        "score": null,
-        "pp_id": "676",
-        "warn": "",
-        "occluded": false
-      },
-      {
-        "x": -5.2823,
-        "y": -9.1712,
-        "z": -0.4708,
-        "length": 1.8753,
-        "width": 0.7037,
-        "height": 1.7102,
-        "yaw": 1.5116,
-        "label": "Cyclist",
-        "score": null,
-        "pp_id": "658",
         "warn": "",
         "occluded": false
       },
