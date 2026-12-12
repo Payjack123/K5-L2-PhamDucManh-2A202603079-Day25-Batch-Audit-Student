@@ -66,3 +66,21 @@ python -m unittest discover -s tests -p test_tools.py -v
 ## 6. Hệ trục của gói Day 25
 
 BIN và cuboid trong sáu task dùng trục KITTI: x trước, y trái, z lên. Đổi vector về VF theo `(x_VF, y_VF) = (y_KITTI, -x_KITTI)`. Bản báo cáo đã sửa tên hệ trục cho đúng: `median_vector_kitti` giữ vector gốc; `median_vector_vf` và `peer_vector_vf` là vector đã đổi trục. Độ dài, tỷ lệ đồng hướng và kết quả cảnh báo giữ nguyên; không đổi ngưỡng kế hoạch T2. Đây là vector giữa điểm trong box và tâm box, chưa phải tham số dịch được phép áp dụng khi chưa xác nhận T4.
+
+## 7. Cập nhật bản đã lưu ở T4
+
+Lo1 đã được xuất từ job 45 sang `lo1_fixed.json`: 153 cuboid trên đủ sáu frame, trong đó 152 box trong bán kính 50 m. Bảy box có roll/pitch nhỏ được chuyển sang hộp đứng bao trọn tám góc cũ, giữ tâm/yaw/class; toàn bộ 5.852 điểm vốn trong bảy box được giữ lại, số điểm trong box sau chuẩn hóa là 5.901. Thể tích tăng tối đa 11,13%. Phép sửa này nhằm tương thích công cụ xuất, chưa xác nhận nhãn đúng về mặt vật lý; phần kiểm trực quan sau sửa còn chờ và đã ghi rõ trong `fix_log.csv`.
+
+Lần đo sau chuẩn hóa lo1, trước phiên kiểm lo6: `python src/batch_checks.py data --fixed ket-qua --out ket-qua/batch_report_sau_sua.json` cho 993 box trong 50 m, 1.146 dòng cờ trên 845 box; có L-XY ở lo1 và L-Z ở lo6. Tại thời điểm đó, lo2–lo6 dùng pre-label gốc. Đây là số đo lịch sử; kết quả mới sau xử lý lo6 nằm ở mục 8.
+
+## 8. Kiểm thực tế và phạm vi sửa giữ lại ở lo6
+
+Phiên kiểm ủy quyền có 10 lượt mở ở tám box khác nhau, gồm hai lượt mở lại. Các ảnh camera được đối chiếu với góc nhìn LiDAR của đúng box, dùng calibration của đúng frame. Nhật ký mới nằm trong `audit_log.csv`; chưa gộp hoặc dựng lại các lượt cũ chưa rõ số lượng của ba frame đầu lo1. Công cụ báo còn 30 theo số dòng mới, nhưng chưa thể suy ra đó là số lượt thực tế còn lại.
+
+Car pp185/s01f43, pp336/s01f56 và đối chứng pp876/s05f41 cho cùng hiện tượng box bị nâng. Đã giữ dz=-0,45 m cho 118 Car; chín Car khác giữ nguyên vì phép thử mất trên 25% điểm cũ khi có ít nhất 15 điểm. Sau xóa một box ma ở vùng xe mang cảm biến, Car còn 127 box, residual trung vị từ +0,5178 m thành +0,0785 m; Car không còn đạt ngưỡng L-Z. Mẫu Car pp81/s01f43 được xem sau sửa, khác các Car dùng quyết định phép hạ, cho thấy độ cao phù hợp hơn.
+
+Cyclist pp487/s01f43 có người/xe hai bánh thật và được giữ sửa riêng dz=-0,45 m. Kiểm sau cho thấy pp152/s03f57 là bụi cây. Vì các mẫu Cyclist bị lẫn box ma và chưa đủ bằng chứng giữ phép hạ cả class, đã hoàn tác 53 thay đổi thử, trả đúng z trước thử. Ba E6 được xóa là Car pp400/s01f43 (vùng xe mang cảm biến), Cyclist pp776/s05f41 (phần gương/đầu bus) và Cyclist pp152/s03f57 (bụi cây).
+
+Bản cuối `lo6_fixed.json` xuất từ job 50 có 189 box: 127 Car, 57 Cyclist và 5 Pedestrian. Phạm vi giữ lại: 119 box đổi z, ba box xóa; các x/y, kích thước, yaw, class của box giữ lại không đổi. API xác nhận toàn bộ các job khác không đổi trong phiên lo6. Bản xuất khớp toàn bộ 189 shape đã lưu. Kiểm trình duyệt thật đạt đủ 6/6 frame, mỗi frame đủ 7 camera, không có lỗi script bổ sung và không thay đổi annotation trong lúc kiểm.
+
+Lần đo trước phiên lo4, với lo1/lo6 đã xuất: 990 box trong 50 m, 1.090 dòng cờ trên 836 box. Lo1 còn L-XY; lo6 còn L-Z trên Cyclist: 54 nền hợp lệ, residual trung vị +0,5475 m. Tại thời điểm đó lo2–lo5 dùng pre-label gốc. Các số giảm không tự chứng minh lô đạt, vì có xóa box và chỉ giữ một phần phép sửa.

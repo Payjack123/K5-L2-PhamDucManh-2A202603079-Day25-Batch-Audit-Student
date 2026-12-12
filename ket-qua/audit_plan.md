@@ -84,3 +84,10 @@ Chưa có thay đổi so với nội dung kế hoạch được duyệt. Sau khi
 - Giữ nguyên ba phần: giả thuyết/ngưỡng, cách rút mẫu và điều kiện dừng sau khi khóa; mọi thay đổi tiếp theo có giờ và lý do.
 - Chạy `python -m labkit --checkpoint plan`. Mốc này kiểm cấu trúc tệp; nội dung kế hoạch cần người học đọc lại.
 - Khi người học đã kiểm xong, thực hiện lần lượt `git add TEAM.md ket-qua/audit_plan.md`, commit và push. Giờ khóa là lần push thực tế được GitHub ghi nhận, theo hạn T2 trong lịch lab.
+
+
+### Bổ sung phiên kiểm lo6 · thay đổi 23:59 ngày 11/12/2026 (Asia/Saigon)
+
+Giữ nguyên giả thuyết và ngưỡng T2. Lo6 phát sinh box ma ở gương/đầu xe buýt, vùng xe gắn cảm biến và bụi cây; vì vậy điều chuyển bốn lượt dự phòng của lo1–lo4 sang lo6. Phân bổ kế hoạch mới: lo1–lo5 mỗi lô 6 lượt, lo6 10 lượt, tổng vẫn 40; lo6 có 7 lượt vòng 2 (gồm một lần mở lại bản thử) và 3 lượt vòng 3. Mẫu Cyclist pp487 ban đầu dự trữ vòng 3 đã dùng để quyết định sửa riêng; không tính nó là mẫu xác minh độc lập. Các box khác sau sửa được mở là Car pp81 và Cyclist pp152; pp152 phát hiện E6 nên phép dịch hàng loạt Cyclist được thu hẹp.
+
+Có 10 lượt mới đã ghi thật trong audit_log.csv; các lượt người học đã dùng ở ba frame đầu lo1 vẫn chưa có số chính xác. Do đó tổng ngân sách thực tế chưa xác định, không kết luận còn 30 lượt hoặc đã tuân thủ 40 lượt. Ngưỡng bảo toàn khi thử phép hạ: box có ít nhất 15 điểm cũ và mất hơn 25% điểm cũ thì giữ nguyên để chờ kiểm; đây là điều kiện giữ phép sửa, không đổi ngưỡng chẩn đoán T2.

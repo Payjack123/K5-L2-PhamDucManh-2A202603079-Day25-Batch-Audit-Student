@@ -1,0 +1,4379 @@
+[
+  {
+    "lot": "lo1",
+    "flag": true,
+    "type": "L-XY",
+    "evidence": {
+      "classes": {
+        "Car": {
+          "n": 94,
+          "median_vector_kitti": [
+            -0.0898259952545164,
+            -0.2158152373304989
+          ],
+          "median_vector_vf": [
+            -0.2158152373304989,
+            0.0898259952545164
+          ],
+          "median_norm": 0.23376254209664124,
+          "coherent_ratio": 0.2553191489361702,
+          "median_vector_local": [
+            -0.7629696368598664,
+            0.1232816372094673
+          ],
+          "peer_vector_vf": [
+            -0.08680845794677783,
+            0.2191266578674318
+          ],
+          "peer_lots": [
+            "lo2",
+            "lo3",
+            "lo4",
+            "lo5",
+            "lo6"
+          ],
+          "peer_difference_m": 0.18265106208040252,
+          "candidate": false,
+          "status": "below_threshold"
+        },
+        "Truck": {
+          "n": 1,
+          "median_vector_kitti": [
+            0.5988888113629773,
+            -0.8075797179133524
+          ],
+          "median_vector_vf": [
+            -0.8075797179133524,
+            -0.5988888113629773
+          ],
+          "median_norm": 1.0054117610018145,
+          "coherent_ratio": 1.0,
+          "median_vector_local": [
+            -0.5883870875632261,
+            0.815262806921568
+          ],
+          "peer_vector_vf": null,
+          "peer_lots": [],
+          "peer_difference_m": null,
+          "candidate": false,
+          "status": "insufficient_samples"
+        },
+        "Cyclist": {
+          "n": 22,
+          "median_vector_kitti": [
+            -0.18740639266967785,
+            0.25208276901245164
+          ],
+          "median_vector_vf": [
+            0.25208276901245164,
+            0.18740639266967785
+          ],
+          "median_norm": 0.3141128434917084,
+          "coherent_ratio": 0.7272727272727273,
+          "median_vector_local": [
+            -0.10208453442857354,
+            0.06556686948086898
+          ],
+          "peer_vector_vf": [
+            0.018135197448730267,
+            0.004234288692474386
+          ],
+          "peer_lots": [
+            "lo2",
+            "lo3",
+            "lo4",
+            "lo5",
+            "lo6"
+          ],
+          "peer_difference_m": 0.2971253707040144,
+          "candidate": true,
+          "status": "candidate_requires_visual_confirmation"
+        },
+        "Pedestrian": {
+          "n": 2,
+          "median_vector_kitti": [
+            -0.15703361587524434,
+            0.33205468978881836
+          ],
+          "median_vector_vf": [
+            0.33205468978881836,
+            0.15703361587524434
+          ],
+          "median_norm": 0.3673144069126641,
+          "coherent_ratio": 1.0,
+          "median_vector_local": [
+            0.04204301174123121,
+            -0.23538516013724098
+          ],
+          "peer_vector_vf": [
+            0.021660913085938205,
+            -0.009961557006835875
+          ],
+          "peer_lots": [
+            "lo2"
+          ],
+          "peer_difference_m": 0.3524651534290919,
+          "candidate": false,
+          "status": "insufficient_samples"
+        }
+      },
+      "thresholds": {
+        "median_vector_norm_gt_m": 0.3,
+        "coherent_ratio_ge": 0.6,
+        "peer_vector_difference_gt_m": 0.2,
+        "min_points_inside": 15
+      },
+      "min_class_n": 10,
+      "min_peer_lots": 2,
+      "requires_visual_confirmation": true,
+      "statistics": {
+        "Car": {
+          "n": 117,
+          "median_base": -1.7196500000000001,
+          "median_size": {
+            "l": 4.0759,
+            "w": 1.749,
+            "h": 1.4987
+          },
+          "inside_table_ratio": 0.6153846153846154,
+          "outside_size_ratio": {
+            "l": {
+              "below": 0.2222222222222222,
+              "above": 0.0
+            },
+            "w": {
+              "below": 0.3162393162393162,
+              "above": 0.017094017094017096
+            },
+            "h": {
+              "below": 0.008547008547008548,
+              "above": 0.0
+            }
+          },
+          "median_point_count": 60.0,
+          "ground": {
+            "n": 109,
+            "missing": 8,
+            "median_residual": 0.048832462692260714,
+            "positive_ratio": 0.1926605504587156,
+            "negative_ratio": 0.12844036697247707
+          },
+          "xy": {
+            "n": 94,
+            "median_vector_kitti": [
+              -0.0898259952545164,
+              -0.2158152373304989
+            ],
+            "median_vector_vf": [
+              -0.2158152373304989,
+              0.0898259952545164
+            ],
+            "median_norm": 0.23376254209664124,
+            "coherent_ratio": 0.2553191489361702,
+            "median_vector_local": [
+              -0.7629696368598664,
+              0.1232816372094673
+            ]
+          },
+          "heading": {
+            "n": 0,
+            "missing": 0,
+            "opposite_ratio": null
+          },
+          "candidate_rates": {
+            "E1": {
+              "count": 0,
+              "eligible": 0,
+              "rate": null
+            },
+            "E2": {
+              "count": 35,
+              "eligible": 109,
+              "rate": 0.3211009174311927
+            },
+            "E3": {
+              "count": 1,
+              "eligible": 117,
+              "rate": 0.008547008547008548
+            },
+            "E6": {
+              "count": 8,
+              "eligible": 117,
+              "rate": 0.06837606837606838
+            },
+            "E7": {
+              "count": 91,
+              "eligible": 94,
+              "rate": 0.9680851063829787
+            }
+          },
+          "by_range": {
+            "0-15m": {
+              "n": 21,
+              "candidate_counts": {
+                "E1": 0,
+                "E2": 3,
+                "E3": 0,
+                "E6": 1,
+                "E7": 19
+              }
+            },
+            "15-30m": {
+              "n": 47,
+              "candidate_counts": {
+                "E1": 0,
+                "E2": 14,
+                "E3": 1,
+                "E6": 5,
+                "E7": 37
+              }
+            },
+            "30-50m": {
+              "n": 49,
+              "candidate_counts": {
+                "E1": 0,
+                "E2": 18,
+                "E3": 0,
+                "E6": 2,
+                "E7": 35
+              }
+            }
+          }
+        },
+        "Truck": {
+          "n": 1,
+          "median_base": -1.8854332523056796,
+          "median_size": {
+            "l": 5.9695359630102764,
+            "w": 2.30390885385499,
+            "h": 2.217930254064769
+          },
+          "inside_table_ratio": 1.0,
+          "outside_size_ratio": {
+            "l": {
+              "below": 0.0,
+              "above": 0.0
+            },
+            "w": {
+              "below": 0.0,
+              "above": 0.0
+            },
+            "h": {
+              "below": 0.0,
+              "above": 0.0
+            }
+          },
+          "median_point_count": 1169.0,
+          "ground": {
+            "n": 1,
+            "missing": 0,
+            "median_residual": -0.4060926990219882,
+            "positive_ratio": 0.0,
+            "negative_ratio": 1.0
+          },
+          "xy": {
+            "n": 1,
+            "median_vector_kitti": [
+              0.5988888113629773,
+              -0.8075797179133524
+            ],
+            "median_vector_vf": [
+              -0.8075797179133524,
+              -0.5988888113629773
+            ],
+            "median_norm": 1.0054117610018145,
+            "coherent_ratio": 1.0,
+            "median_vector_local": [
+              -0.5883870875632261,
+              0.815262806921568
+            ]
+          },
+          "heading": {
+            "n": 0,
+            "missing": 0,
+            "opposite_ratio": null
+          },
+          "candidate_rates": {
+            "E1": {
+              "count": 0,
+              "eligible": 0,
+              "rate": null
+            },
+            "E2": {
+              "count": 1,
+              "eligible": 1,
+              "rate": 1.0
+            },
+            "E3": {
+              "count": 0,
+              "eligible": 1,
+              "rate": 0.0
+            },
+            "E6": {
+              "count": 0,
+              "eligible": 1,
+              "rate": 0.0
+            },
+            "E7": {
+              "count": 1,
+              "eligible": 1,
+              "rate": 1.0
+            }
+          },
+          "by_range": {
+            "0-15m": {
+              "n": 0,
+              "candidate_counts": {
+                "E1": 0,
+                "E2": 0,
+                "E3": 0,
+                "E6": 0,
+                "E7": 0
+              }
+            },
+            "15-30m": {
+              "n": 1,
+              "candidate_counts": {
+                "E1": 0,
+                "E2": 1,
+                "E3": 0,
+                "E6": 0,
+                "E7": 1
+              }
+            },
+            "30-50m": {
+              "n": 0,
+              "candidate_counts": {
+                "E1": 0,
+                "E2": 0,
+                "E3": 0,
+                "E6": 0,
+                "E7": 0
+              }
+            }
+          }
+        },
+        "Cyclist": {
+          "n": 27,
+          "median_base": -1.1784,
+          "median_size": {
+            "l": 1.862,
+            "w": 0.6974,
+            "h": 1.7438
+          },
+          "inside_table_ratio": 0.9629629629629629,
+          "outside_size_ratio": {
+            "l": {
+              "below": 0.037037037037037035,
+              "above": 0.0
+            },
+            "w": {
+              "below": 0.0,
+              "above": 0.0
+            },
+            "h": {
+              "below": 0.0,
+              "above": 0.0
+            }
+          },
+          "median_point_count": 52.0,
+          "ground": {
+            "n": 27,
+            "missing": 0,
+            "median_residual": 0.44687034416198723,
+            "positive_ratio": 0.5925925925925926,
+            "negative_ratio": 0.07407407407407407
+          },
+          "xy": {
+            "n": 22,
+            "median_vector_kitti": [
+              -0.18740639266967785,
+              0.25208276901245164
+            ],
+            "median_vector_vf": [
+              0.25208276901245164,
+              0.18740639266967785
+            ],
+            "median_norm": 0.3141128434917084,
+            "coherent_ratio": 0.7272727272727273,
+            "median_vector_local": [
+              -0.10208453442857354,
+              0.06556686948086898
+            ]
+          },
+          "heading": {
+            "n": 16,
+            "missing": 11,
+            "opposite_ratio": 0.3125
+          },
+          "candidate_rates": {
+            "E1": {
+              "count": 5,
+              "eligible": 16,
+              "rate": 0.3125
+            },
+            "E2": {
+              "count": 18,
+              "eligible": 27,
+              "rate": 0.6666666666666666
+            },
+            "E3": {
+              "count": 0,
+              "eligible": 27,
+              "rate": 0.0
+            },
+            "E6": {
+              "count": 3,
+              "eligible": 27,
+              "rate": 0.1111111111111111
+            },
+            "E7": {
+              "count": 16,
+              "eligible": 22,
+              "rate": 0.7272727272727273
+            }
+          },
+          "by_range": {
+            "0-15m": {
+              "n": 5,
+              "candidate_counts": {
+                "E1": 0,
+                "E2": 4,
+                "E3": 0,
+                "E6": 0,
+                "E7": 4
+              }
+            },
+            "15-30m": {
+              "n": 17,
+              "candidate_counts": {
+                "E1": 3,
+                "E2": 12,
+                "E3": 0,
+                "E6": 2,
+                "E7": 10
+              }
+            },
+            "30-50m": {
+              "n": 5,
+              "candidate_counts": {
+                "E1": 2,
+                "E2": 2,
+                "E3": 0,
+                "E6": 1,
+                "E7": 2
+              }
+            }
+          }
+        },
+        "Pedestrian": {
+          "n": 7,
+          "median_base": -1.13995,
+          "median_size": {
+            "l": 0.8786,
+            "w": 0.8198,
+            "h": 1.7168
+          },
+          "inside_table_ratio": 0.7142857142857143,
+          "outside_size_ratio": {
+            "l": {
+              "below": 0.0,
+              "above": 0.14285714285714285
+            },
+            "w": {
+              "below": 0.0,
+              "above": 0.0
+            },
+            "h": {
+              "below": 0.0,
+              "above": 0.14285714285714285
+            }
+          },
+          "median_point_count": 8.0,
+          "ground": {
+            "n": 7,
+            "missing": 0,
+            "median_residual": 0.015300182914733895,
+            "positive_ratio": 0.14285714285714285,
+            "negative_ratio": 0.2857142857142857
+          },
+          "xy": {
+            "n": 2,
+            "median_vector_kitti": [
+              -0.15703361587524434,
+              0.33205468978881836
+            ],
+            "median_vector_vf": [
+              0.33205468978881836,
+              0.15703361587524434
+            ],
+            "median_norm": 0.3673144069126641,
+            "coherent_ratio": 1.0,
+            "median_vector_local": [
+              0.04204301174123121,
+              -0.23538516013724098
+            ]
+          },
+          "heading": {
+            "n": 0,
+            "missing": 0,
+            "opposite_ratio": null
+          },
+          "candidate_rates": {
+            "E1": {
+              "count": 0,
+              "eligible": 0,
+              "rate": null
+            },
+            "E2": {
+              "count": 3,
+              "eligible": 7,
+              "rate": 0.42857142857142855
+            },
+            "E3": {
+              "count": 0,
+              "eligible": 7,
+              "rate": 0.0
+            },
+            "E6": {
+              "count": 2,
+              "eligible": 7,
+              "rate": 0.2857142857142857
+            },
+            "E7": {
+              "count": 1,
+              "eligible": 2,
+              "rate": 0.5
+            }
+          },
+          "by_range": {
+            "0-15m": {
+              "n": 1,
+              "candidate_counts": {
+                "E1": 0,
+                "E2": 0,
+                "E3": 0,
+                "E6": 0,
+                "E7": 1
+              }
+            },
+            "15-30m": {
+              "n": 2,
+              "candidate_counts": {
+                "E1": 0,
+                "E2": 1,
+                "E3": 0,
+                "E6": 1,
+                "E7": 0
+              }
+            },
+            "30-50m": {
+              "n": 4,
+              "candidate_counts": {
+                "E1": 0,
+                "E2": 2,
+                "E3": 0,
+                "E6": 1,
+                "E7": 0
+              }
+            }
+          }
+        }
+      },
+      "unmeasured_codes": [
+        "E4",
+        "E5",
+        "E8"
+      ],
+      "max_range_m": 50.0
+    },
+    "rule": "batch_rule_xy"
+  },
+  {
+    "lot": "lo2",
+    "flag": false,
+    "type": "L-NONE",
+    "evidence": {
+      "statistics": {
+        "Car": {
+          "n": 61,
+          "median_base": -1.75265,
+          "median_size": {
+            "l": 4.3863,
+            "w": 1.8267,
+            "h": 1.559
+          },
+          "inside_table_ratio": 0.5081967213114754,
+          "outside_size_ratio": {
+            "l": {
+              "below": 0.01639344262295082,
+              "above": 0.01639344262295082
+            },
+            "w": {
+              "below": 0.21311475409836064,
+              "above": 0.09836065573770492
+            },
+            "h": {
+              "below": 0.18032786885245902,
+              "above": 0.03278688524590164
+            }
+          },
+          "median_point_count": 94.0,
+          "ground": {
+            "n": 55,
+            "missing": 6,
+            "median_residual": 0.07913370018005361,
+            "positive_ratio": 0.03636363636363636,
+            "negative_ratio": 0.09090909090909091
+          },
+          "xy": {
+            "n": 56,
+            "median_vector_kitti": [
+              -0.6084303114891052,
+              -0.08680845794677783
+            ],
+            "median_vector_vf": [
+              -0.08680845794677783,
+              0.6084303114891052
+            ],
+            "median_norm": 0.6145918583172307,
+            "coherent_ratio": 0.48214285714285715,
+            "median_vector_local": [
+              -0.4916426513851715,
+              0.23708054807614823
+            ]
+          },
+          "heading": {
+            "n": 0,
+            "missing": 0,
+            "opposite_ratio": null
+          },
+          "candidate_rates": {
+            "E1": {
+              "count": 0,
+              "eligible": 0,
+              "rate": null
+            },
+            "E2": {
+              "count": 7,
+              "eligible": 55,
+              "rate": 0.12727272727272726
+            },
+            "E3": {
+              "count": 1,
+              "eligible": 61,
+              "rate": 0.01639344262295082
+            },
+            "E6": {
+              "count": 0,
+              "eligible": 61,
+              "rate": 0.0
+            },
+            "E7": {
+              "count": 56,
+              "eligible": 56,
+              "rate": 1.0
+            }
+          },
+          "by_range": {
+            "0-15m": {
+              "n": 17,
+              "candidate_counts": {
+                "E1": 0,
+                "E2": 1,
+                "E3": 0,
+                "E6": 0,
+                "E7": 17
+              }
+            },
+            "15-30m": {
+              "n": 17,
+              "candidate_counts": {
+                "E1": 0,
+                "E2": 3,
+                "E3": 0,
+                "E6": 0,
+                "E7": 17
+              }
+            },
+            "30-50m": {
+              "n": 27,
+              "candidate_counts": {
+                "E1": 0,
+                "E2": 3,
+                "E3": 1,
+                "E6": 0,
+                "E7": 22
+              }
+            }
+          }
+        },
+        "Truck": {
+          "n": 8,
+          "median_base": -1.6654749999999998,
+          "median_size": {
+            "l": 4.81115,
+            "w": 1.9291,
+            "h": 1.9567999999999999
+          },
+          "inside_table_ratio": 1.0,
+          "outside_size_ratio": {
+            "l": {
+              "below": 0.0,
+              "above": 0.0
+            },
+            "w": {
+              "below": 0.0,
+              "above": 0.0
+            },
+            "h": {
+              "below": 0.0,
+              "above": 0.0
+            }
+          },
+          "median_point_count": 402.5,
+          "ground": {
+            "n": 6,
+            "missing": 2,
+            "median_residual": -0.08030852108001718,
+            "positive_ratio": 0.0,
+            "negative_ratio": 0.16666666666666666
+          },
+          "xy": {
+            "n": 8,
+            "median_vector_kitti": [
+              -0.07930177693367008,
+              0.20748667421340972
+            ],
+            "median_vector_vf": [
+              0.20748667421340972,
+              0.07930177693367008
+            ],
+            "median_norm": 0.22212494637248467,
+            "coherent_ratio": 0.25,
+            "median_vector_local": [
+              -0.5502896395379314,
+              -0.16199909421154357
+            ]
+          },
+          "heading": {
+            "n": 0,
+            "missing": 0,
+            "opposite_ratio": null
+          },
+          "candidate_rates": {
+            "E1": {
+              "count": 0,
+              "eligible": 0,
+              "rate": null
+            },
+            "E2": {
+              "count": 1,
+              "eligible": 6,
+              "rate": 0.16666666666666666
+            },
+            "E3": {
+              "count": 0,
+              "eligible": 8,
+              "rate": 0.0
+            },
+            "E6": {
+              "count": 0,
+              "eligible": 8,
+              "rate": 0.0
+            },
+            "E7": {
+              "count": 8,
+              "eligible": 8,
+              "rate": 1.0
+            }
+          },
+          "by_range": {
+            "0-15m": {
+              "n": 3,
+              "candidate_counts": {
+                "E1": 0,
+                "E2": 0,
+                "E3": 0,
+                "E6": 0,
+                "E7": 3
+              }
+            },
+            "15-30m": {
+              "n": 3,
+              "candidate_counts": {
+                "E1": 0,
+                "E2": 1,
+                "E3": 0,
+                "E6": 0,
+                "E7": 3
+              }
+            },
+            "30-50m": {
+              "n": 2,
+              "candidate_counts": {
+                "E1": 0,
+                "E2": 0,
+                "E3": 0,
+                "E6": 0,
+                "E7": 2
+              }
+            }
+          }
+        },
+        "Bus": {
+          "n": 2,
+          "median_base": -1.3993000000000002,
+          "median_size": {
+            "l": 9.35635,
+            "w": 2.9343,
+            "h": 3.0391000000000004
+          },
+          "inside_table_ratio": 0.5,
+          "outside_size_ratio": {
+            "l": {
+              "below": 0.5,
+              "above": 0.0
+            },
+            "w": {
+              "below": 0.0,
+              "above": 0.0
+            },
+            "h": {
+              "below": 0.0,
+              "above": 0.0
+            }
+          },
+          "median_point_count": 364.5,
+          "ground": {
+            "n": 2,
+            "missing": 0,
+            "median_residual": 0.1329791337966918,
+            "positive_ratio": 0.0,
+            "negative_ratio": 0.0
+          },
+          "xy": {
+            "n": 2,
+            "median_vector_kitti": [
+              2.3395579666137705,
+              0.5842301742553708
+            ],
+            "median_vector_vf": [
+              0.5842301742553708,
+              -2.3395579666137705
+            ],
+            "median_norm": 2.4114013302759085,
+            "coherent_ratio": 0.5,
+            "median_vector_local": [
+              -3.5499256789281506,
+              0.6274554692710632
+            ]
+          },
+          "heading": {
+            "n": 0,
+            "missing": 0,
+            "opposite_ratio": null
+          },
+          "candidate_rates": {
+            "E1": {
+              "count": 0,
+              "eligible": 0,
+              "rate": null
+            },
+            "E2": {
+              "count": 0,
+              "eligible": 2,
+              "rate": 0.0
+            },
+            "E3": {
+              "count": 1,
+              "eligible": 2,
+              "rate": 0.5
+            },
+            "E6": {
+              "count": 0,
+              "eligible": 2,
+              "rate": 0.0
+            },
+            "E7": {
+              "count": 2,
+              "eligible": 2,
+              "rate": 1.0
+            }
+          },
+          "by_range": {
+            "0-15m": {
+              "n": 0,
+              "candidate_counts": {
+                "E1": 0,
+                "E2": 0,
+                "E3": 0,
+                "E6": 0,
+                "E7": 0
+              }
+            },
+            "15-30m": {
+              "n": 0,
+              "candidate_counts": {
+                "E1": 0,
+                "E2": 0,
+                "E3": 0,
+                "E6": 0,
+                "E7": 0
+              }
+            },
+            "30-50m": {
+              "n": 2,
+              "candidate_counts": {
+                "E1": 0,
+                "E2": 0,
+                "E3": 1,
+                "E6": 0,
+                "E7": 2
+              }
+            }
+          }
+        },
+        "Cyclist": {
+          "n": 30,
+          "median_base": -1.4419749999999998,
+          "median_size": {
+            "l": 1.94675,
+            "w": 0.7827999999999999,
+            "h": 1.47595
+          },
+          "inside_table_ratio": 0.5333333333333333,
+          "outside_size_ratio": {
+            "l": {
+              "below": 0.2,
+              "above": 0.0
+            },
+            "w": {
+              "below": 0.0,
+              "above": 0.0
+            },
+            "h": {
+              "below": 0.3333333333333333,
+              "above": 0.0
+            }
+          },
+          "median_point_count": 47.5,
+          "ground": {
+            "n": 28,
+            "missing": 2,
+            "median_residual": 0.11612130718231206,
+            "positive_ratio": 0.17857142857142858,
+            "negative_ratio": 0.0
+          },
+          "xy": {
+            "n": 26,
+            "median_vector_kitti": [
+              -0.11488864898681772,
+              0.02104730682372935
+            ],
+            "median_vector_vf": [
+              0.02104730682372935,
+              0.11488864898681772
+            ],
+            "median_norm": 0.11680064550570093,
+            "coherent_ratio": 0.5384615384615384,
+            "median_vector_local": [
+              -0.0065168105769744765,
+              0.04357284805683834
+            ]
+          },
+          "heading": {
+            "n": 3,
+            "missing": 27,
+            "opposite_ratio": 0.0
+          },
+          "candidate_rates": {
+            "E1": {
+              "count": 0,
+              "eligible": 3,
+              "rate": 0.0
+            },
+            "E2": {
+              "count": 5,
+              "eligible": 28,
+              "rate": 0.17857142857142858
+            },
+            "E3": {
+              "count": 8,
+              "eligible": 30,
+              "rate": 0.26666666666666666
+            },
+            "E6": {
+              "count": 0,
+              "eligible": 30,
+              "rate": 0.0
+            },
+            "E7": {
+              "count": 9,
+              "eligible": 26,
+              "rate": 0.34615384615384615
+            }
+          },
+          "by_range": {
+            "0-15m": {
+              "n": 3,
+              "candidate_counts": {
+                "E1": 0,
+                "E2": 0,
+                "E3": 0,
+                "E6": 0,
+                "E7": 1
+              }
+            },
+            "15-30m": {
+              "n": 16,
+              "candidate_counts": {
+                "E1": 0,
+                "E2": 4,
+                "E3": 4,
+                "E6": 0,
+                "E7": 5
+              }
+            },
+            "30-50m": {
+              "n": 11,
+              "candidate_counts": {
+                "E1": 0,
+                "E2": 1,
+                "E3": 4,
+                "E6": 0,
+                "E7": 3
+              }
+            }
+          }
+        },
+        "Pedestrian": {
+          "n": 13,
+          "median_base": -1.4068,
+          "median_size": {
+            "l": 0.7198,
+            "w": 0.7028,
+            "h": 1.6652
+          },
+          "inside_table_ratio": 1.0,
+          "outside_size_ratio": {
+            "l": {
+              "below": 0.0,
+              "above": 0.0
+            },
+            "w": {
+              "below": 0.0,
+              "above": 0.0
+            },
+            "h": {
+              "below": 0.0,
+              "above": 0.0
+            }
+          },
+          "median_point_count": 22.0,
+          "ground": {
+            "n": 13,
+            "missing": 0,
+            "median_residual": 0.16861745872497558,
+            "positive_ratio": 0.15384615384615385,
+            "negative_ratio": 0.0
+          },
+          "xy": {
+            "n": 11,
+            "median_vector_kitti": [
+              0.009961557006835875,
+              0.021660913085938205
+            ],
+            "median_vector_vf": [
+              0.021660913085938205,
+              -0.009961557006835875
+            ],
+            "median_norm": 0.02384172337976032,
+            "coherent_ratio": 0.2727272727272727,
+            "median_vector_local": [
+              -0.0011159649763182189,
+              -0.007407468004855917
+            ]
+          },
+          "heading": {
+            "n": 0,
+            "missing": 0,
+            "opposite_ratio": null
+          },
+          "candidate_rates": {
+            "E1": {
+              "count": 0,
+              "eligible": 0,
+              "rate": null
+            },
+            "E2": {
+              "count": 2,
+              "eligible": 13,
+              "rate": 0.15384615384615385
+            },
+            "E3": {
+              "count": 0,
+              "eligible": 13,
+              "rate": 0.0
+            },
+            "E6": {
+              "count": 1,
+              "eligible": 13,
+              "rate": 0.07692307692307693
+            },
+            "E7": {
+              "count": 1,
+              "eligible": 11,
+              "rate": 0.09090909090909091
+            }
+          },
+          "by_range": {
+            "0-15m": {
+              "n": 3,
+              "candidate_counts": {
+                "E1": 0,
+                "E2": 1,
+                "E3": 0,
+                "E6": 0,
+                "E7": 0
+              }
+            },
+            "15-30m": {
+              "n": 5,
+              "candidate_counts": {
+                "E1": 0,
+                "E2": 0,
+                "E3": 0,
+                "E6": 0,
+                "E7": 0
+              }
+            },
+            "30-50m": {
+              "n": 5,
+              "candidate_counts": {
+                "E1": 0,
+                "E2": 1,
+                "E3": 0,
+                "E6": 1,
+                "E7": 1
+              }
+            }
+          }
+        }
+      },
+      "evaluations": [
+        {
+          "rule": "batch_rule_base",
+          "flag": false,
+          "type": "L-NONE",
+          "evidence": {
+            "classes": {
+              "Car": {
+                "n": 55,
+                "missing": 6,
+                "median_residual": 0.07913370018005361,
+                "positive_ratio": 0.03636363636363636,
+                "negative_ratio": 0.09090909090909091,
+                "peer_median_residual": 0.07846454315185536,
+                "peer_lots": [
+                  "lo1",
+                  "lo3",
+                  "lo4",
+                  "lo5",
+                  "lo6"
+                ],
+                "peer_difference": 0.0006691570281982528,
+                "same_sign_ratio": 0.03636363636363636,
+                "candidate": false,
+                "status": "below_threshold",
+                "reference_base": -1.74,
+                "reference_base_warning": false
+              },
+              "Truck": {
+                "n": 6,
+                "missing": 2,
+                "median_residual": -0.08030852108001718,
+                "positive_ratio": 0.0,
+                "negative_ratio": 0.16666666666666666,
+                "peer_median_residual": null,
+                "peer_lots": [],
+                "peer_difference": null,
+                "same_sign_ratio": 0.16666666666666666,
+                "candidate": false,
+                "status": "insufficient_samples",
+                "reference_base": -1.65,
+                "reference_base_warning": false
+              },
+              "Bus": {
+                "n": 2,
+                "missing": 0,
+                "median_residual": 0.1329791337966918,
+                "positive_ratio": 0.0,
+                "negative_ratio": 0.0,
+                "peer_median_residual": null,
+                "peer_lots": [],
+                "peer_difference": null,
+                "same_sign_ratio": 0.0,
+                "candidate": false,
+                "status": "insufficient_samples",
+                "reference_base": -1.73,
+                "reference_base_warning": true
+              },
+              "Cyclist": {
+                "n": 28,
+                "missing": 2,
+                "median_residual": 0.11612130718231206,
+                "positive_ratio": 0.17857142857142858,
+                "negative_ratio": 0.0,
+                "peer_median_residual": 0.212536392402649,
+                "peer_lots": [
+                  "lo1",
+                  "lo3",
+                  "lo4",
+                  "lo5",
+                  "lo6"
+                ],
+                "peer_difference": 0.09641508522033693,
+                "same_sign_ratio": 0.17857142857142858,
+                "candidate": false,
+                "status": "below_threshold",
+                "reference_base": -1.56,
+                "reference_base_warning": false
+              },
+              "Pedestrian": {
+                "n": 13,
+                "missing": 0,
+                "median_residual": 0.16861745872497558,
+                "positive_ratio": 0.15384615384615385,
+                "negative_ratio": 0.0,
+                "peer_median_residual": 0.49401978864669793,
+                "peer_lots": [
+                  "lo5"
+                ],
+                "peer_difference": 0.32540232992172236,
+                "same_sign_ratio": 0.15384615384615385,
+                "candidate": false,
+                "status": "insufficient_peer_lots",
+                "reference_base": -1.46,
+                "reference_base_warning": false
+              }
+            },
+            "thresholds": {
+              "median_residual_abs_gt_m": 0.3,
+              "same_sign_ratio_ge": 0.6,
+              "peer_difference_ge_m": 0.2
+            },
+            "min_class_n": 10,
+            "min_peer_lots": 2,
+            "requires_visual_confirmation": true,
+            "median_base_car": -1.75265,
+            "n_car": 61,
+            "median_base_truck": -1.6654749999999998,
+            "n_truck": 8,
+            "median_base_bus": -1.3993000000000002,
+            "n_bus": 2,
+            "median_base_cyclist": -1.4419749999999998,
+            "n_cyclist": 30,
+            "median_base_pedestrian": -1.4068,
+            "n_pedestrian": 13
+          }
+        },
+        {
+          "rule": "batch_rule_size",
+          "flag": false,
+          "type": "L-NONE",
+          "evidence": {
+            "classes": {
+              "Car": {
+                "n": 61,
+                "axes": {
+                  "l": {
+                    "median": 4.3863,
+                    "table_range": [
+                      3.8,
+                      5.3
+                    ],
+                    "direction": null,
+                    "outside_same_side_ratio": 0.0,
+                    "peer_median": 4.0191,
+                    "relative_difference": 0.09136373815033227,
+                    "candidate": false
+                  },
+                  "w": {
+                    "median": 1.8267,
+                    "table_range": [
+                      1.7,
+                      2.1
+                    ],
+                    "direction": null,
+                    "outside_same_side_ratio": 0.0,
+                    "peer_median": 1.7367,
+                    "relative_difference": 0.0518224218345138,
+                    "candidate": false
+                  },
+                  "h": {
+                    "median": 1.559,
+                    "table_range": [
+                      1.4,
+                      2.1
+                    ],
+                    "direction": null,
+                    "outside_same_side_ratio": 0.0,
+                    "peer_median": 1.4958,
+                    "relative_difference": 0.04225163791950792,
+                    "candidate": false
+                  }
+                },
+                "peer_lots": [
+                  "lo1",
+                  "lo3",
+                  "lo4",
+                  "lo5",
+                  "lo6"
+                ],
+                "candidate": false,
+                "status": "below_threshold"
+              },
+              "Truck": {
+                "n": 8,
+                "axes": {
+                  "l": {
+                    "median": 4.81115,
+                    "table_range": [
+                      2.0,
+                      16.0
+                    ],
+                    "direction": null,
+                    "outside_same_side_ratio": 0.0,
+                    "peer_median": null,
+                    "relative_difference": null,
+                    "candidate": false
+                  },
+                  "w": {
+                    "median": 1.9291,
+                    "table_range": [
+                      1.5,
+                      2.6
+                    ],
+                    "direction": null,
+                    "outside_same_side_ratio": 0.0,
+                    "peer_median": null,
+                    "relative_difference": null,
+                    "candidate": false
+                  },
+                  "h": {
+                    "median": 1.9567999999999999,
+                    "table_range": [
+                      0.8,
+                      4.1
+                    ],
+                    "direction": null,
+                    "outside_same_side_ratio": 0.0,
+                    "peer_median": null,
+                    "relative_difference": null,
+                    "candidate": false
+                  }
+                },
+                "peer_lots": [],
+                "candidate": false,
+                "status": "insufficient_samples"
+              },
+              "Bus": {
+                "n": 2,
+                "axes": {
+                  "l": {
+                    "median": 9.35635,
+                    "table_range": [
+                      10.0,
+                      18.5
+                    ],
+                    "direction": "below",
+                    "outside_same_side_ratio": 0.5,
+                    "peer_median": null,
+                    "relative_difference": null,
+                    "candidate": false
+                  },
+                  "w": {
+                    "median": 2.9343,
+                    "table_range": [
+                      2.5,
+                      3.1
+                    ],
+                    "direction": null,
+                    "outside_same_side_ratio": 0.0,
+                    "peer_median": null,
+                    "relative_difference": null,
+                    "candidate": false
+                  },
+                  "h": {
+                    "median": 3.0391000000000004,
+                    "table_range": [
+                      3.0,
+                      3.5
+                    ],
+                    "direction": null,
+                    "outside_same_side_ratio": 0.0,
+                    "peer_median": null,
+                    "relative_difference": null,
+                    "candidate": false
+                  }
+                },
+                "peer_lots": [],
+                "candidate": false,
+                "status": "insufficient_samples"
+              },
+              "Cyclist": {
+                "n": 30,
+                "axes": {
+                  "l": {
+                    "median": 1.94675,
+                    "table_range": [
+                      1.6,
+                      3.5
+                    ],
+                    "direction": null,
+                    "outside_same_side_ratio": 0.0,
+                    "peer_median": 1.886,
+                    "relative_difference": 0.03221102863202541,
+                    "candidate": false
+                  },
+                  "w": {
+                    "median": 0.7827999999999999,
+                    "table_range": [
+                      0.5,
+                      1.5
+                    ],
+                    "direction": null,
+                    "outside_same_side_ratio": 0.0,
+                    "peer_median": 0.6974,
+                    "relative_difference": 0.12245483223401199,
+                    "candidate": false
+                  },
+                  "h": {
+                    "median": 1.47595,
+                    "table_range": [
+                      1.4,
+                      2.0
+                    ],
+                    "direction": null,
+                    "outside_same_side_ratio": 0.0,
+                    "peer_median": 1.7512,
+                    "relative_difference": 0.1571779351301964,
+                    "candidate": false
+                  }
+                },
+                "peer_lots": [
+                  "lo1",
+                  "lo3",
+                  "lo4",
+                  "lo5",
+                  "lo6"
+                ],
+                "candidate": false,
+                "status": "below_threshold"
+              },
+              "Pedestrian": {
+                "n": 13,
+                "axes": {
+                  "l": {
+                    "median": 0.7198,
+                    "table_range": [
+                      0.3,
+                      0.9
+                    ],
+                    "direction": null,
+                    "outside_same_side_ratio": 0.0,
+                    "peer_median": 0.98245,
+                    "relative_difference": 0.26734184945798767,
+                    "candidate": false
+                  },
+                  "w": {
+                    "median": 0.7028,
+                    "table_range": [
+                      0.3,
+                      0.9
+                    ],
+                    "direction": null,
+                    "outside_same_side_ratio": 0.0,
+                    "peer_median": 0.7165,
+                    "relative_difference": 0.01912072575017454,
+                    "candidate": false
+                  },
+                  "h": {
+                    "median": 1.6652,
+                    "table_range": [
+                      0.9,
+                      1.95
+                    ],
+                    "direction": null,
+                    "outside_same_side_ratio": 0.0,
+                    "peer_median": 1.758,
+                    "relative_difference": 0.05278725824800912,
+                    "candidate": false
+                  }
+                },
+                "peer_lots": [
+                  "lo5"
+                ],
+                "candidate": false,
+                "status": "insufficient_peer_lots"
+              }
+            },
+            "thresholds": {
+              "outside_same_side_ratio_ge": 0.6,
+              "relative_peer_difference_gt": 0.15
+            },
+            "min_class_n": 10,
+            "min_peer_lots": 2,
+            "requires_visual_confirmation": true
+          }
+        },
+        {
+          "rule": "batch_rule_xy",
+          "flag": false,
+          "type": "L-NONE",
+          "evidence": {
+            "classes": {
+              "Car": {
+                "n": 56,
+                "median_vector_kitti": [
+                  -0.6084303114891052,
+                  -0.08680845794677783
+                ],
+                "median_vector_vf": [
+                  -0.08680845794677783,
+                  0.6084303114891052
+                ],
+                "median_norm": 0.6145918583172307,
+                "coherent_ratio": 0.48214285714285715,
+                "median_vector_local": [
+                  -0.4916426513851715,
+                  0.23708054807614823
+                ],
+                "peer_vector_vf": [
+                  -0.11104788398742671,
+                  0.09816218719482439
+                ],
+                "peer_lots": [
+                  "lo1",
+                  "lo3",
+                  "lo4",
+                  "lo5",
+                  "lo6"
+                ],
+                "peer_difference_m": 0.5108435263812038,
+                "candidate": false,
+                "status": "below_threshold"
+              },
+              "Truck": {
+                "n": 8,
+                "median_vector_kitti": [
+                  -0.07930177693367008,
+                  0.20748667421340972
+                ],
+                "median_vector_vf": [
+                  0.20748667421340972,
+                  0.07930177693367008
+                ],
+                "median_norm": 0.22212494637248467,
+                "coherent_ratio": 0.25,
+                "median_vector_local": [
+                  -0.5502896395379314,
+                  -0.16199909421154357
+                ],
+                "peer_vector_vf": null,
+                "peer_lots": [],
+                "peer_difference_m": null,
+                "candidate": false,
+                "status": "insufficient_samples"
+              },
+              "Bus": {
+                "n": 2,
+                "median_vector_kitti": [
+                  2.3395579666137705,
+                  0.5842301742553708
+                ],
+                "median_vector_vf": [
+                  0.5842301742553708,
+                  -2.3395579666137705
+                ],
+                "median_norm": 2.4114013302759085,
+                "coherent_ratio": 0.5,
+                "median_vector_local": [
+                  -3.5499256789281506,
+                  0.6274554692710632
+                ],
+                "peer_vector_vf": null,
+                "peer_lots": [],
+                "peer_difference_m": null,
+                "candidate": false,
+                "status": "insufficient_samples"
+              },
+              "Cyclist": {
+                "n": 26,
+                "median_vector_kitti": [
+                  -0.11488864898681772,
+                  0.02104730682372935
+                ],
+                "median_vector_vf": [
+                  0.02104730682372935,
+                  0.11488864898681772
+                ],
+                "median_norm": 0.11680064550570093,
+                "coherent_ratio": 0.5384615384615384,
+                "median_vector_local": [
+                  -0.0065168105769744765,
+                  0.04357284805683834
+                ],
+                "peer_vector_vf": [
+                  0.018135197448730267,
+                  0.004234288692474386
+                ],
+                "peer_lots": [
+                  "lo1",
+                  "lo3",
+                  "lo4",
+                  "lo5",
+                  "lo6"
+                ],
+                "peer_difference_m": 0.11069267289736166,
+                "candidate": false,
+                "status": "below_threshold"
+              },
+              "Pedestrian": {
+                "n": 11,
+                "median_vector_kitti": [
+                  0.009961557006835875,
+                  0.021660913085938205
+                ],
+                "median_vector_vf": [
+                  0.021660913085938205,
+                  -0.009961557006835875
+                ],
+                "median_norm": 0.02384172337976032,
+                "coherent_ratio": 0.2727272727272727,
+                "median_vector_local": [
+                  -0.0011159649763182189,
+                  -0.007407468004855917
+                ],
+                "peer_vector_vf": null,
+                "peer_lots": [],
+                "peer_difference_m": null,
+                "candidate": false,
+                "status": "insufficient_peer_lots"
+              }
+            },
+            "thresholds": {
+              "median_vector_norm_gt_m": 0.3,
+              "coherent_ratio_ge": 0.6,
+              "peer_vector_difference_gt_m": 0.2,
+              "min_points_inside": 15
+            },
+            "min_class_n": 10,
+            "min_peer_lots": 2,
+            "requires_visual_confirmation": true
+          }
+        },
+        {
+          "rule": "batch_rule_heading",
+          "flag": false,
+          "type": "L-NONE",
+          "evidence": {
+            "classes": {
+              "Cyclist": {
+                "n": 3,
+                "missing": 27,
+                "opposite_ratio": 0.0,
+                "peer_ratio": 0.3125,
+                "peer_lots": [
+                  "lo1",
+                  "lo3",
+                  "lo4",
+                  "lo5",
+                  "lo6"
+                ],
+                "peer_difference": -0.3125,
+                "candidate": false,
+                "status": "insufficient_samples"
+              }
+            },
+            "thresholds": {
+              "neighbor_radius_m": 8,
+              "yaw_difference_gt_deg": 135,
+              "opposite_ratio_ge": 0.6,
+              "peer_ratio_difference_ge": 0.3,
+              "camera_confirmations_required": 2
+            },
+            "min_class_n": 10,
+            "min_peer_lots": 2,
+            "requires_visual_confirmation": true
+          }
+        }
+      ],
+      "unmeasured_codes": [
+        "E4",
+        "E5",
+        "E8"
+      ],
+      "max_range_m": 50.0
+    }
+  },
+  {
+    "lot": "lo3",
+    "flag": false,
+    "type": "L-NONE",
+    "evidence": {
+      "statistics": {
+        "Car": {
+          "n": 138,
+          "median_base": -1.71925,
+          "median_size": {
+            "l": 4.0191,
+            "w": 1.7367,
+            "h": 1.49535
+          },
+          "inside_table_ratio": 0.6086956521739131,
+          "outside_size_ratio": {
+            "l": {
+              "below": 0.17391304347826086,
+              "above": 0.0
+            },
+            "w": {
+              "below": 0.32608695652173914,
+              "above": 0.0
+            },
+            "h": {
+              "below": 0.050724637681159424,
+              "above": 0.0
+            }
+          },
+          "median_point_count": 84.5,
+          "ground": {
+            "n": 130,
+            "missing": 8,
+            "median_residual": 0.04915732269287121,
+            "positive_ratio": 0.12307692307692308,
+            "negative_ratio": 0.1076923076923077
+          },
+          "xy": {
+            "n": 126,
+            "median_vector_kitti": [
+              -0.09816218719482439,
+              -0.016552971708772925
+            ],
+            "median_vector_vf": [
+              -0.016552971708772925,
+              0.09816218719482439
+            ],
+            "median_norm": 0.0995480580788153,
+            "coherent_ratio": 0.3412698412698413,
+            "median_vector_local": [
+              -0.4977579347330028,
+              0.03413359905164451
+            ]
+          },
+          "heading": {
+            "n": 0,
+            "missing": 0,
+            "opposite_ratio": null
+          },
+          "candidate_rates": {
+            "E1": {
+              "count": 0,
+              "eligible": 0,
+              "rate": null
+            },
+            "E2": {
+              "count": 30,
+              "eligible": 130,
+              "rate": 0.23076923076923078
+            },
+            "E3": {
+              "count": 1,
+              "eligible": 138,
+              "rate": 0.007246376811594203
+            },
+            "E6": {
+              "count": 4,
+              "eligible": 138,
+              "rate": 0.028985507246376812
+            },
+            "E7": {
+              "count": 122,
+              "eligible": 126,
+              "rate": 0.9682539682539683
+            }
+          },
+          "by_range": {
+            "0-15m": {
+              "n": 31,
+              "candidate_counts": {
+                "E1": 0,
+                "E2": 3,
+                "E3": 1,
+                "E6": 0,
+                "E7": 28
+              }
+            },
+            "15-30m": {
+              "n": 43,
+              "candidate_counts": {
+                "E1": 0,
+                "E2": 5,
+                "E3": 0,
+                "E6": 2,
+                "E7": 41
+              }
+            },
+            "30-50m": {
+              "n": 64,
+              "candidate_counts": {
+                "E1": 0,
+                "E2": 22,
+                "E3": 0,
+                "E6": 2,
+                "E7": 53
+              }
+            }
+          }
+        },
+        "Cyclist": {
+          "n": 38,
+          "median_base": -1.54595,
+          "median_size": {
+            "l": 1.88785,
+            "w": 0.7099500000000001,
+            "h": 1.7414999999999998
+          },
+          "inside_table_ratio": 0.9736842105263158,
+          "outside_size_ratio": {
+            "l": {
+              "below": 0.0,
+              "above": 0.0
+            },
+            "w": {
+              "below": 0.02631578947368421,
+              "above": 0.0
+            },
+            "h": {
+              "below": 0.0,
+              "above": 0.0
+            }
+          },
+          "median_point_count": 72.0,
+          "ground": {
+            "n": 37,
+            "missing": 1,
+            "median_residual": 0.064513627243042,
+            "positive_ratio": 0.2972972972972973,
+            "negative_ratio": 0.10810810810810811
+          },
+          "xy": {
+            "n": 38,
+            "median_vector_kitti": [
+              0.004136591339112261,
+              -0.002793354797363534
+            ],
+            "median_vector_vf": [
+              -0.002793354797363534,
+              -0.004136591339112261
+            ],
+            "median_norm": 0.004991414522034054,
+            "coherent_ratio": 0.3157894736842105,
+            "median_vector_local": [
+              0.06374367726142396,
+              -0.010225159072671387
+            ]
+          },
+          "heading": {
+            "n": 17,
+            "missing": 21,
+            "opposite_ratio": 0.4117647058823529
+          },
+          "candidate_rates": {
+            "E1": {
+              "count": 7,
+              "eligible": 17,
+              "rate": 0.4117647058823529
+            },
+            "E2": {
+              "count": 15,
+              "eligible": 37,
+              "rate": 0.40540540540540543
+            },
+            "E3": {
+              "count": 0,
+              "eligible": 38,
+              "rate": 0.0
+            },
+            "E6": {
+              "count": 0,
+              "eligible": 38,
+              "rate": 0.0
+            },
+            "E7": {
+              "count": 2,
+              "eligible": 38,
+              "rate": 0.05263157894736842
+            }
+          },
+          "by_range": {
+            "0-15m": {
+              "n": 9,
+              "candidate_counts": {
+                "E1": 0,
+                "E2": 4,
+                "E3": 0,
+                "E6": 0,
+                "E7": 0
+              }
+            },
+            "15-30m": {
+              "n": 15,
+              "candidate_counts": {
+                "E1": 5,
+                "E2": 5,
+                "E3": 0,
+                "E6": 0,
+                "E7": 1
+              }
+            },
+            "30-50m": {
+              "n": 14,
+              "candidate_counts": {
+                "E1": 2,
+                "E2": 6,
+                "E3": 0,
+                "E6": 0,
+                "E7": 1
+              }
+            }
+          }
+        },
+        "Pedestrian": {
+          "n": 7,
+          "median_base": -1.7304,
+          "median_size": {
+            "l": 0.879,
+            "w": 0.7803,
+            "h": 1.7832
+          },
+          "inside_table_ratio": 0.7142857142857143,
+          "outside_size_ratio": {
+            "l": {
+              "below": 0.0,
+              "above": 0.2857142857142857
+            },
+            "w": {
+              "below": 0.0,
+              "above": 0.0
+            },
+            "h": {
+              "below": 0.0,
+              "above": 0.0
+            }
+          },
+          "median_point_count": 21.0,
+          "ground": {
+            "n": 7,
+            "missing": 0,
+            "median_residual": 0.004827409362793134,
+            "positive_ratio": 0.0,
+            "negative_ratio": 0.2857142857142857
+          },
+          "xy": {
+            "n": 5,
+            "median_vector_kitti": [
+              -0.011245867156982392,
+              0.018627325439453557
+            ],
+            "median_vector_vf": [
+              0.018627325439453557,
+              0.011245867156982392
+            ],
+            "median_norm": 0.021758832255886547,
+            "coherent_ratio": 0.4,
+            "median_vector_local": [
+              0.044683489251036886,
+              0.016708649591901315
+            ]
+          },
+          "heading": {
+            "n": 0,
+            "missing": 0,
+            "opposite_ratio": null
+          },
+          "candidate_rates": {
+            "E1": {
+              "count": 0,
+              "eligible": 0,
+              "rate": null
+            },
+            "E2": {
+              "count": 2,
+              "eligible": 7,
+              "rate": 0.2857142857142857
+            },
+            "E3": {
+              "count": 1,
+              "eligible": 7,
+              "rate": 0.14285714285714285
+            },
+            "E6": {
+              "count": 0,
+              "eligible": 7,
+              "rate": 0.0
+            },
+            "E7": {
+              "count": 0,
+              "eligible": 5,
+              "rate": 0.0
+            }
+          },
+          "by_range": {
+            "0-15m": {
+              "n": 0,
+              "candidate_counts": {
+                "E1": 0,
+                "E2": 0,
+                "E3": 0,
+                "E6": 0,
+                "E7": 0
+              }
+            },
+            "15-30m": {
+              "n": 3,
+              "candidate_counts": {
+                "E1": 0,
+                "E2": 1,
+                "E3": 0,
+                "E6": 0,
+                "E7": 0
+              }
+            },
+            "30-50m": {
+              "n": 4,
+              "candidate_counts": {
+                "E1": 0,
+                "E2": 1,
+                "E3": 1,
+                "E6": 0,
+                "E7": 0
+              }
+            }
+          }
+        }
+      },
+      "evaluations": [
+        {
+          "rule": "batch_rule_base",
+          "flag": false,
+          "type": "L-NONE",
+          "evidence": {
+            "classes": {
+              "Car": {
+                "n": 130,
+                "missing": 8,
+                "median_residual": 0.04915732269287121,
+                "positive_ratio": 0.12307692307692308,
+                "negative_ratio": 0.1076923076923077,
+                "peer_median_residual": 0.07913370018005361,
+                "peer_lots": [
+                  "lo1",
+                  "lo2",
+                  "lo4",
+                  "lo5",
+                  "lo6"
+                ],
+                "peer_difference": 0.029976377487182404,
+                "same_sign_ratio": 0.12307692307692308,
+                "candidate": false,
+                "status": "below_threshold",
+                "reference_base": -1.74,
+                "reference_base_warning": false
+              },
+              "Cyclist": {
+                "n": 37,
+                "missing": 1,
+                "median_residual": 0.064513627243042,
+                "positive_ratio": 0.2972972972972973,
+                "negative_ratio": 0.10810810810810811,
+                "peer_median_residual": 0.212536392402649,
+                "peer_lots": [
+                  "lo1",
+                  "lo2",
+                  "lo4",
+                  "lo5",
+                  "lo6"
+                ],
+                "peer_difference": 0.148022765159607,
+                "same_sign_ratio": 0.2972972972972973,
+                "candidate": false,
+                "status": "below_threshold",
+                "reference_base": -1.56,
+                "reference_base_warning": false
+              },
+              "Pedestrian": {
+                "n": 7,
+                "missing": 0,
+                "median_residual": 0.004827409362793134,
+                "positive_ratio": 0.0,
+                "negative_ratio": 0.2857142857142857,
+                "peer_median_residual": 0.33131862368583676,
+                "peer_lots": [
+                  "lo2",
+                  "lo5"
+                ],
+                "peer_difference": 0.3264912143230436,
+                "same_sign_ratio": 0.0,
+                "candidate": false,
+                "status": "insufficient_samples",
+                "reference_base": -1.46,
+                "reference_base_warning": true
+              }
+            },
+            "thresholds": {
+              "median_residual_abs_gt_m": 0.3,
+              "same_sign_ratio_ge": 0.6,
+              "peer_difference_ge_m": 0.2
+            },
+            "min_class_n": 10,
+            "min_peer_lots": 2,
+            "requires_visual_confirmation": true,
+            "median_base_car": -1.71925,
+            "n_car": 138,
+            "median_base_cyclist": -1.54595,
+            "n_cyclist": 38,
+            "median_base_pedestrian": -1.7304,
+            "n_pedestrian": 7
+          }
+        },
+        {
+          "rule": "batch_rule_size",
+          "flag": false,
+          "type": "L-NONE",
+          "evidence": {
+            "classes": {
+              "Car": {
+                "n": 138,
+                "axes": {
+                  "l": {
+                    "median": 4.0191,
+                    "table_range": [
+                      3.8,
+                      5.3
+                    ],
+                    "direction": null,
+                    "outside_same_side_ratio": 0.0,
+                    "peer_median": 4.0759,
+                    "relative_difference": 0.013935572511592498,
+                    "candidate": false
+                  },
+                  "w": {
+                    "median": 1.7367,
+                    "table_range": [
+                      1.7,
+                      2.1
+                    ],
+                    "direction": null,
+                    "outside_same_side_ratio": 0.0,
+                    "peer_median": 1.741,
+                    "relative_difference": 0.0024698449167146475,
+                    "candidate": false
+                  },
+                  "h": {
+                    "median": 1.49535,
+                    "table_range": [
+                      1.4,
+                      2.1
+                    ],
+                    "direction": null,
+                    "outside_same_side_ratio": 0.0,
+                    "peer_median": 1.4987,
+                    "relative_difference": 0.0022352705678254647,
+                    "candidate": false
+                  }
+                },
+                "peer_lots": [
+                  "lo1",
+                  "lo2",
+                  "lo4",
+                  "lo5",
+                  "lo6"
+                ],
+                "candidate": false,
+                "status": "below_threshold"
+              },
+              "Cyclist": {
+                "n": 38,
+                "axes": {
+                  "l": {
+                    "median": 1.88785,
+                    "table_range": [
+                      1.6,
+                      3.5
+                    ],
+                    "direction": null,
+                    "outside_same_side_ratio": 0.0,
+                    "peer_median": 1.886,
+                    "relative_difference": 0.0009809119830328505,
+                    "candidate": false
+                  },
+                  "w": {
+                    "median": 0.7099500000000001,
+                    "table_range": [
+                      0.5,
+                      1.5
+                    ],
+                    "direction": null,
+                    "outside_same_side_ratio": 0.0,
+                    "peer_median": 0.6974,
+                    "relative_difference": 0.017995411528534566,
+                    "candidate": false
+                  },
+                  "h": {
+                    "median": 1.7414999999999998,
+                    "table_range": [
+                      1.4,
+                      2.0
+                    ],
+                    "direction": null,
+                    "outside_same_side_ratio": 0.0,
+                    "peer_median": 1.7512,
+                    "relative_difference": 0.005539058931018914,
+                    "candidate": false
+                  }
+                },
+                "peer_lots": [
+                  "lo1",
+                  "lo2",
+                  "lo4",
+                  "lo5",
+                  "lo6"
+                ],
+                "candidate": false,
+                "status": "below_threshold"
+              },
+              "Pedestrian": {
+                "n": 7,
+                "axes": {
+                  "l": {
+                    "median": 0.879,
+                    "table_range": [
+                      0.3,
+                      0.9
+                    ],
+                    "direction": null,
+                    "outside_same_side_ratio": 0.0,
+                    "peer_median": 0.851125,
+                    "relative_difference": 0.03275077103833168,
+                    "candidate": false
+                  },
+                  "w": {
+                    "median": 0.7803,
+                    "table_range": [
+                      0.3,
+                      0.9
+                    ],
+                    "direction": null,
+                    "outside_same_side_ratio": 0.0,
+                    "peer_median": 0.70965,
+                    "relative_difference": 0.09955611921369689,
+                    "candidate": false
+                  },
+                  "h": {
+                    "median": 1.7832,
+                    "table_range": [
+                      0.9,
+                      1.95
+                    ],
+                    "direction": null,
+                    "outside_same_side_ratio": 0.0,
+                    "peer_median": 1.7116,
+                    "relative_difference": 0.04183220378593133,
+                    "candidate": false
+                  }
+                },
+                "peer_lots": [
+                  "lo2",
+                  "lo5"
+                ],
+                "candidate": false,
+                "status": "insufficient_samples"
+              }
+            },
+            "thresholds": {
+              "outside_same_side_ratio_ge": 0.6,
+              "relative_peer_difference_gt": 0.15
+            },
+            "min_class_n": 10,
+            "min_peer_lots": 2,
+            "requires_visual_confirmation": true
+          }
+        },
+        {
+          "rule": "batch_rule_xy",
+          "flag": false,
+          "type": "L-NONE",
+          "evidence": {
+            "classes": {
+              "Car": {
+                "n": 126,
+                "median_vector_kitti": [
+                  -0.09816218719482439,
+                  -0.016552971708772925
+                ],
+                "median_vector_vf": [
+                  -0.016552971708772925,
+                  0.09816218719482439
+                ],
+                "median_norm": 0.0995480580788153,
+                "coherent_ratio": 0.3412698412698413,
+                "median_vector_local": [
+                  -0.4977579347330028,
+                  0.03413359905164451
+                ],
+                "peer_vector_vf": [
+                  -0.11104788398742671,
+                  0.2191266578674318
+                ],
+                "peer_lots": [
+                  "lo1",
+                  "lo2",
+                  "lo4",
+                  "lo5",
+                  "lo6"
+                ],
+                "peer_difference_m": 0.1534981811346785,
+                "candidate": false,
+                "status": "below_threshold"
+              },
+              "Cyclist": {
+                "n": 38,
+                "median_vector_kitti": [
+                  0.004136591339112261,
+                  -0.002793354797363534
+                ],
+                "median_vector_vf": [
+                  -0.002793354797363534,
+                  -0.004136591339112261
+                ],
+                "median_norm": 0.004991414522034054,
+                "coherent_ratio": 0.3157894736842105,
+                "median_vector_local": [
+                  0.06374367726142396,
+                  -0.010225159072671387
+                ],
+                "peer_vector_vf": [
+                  0.02104730682372935,
+                  0.012919837665557932
+                ],
+                "peer_lots": [
+                  "lo1",
+                  "lo2",
+                  "lo4",
+                  "lo5",
+                  "lo6"
+                ],
+                "peer_difference_m": 0.029313800792848507,
+                "candidate": false,
+                "status": "below_threshold"
+              },
+              "Pedestrian": {
+                "n": 5,
+                "median_vector_kitti": [
+                  -0.011245867156982392,
+                  0.018627325439453557
+                ],
+                "median_vector_vf": [
+                  0.018627325439453557,
+                  0.011245867156982392
+                ],
+                "median_norm": 0.021758832255886547,
+                "coherent_ratio": 0.4,
+                "median_vector_local": [
+                  0.044683489251036886,
+                  0.016708649591901315
+                ],
+                "peer_vector_vf": [
+                  0.021660913085938205,
+                  -0.009961557006835875
+                ],
+                "peer_lots": [
+                  "lo2"
+                ],
+                "peer_difference_m": 0.021423293249941924,
+                "candidate": false,
+                "status": "insufficient_samples"
+              }
+            },
+            "thresholds": {
+              "median_vector_norm_gt_m": 0.3,
+              "coherent_ratio_ge": 0.6,
+              "peer_vector_difference_gt_m": 0.2,
+              "min_points_inside": 15
+            },
+            "min_class_n": 10,
+            "min_peer_lots": 2,
+            "requires_visual_confirmation": true
+          }
+        },
+        {
+          "rule": "batch_rule_heading",
+          "flag": false,
+          "type": "L-NONE",
+          "evidence": {
+            "classes": {
+              "Cyclist": {
+                "n": 17,
+                "missing": 21,
+                "opposite_ratio": 0.4117647058823529,
+                "peer_ratio": 0.25625,
+                "peer_lots": [
+                  "lo1",
+                  "lo4",
+                  "lo5",
+                  "lo6"
+                ],
+                "peer_difference": 0.15551470588235294,
+                "candidate": false,
+                "status": "below_threshold"
+              }
+            },
+            "thresholds": {
+              "neighbor_radius_m": 8,
+              "yaw_difference_gt_deg": 135,
+              "opposite_ratio_ge": 0.6,
+              "peer_ratio_difference_ge": 0.3,
+              "camera_confirmations_required": 2
+            },
+            "min_class_n": 10,
+            "min_peer_lots": 2,
+            "requires_visual_confirmation": true
+          }
+        }
+      ],
+      "unmeasured_codes": [
+        "E4",
+        "E5",
+        "E8"
+      ],
+      "max_range_m": 50.0
+    }
+  },
+  {
+    "lot": "lo4",
+    "flag": false,
+    "type": "L-NONE",
+    "evidence": {
+      "statistics": {
+        "Car": {
+          "n": 135,
+          "median_base": -1.6988499999999997,
+          "median_size": {
+            "l": 3.5398,
+            "w": 1.4863,
+            "h": 1.2741
+          },
+          "inside_table_ratio": 0.0,
+          "outside_size_ratio": {
+            "l": {
+              "below": 0.7925925925925926,
+              "above": 0.0
+            },
+            "w": {
+              "below": 1.0,
+              "above": 0.0
+            },
+            "h": {
+              "below": 0.9333333333333333,
+              "above": 0.0
+            }
+          },
+          "median_point_count": 46.0,
+          "ground": {
+            "n": 128,
+            "missing": 7,
+            "median_residual": 0.09124023065567022,
+            "positive_ratio": 0.203125,
+            "negative_ratio": 0.078125
+          },
+          "xy": {
+            "n": 113,
+            "median_vector_kitti": [
+              -0.2191266578674318,
+              -0.11104788398742671
+            ],
+            "median_vector_vf": [
+              -0.11104788398742671,
+              0.2191266578674318
+            ],
+            "median_norm": 0.2456585531306319,
+            "coherent_ratio": 0.336283185840708,
+            "median_vector_local": [
+              -0.12114741922585189,
+              0.16454488192269523
+            ]
+          },
+          "heading": {
+            "n": 0,
+            "missing": 0,
+            "opposite_ratio": null
+          },
+          "candidate_rates": {
+            "E1": {
+              "count": 0,
+              "eligible": 0,
+              "rate": null
+            },
+            "E2": {
+              "count": 36,
+              "eligible": 128,
+              "rate": 0.28125
+            },
+            "E3": {
+              "count": 48,
+              "eligible": 135,
+              "rate": 0.35555555555555557
+            },
+            "E6": {
+              "count": 9,
+              "eligible": 135,
+              "rate": 0.06666666666666667
+            },
+            "E7": {
+              "count": 111,
+              "eligible": 113,
+              "rate": 0.9823008849557522
+            }
+          },
+          "by_range": {
+            "0-15m": {
+              "n": 28,
+              "candidate_counts": {
+                "E1": 0,
+                "E2": 10,
+                "E3": 15,
+                "E6": 0,
+                "E7": 28
+              }
+            },
+            "15-30m": {
+              "n": 51,
+              "candidate_counts": {
+                "E1": 0,
+                "E2": 14,
+                "E3": 18,
+                "E6": 4,
+                "E7": 38
+              }
+            },
+            "30-50m": {
+              "n": 56,
+              "candidate_counts": {
+                "E1": 0,
+                "E2": 12,
+                "E3": 15,
+                "E6": 5,
+                "E7": 45
+              }
+            }
+          }
+        },
+        "Cyclist": {
+          "n": 30,
+          "median_base": -1.1388500000000001,
+          "median_size": {
+            "l": 1.9013,
+            "w": 0.6845,
+            "h": 1.7688000000000001
+          },
+          "inside_table_ratio": 0.9666666666666667,
+          "outside_size_ratio": {
+            "l": {
+              "below": 0.0,
+              "above": 0.0
+            },
+            "w": {
+              "below": 0.03333333333333333,
+              "above": 0.0
+            },
+            "h": {
+              "below": 0.0,
+              "above": 0.0
+            }
+          },
+          "median_point_count": 75.0,
+          "ground": {
+            "n": 30,
+            "missing": 0,
+            "median_residual": 0.212536392402649,
+            "positive_ratio": 0.43333333333333335,
+            "negative_ratio": 0.03333333333333333
+          },
+          "xy": {
+            "n": 30,
+            "median_vector_kitti": [
+              -0.012919837665557932,
+              0.040144401550292974
+            ],
+            "median_vector_vf": [
+              0.040144401550292974,
+              0.012919837665557932
+            ],
+            "median_norm": 0.04217220863478144,
+            "coherent_ratio": 0.3333333333333333,
+            "median_vector_local": [
+              -0.03917042622834977,
+              0.042032325531266915
+            ]
+          },
+          "heading": {
+            "n": 15,
+            "missing": 15,
+            "opposite_ratio": 0.2
+          },
+          "candidate_rates": {
+            "E1": {
+              "count": 3,
+              "eligible": 15,
+              "rate": 0.2
+            },
+            "E2": {
+              "count": 14,
+              "eligible": 30,
+              "rate": 0.4666666666666667
+            },
+            "E3": {
+              "count": 0,
+              "eligible": 30,
+              "rate": 0.0
+            },
+            "E6": {
+              "count": 0,
+              "eligible": 30,
+              "rate": 0.0
+            },
+            "E7": {
+              "count": 5,
+              "eligible": 30,
+              "rate": 0.16666666666666666
+            }
+          },
+          "by_range": {
+            "0-15m": {
+              "n": 4,
+              "candidate_counts": {
+                "E1": 1,
+                "E2": 3,
+                "E3": 0,
+                "E6": 0,
+                "E7": 1
+              }
+            },
+            "15-30m": {
+              "n": 16,
+              "candidate_counts": {
+                "E1": 1,
+                "E2": 10,
+                "E3": 0,
+                "E6": 0,
+                "E7": 4
+              }
+            },
+            "30-50m": {
+              "n": 10,
+              "candidate_counts": {
+                "E1": 1,
+                "E2": 1,
+                "E3": 0,
+                "E6": 0,
+                "E7": 0
+              }
+            }
+          }
+        },
+        "Pedestrian": {
+          "n": 5,
+          "median_base": -1.5667,
+          "median_size": {
+            "l": 0.8408,
+            "w": 0.7574,
+            "h": 1.7433
+          },
+          "inside_table_ratio": 0.6,
+          "outside_size_ratio": {
+            "l": {
+              "below": 0.0,
+              "above": 0.4
+            },
+            "w": {
+              "below": 0.0,
+              "above": 0.0
+            },
+            "h": {
+              "below": 0.0,
+              "above": 0.0
+            }
+          },
+          "median_point_count": 17.0,
+          "ground": {
+            "n": 5,
+            "missing": 0,
+            "median_residual": 0.01925168590545656,
+            "positive_ratio": 0.2,
+            "negative_ratio": 0.2
+          },
+          "xy": {
+            "n": 3,
+            "median_vector_kitti": [
+              -0.08713044815063475,
+              -0.08533105163574106
+            ],
+            "median_vector_vf": [
+              -0.08533105163574106,
+              0.08713044815063475
+            ],
+            "median_norm": 0.12195533349629264,
+            "coherent_ratio": 0.6666666666666666,
+            "median_vector_local": [
+              -0.040765576648599894,
+              0.06417400183962524
+            ]
+          },
+          "heading": {
+            "n": 0,
+            "missing": 0,
+            "opposite_ratio": null
+          },
+          "candidate_rates": {
+            "E1": {
+              "count": 0,
+              "eligible": 0,
+              "rate": null
+            },
+            "E2": {
+              "count": 2,
+              "eligible": 5,
+              "rate": 0.4
+            },
+            "E3": {
+              "count": 1,
+              "eligible": 5,
+              "rate": 0.2
+            },
+            "E6": {
+              "count": 0,
+              "eligible": 5,
+              "rate": 0.0
+            },
+            "E7": {
+              "count": 0,
+              "eligible": 3,
+              "rate": 0.0
+            }
+          },
+          "by_range": {
+            "0-15m": {
+              "n": 0,
+              "candidate_counts": {
+                "E1": 0,
+                "E2": 0,
+                "E3": 0,
+                "E6": 0,
+                "E7": 0
+              }
+            },
+            "15-30m": {
+              "n": 2,
+              "candidate_counts": {
+                "E1": 0,
+                "E2": 0,
+                "E3": 0,
+                "E6": 0,
+                "E7": 0
+              }
+            },
+            "30-50m": {
+              "n": 3,
+              "candidate_counts": {
+                "E1": 0,
+                "E2": 2,
+                "E3": 1,
+                "E6": 0,
+                "E7": 0
+              }
+            }
+          }
+        }
+      },
+      "evaluations": [
+        {
+          "rule": "batch_rule_base",
+          "flag": false,
+          "type": "L-NONE",
+          "evidence": {
+            "classes": {
+              "Car": {
+                "n": 128,
+                "missing": 7,
+                "median_residual": 0.09124023065567022,
+                "positive_ratio": 0.203125,
+                "negative_ratio": 0.078125,
+                "peer_median_residual": 0.07846454315185536,
+                "peer_lots": [
+                  "lo1",
+                  "lo2",
+                  "lo3",
+                  "lo5",
+                  "lo6"
+                ],
+                "peer_difference": 0.012775687503814859,
+                "same_sign_ratio": 0.203125,
+                "candidate": false,
+                "status": "below_threshold",
+                "reference_base": -1.74,
+                "reference_base_warning": false
+              },
+              "Cyclist": {
+                "n": 30,
+                "missing": 0,
+                "median_residual": 0.212536392402649,
+                "positive_ratio": 0.43333333333333335,
+                "negative_ratio": 0.03333333333333333,
+                "peer_median_residual": 0.11612130718231206,
+                "peer_lots": [
+                  "lo1",
+                  "lo2",
+                  "lo3",
+                  "lo5",
+                  "lo6"
+                ],
+                "peer_difference": 0.09641508522033693,
+                "same_sign_ratio": 0.43333333333333335,
+                "candidate": false,
+                "status": "below_threshold",
+                "reference_base": -1.56,
+                "reference_base_warning": true
+              },
+              "Pedestrian": {
+                "n": 5,
+                "missing": 0,
+                "median_residual": 0.01925168590545656,
+                "positive_ratio": 0.2,
+                "negative_ratio": 0.2,
+                "peer_median_residual": 0.33131862368583676,
+                "peer_lots": [
+                  "lo2",
+                  "lo5"
+                ],
+                "peer_difference": 0.3120669377803802,
+                "same_sign_ratio": 0.2,
+                "candidate": false,
+                "status": "insufficient_samples",
+                "reference_base": -1.46,
+                "reference_base_warning": false
+              }
+            },
+            "thresholds": {
+              "median_residual_abs_gt_m": 0.3,
+              "same_sign_ratio_ge": 0.6,
+              "peer_difference_ge_m": 0.2
+            },
+            "min_class_n": 10,
+            "min_peer_lots": 2,
+            "requires_visual_confirmation": true,
+            "median_base_car": -1.6988499999999997,
+            "n_car": 135,
+            "median_base_cyclist": -1.1388500000000001,
+            "n_cyclist": 30,
+            "median_base_pedestrian": -1.5667,
+            "n_pedestrian": 5
+          }
+        },
+        {
+          "rule": "batch_rule_size",
+          "flag": false,
+          "type": "L-NONE",
+          "evidence": {
+            "classes": {
+              "Car": {
+                "n": 135,
+                "axes": {
+                  "l": {
+                    "median": 3.5398,
+                    "table_range": [
+                      3.8,
+                      5.3
+                    ],
+                    "direction": "below",
+                    "outside_same_side_ratio": 0.7925925925925926,
+                    "peer_median": 4.0759,
+                    "relative_difference": 0.13152923280747808,
+                    "candidate": false
+                  },
+                  "w": {
+                    "median": 1.4863,
+                    "table_range": [
+                      1.7,
+                      2.1
+                    ],
+                    "direction": "below",
+                    "outside_same_side_ratio": 1.0,
+                    "peer_median": 1.741,
+                    "relative_difference": 0.14629523262492827,
+                    "candidate": false
+                  },
+                  "h": {
+                    "median": 1.2741,
+                    "table_range": [
+                      1.4,
+                      2.1
+                    ],
+                    "direction": "below",
+                    "outside_same_side_ratio": 0.9333333333333333,
+                    "peer_median": 1.4987,
+                    "relative_difference": 0.14986321478614795,
+                    "candidate": false
+                  }
+                },
+                "peer_lots": [
+                  "lo1",
+                  "lo2",
+                  "lo3",
+                  "lo5",
+                  "lo6"
+                ],
+                "candidate": false,
+                "status": "below_threshold"
+              },
+              "Cyclist": {
+                "n": 30,
+                "axes": {
+                  "l": {
+                    "median": 1.9013,
+                    "table_range": [
+                      1.6,
+                      3.5
+                    ],
+                    "direction": null,
+                    "outside_same_side_ratio": 0.0,
+                    "peer_median": 1.886,
+                    "relative_difference": 0.008112407211028572,
+                    "candidate": false
+                  },
+                  "w": {
+                    "median": 0.6845,
+                    "table_range": [
+                      0.5,
+                      1.5
+                    ],
+                    "direction": null,
+                    "outside_same_side_ratio": 0.0,
+                    "peer_median": 0.6978,
+                    "relative_difference": 0.019059902550874197,
+                    "candidate": false
+                  },
+                  "h": {
+                    "median": 1.7688000000000001,
+                    "table_range": [
+                      1.4,
+                      2.0
+                    ],
+                    "direction": null,
+                    "outside_same_side_ratio": 0.0,
+                    "peer_median": 1.7438,
+                    "relative_difference": 0.014336506480101097,
+                    "candidate": false
+                  }
+                },
+                "peer_lots": [
+                  "lo1",
+                  "lo2",
+                  "lo3",
+                  "lo5",
+                  "lo6"
+                ],
+                "candidate": false,
+                "status": "below_threshold"
+              },
+              "Pedestrian": {
+                "n": 5,
+                "axes": {
+                  "l": {
+                    "median": 0.8408,
+                    "table_range": [
+                      0.3,
+                      0.9
+                    ],
+                    "direction": null,
+                    "outside_same_side_ratio": 0.0,
+                    "peer_median": 0.851125,
+                    "relative_difference": 0.01213100308415338,
+                    "candidate": false
+                  },
+                  "w": {
+                    "median": 0.7574,
+                    "table_range": [
+                      0.3,
+                      0.9
+                    ],
+                    "direction": null,
+                    "outside_same_side_ratio": 0.0,
+                    "peer_median": 0.70965,
+                    "relative_difference": 0.06728669062213766,
+                    "candidate": false
+                  },
+                  "h": {
+                    "median": 1.7433,
+                    "table_range": [
+                      0.9,
+                      1.95
+                    ],
+                    "direction": null,
+                    "outside_same_side_ratio": 0.0,
+                    "peer_median": 1.7116,
+                    "relative_difference": 0.018520682402430433,
+                    "candidate": false
+                  }
+                },
+                "peer_lots": [
+                  "lo2",
+                  "lo5"
+                ],
+                "candidate": false,
+                "status": "insufficient_samples"
+              }
+            },
+            "thresholds": {
+              "outside_same_side_ratio_ge": 0.6,
+              "relative_peer_difference_gt": 0.15
+            },
+            "min_class_n": 10,
+            "min_peer_lots": 2,
+            "requires_visual_confirmation": true
+          }
+        },
+        {
+          "rule": "batch_rule_xy",
+          "flag": false,
+          "type": "L-NONE",
+          "evidence": {
+            "classes": {
+              "Car": {
+                "n": 113,
+                "median_vector_kitti": [
+                  -0.2191266578674318,
+                  -0.11104788398742671
+                ],
+                "median_vector_vf": [
+                  -0.11104788398742671,
+                  0.2191266578674318
+                ],
+                "median_norm": 0.2456585531306319,
+                "coherent_ratio": 0.336283185840708,
+                "median_vector_local": [
+                  -0.12114741922585189,
+                  0.16454488192269523
+                ],
+                "peer_vector_vf": [
+                  -0.08680845794677783,
+                  0.09816218719482439
+                ],
+                "peer_lots": [
+                  "lo1",
+                  "lo2",
+                  "lo3",
+                  "lo5",
+                  "lo6"
+                ],
+                "peer_difference_m": 0.12336917337764805,
+                "candidate": false,
+                "status": "below_threshold"
+              },
+              "Cyclist": {
+                "n": 30,
+                "median_vector_kitti": [
+                  -0.012919837665557932,
+                  0.040144401550292974
+                ],
+                "median_vector_vf": [
+                  0.040144401550292974,
+                  0.012919837665557932
+                ],
+                "median_norm": 0.04217220863478144,
+                "coherent_ratio": 0.3333333333333333,
+                "median_vector_local": [
+                  -0.03917042622834977,
+                  0.042032325531266915
+                ],
+                "peer_vector_vf": [
+                  0.018135197448730267,
+                  0.004234288692474386
+                ],
+                "peer_lots": [
+                  "lo1",
+                  "lo2",
+                  "lo3",
+                  "lo5",
+                  "lo6"
+                ],
+                "peer_difference_m": 0.02366101912741878,
+                "candidate": false,
+                "status": "below_threshold"
+              },
+              "Pedestrian": {
+                "n": 3,
+                "median_vector_kitti": [
+                  -0.08713044815063475,
+                  -0.08533105163574106
+                ],
+                "median_vector_vf": [
+                  -0.08533105163574106,
+                  0.08713044815063475
+                ],
+                "median_norm": 0.12195533349629264,
+                "coherent_ratio": 0.6666666666666666,
+                "median_vector_local": [
+                  -0.040765576648599894,
+                  0.06417400183962524
+                ],
+                "peer_vector_vf": [
+                  0.021660913085938205,
+                  -0.009961557006835875
+                ],
+                "peer_lots": [
+                  "lo2"
+                ],
+                "peer_difference_m": 0.14447884959572235,
+                "candidate": false,
+                "status": "insufficient_samples"
+              }
+            },
+            "thresholds": {
+              "median_vector_norm_gt_m": 0.3,
+              "coherent_ratio_ge": 0.6,
+              "peer_vector_difference_gt_m": 0.2,
+              "min_points_inside": 15
+            },
+            "min_class_n": 10,
+            "min_peer_lots": 2,
+            "requires_visual_confirmation": true
+          }
+        },
+        {
+          "rule": "batch_rule_heading",
+          "flag": false,
+          "type": "L-NONE",
+          "evidence": {
+            "classes": {
+              "Cyclist": {
+                "n": 15,
+                "missing": 15,
+                "opposite_ratio": 0.2,
+                "peer_ratio": 0.3293269230769231,
+                "peer_lots": [
+                  "lo1",
+                  "lo3",
+                  "lo5",
+                  "lo6"
+                ],
+                "peer_difference": -0.12932692307692306,
+                "candidate": false,
+                "status": "below_threshold"
+              }
+            },
+            "thresholds": {
+              "neighbor_radius_m": 8,
+              "yaw_difference_gt_deg": 135,
+              "opposite_ratio_ge": 0.6,
+              "peer_ratio_difference_ge": 0.3,
+              "camera_confirmations_required": 2
+            },
+            "min_class_n": 10,
+            "min_peer_lots": 2,
+            "requires_visual_confirmation": true
+          }
+        }
+      ],
+      "unmeasured_codes": [
+        "E4",
+        "E5",
+        "E8"
+      ],
+      "max_range_m": 50.0
+    }
+  },
+  {
+    "lot": "lo5",
+    "flag": false,
+    "type": "L-NONE",
+    "evidence": {
+      "statistics": {
+        "Car": {
+          "n": 123,
+          "median_base": -1.6196,
+          "median_size": {
+            "l": 4.1162,
+            "w": 1.741,
+            "h": 1.5037
+          },
+          "inside_table_ratio": 0.6910569105691057,
+          "outside_size_ratio": {
+            "l": {
+              "below": 0.14634146341463414,
+              "above": 0.0
+            },
+            "w": {
+              "below": 0.2682926829268293,
+              "above": 0.0
+            },
+            "h": {
+              "below": 0.032520325203252036,
+              "above": 0.0
+            }
+          },
+          "median_point_count": 87.0,
+          "ground": {
+            "n": 114,
+            "missing": 9,
+            "median_residual": 0.1432956600189208,
+            "positive_ratio": 0.21052631578947367,
+            "negative_ratio": 0.10526315789473684
+          },
+          "xy": {
+            "n": 103,
+            "median_vector_kitti": [
+              0.0033236549377440028,
+              -0.030139883422851454
+            ],
+            "median_vector_vf": [
+              -0.030139883422851454,
+              -0.0033236549377440028
+            ],
+            "median_norm": 0.030322586546801478,
+            "coherent_ratio": 0.24271844660194175,
+            "median_vector_local": [
+              -0.21921014063402078,
+              0.07763841923430798
+            ]
+          },
+          "heading": {
+            "n": 0,
+            "missing": 0,
+            "opposite_ratio": null
+          },
+          "candidate_rates": {
+            "E1": {
+              "count": 0,
+              "eligible": 0,
+              "rate": null
+            },
+            "E2": {
+              "count": 36,
+              "eligible": 114,
+              "rate": 0.3157894736842105
+            },
+            "E3": {
+              "count": 0,
+              "eligible": 123,
+              "rate": 0.0
+            },
+            "E6": {
+              "count": 10,
+              "eligible": 123,
+              "rate": 0.08130081300813008
+            },
+            "E7": {
+              "count": 100,
+              "eligible": 103,
+              "rate": 0.970873786407767
+            }
+          },
+          "by_range": {
+            "0-15m": {
+              "n": 29,
+              "candidate_counts": {
+                "E1": 0,
+                "E2": 8,
+                "E3": 0,
+                "E6": 0,
+                "E7": 28
+              }
+            },
+            "15-30m": {
+              "n": 36,
+              "candidate_counts": {
+                "E1": 0,
+                "E2": 13,
+                "E3": 0,
+                "E6": 8,
+                "E7": 26
+              }
+            },
+            "30-50m": {
+              "n": 58,
+              "candidate_counts": {
+                "E1": 0,
+                "E2": 15,
+                "E3": 0,
+                "E6": 2,
+                "E7": 46
+              }
+            }
+          }
+        },
+        "Cyclist": {
+          "n": 49,
+          "median_base": -1.5827499999999999,
+          "median_size": {
+            "l": 1.886,
+            "w": 0.6978,
+            "h": 1.7609
+          },
+          "inside_table_ratio": 0.9387755102040817,
+          "outside_size_ratio": {
+            "l": {
+              "below": 0.02040816326530612,
+              "above": 0.0
+            },
+            "w": {
+              "below": 0.04081632653061224,
+              "above": 0.0
+            },
+            "h": {
+              "below": 0.0,
+              "above": 0.0
+            }
+          },
+          "median_point_count": 65.0,
+          "ground": {
+            "n": 49,
+            "missing": 0,
+            "median_residual": 0.026459508895873896,
+            "positive_ratio": 0.1836734693877551,
+            "negative_ratio": 0.1836734693877551
+          },
+          "xy": {
+            "n": 48,
+            "median_vector_kitti": [
+              0.00938865509033171,
+              0.01603423004150173
+            ],
+            "median_vector_vf": [
+              0.01603423004150173,
+              -0.00938865509033171
+            ],
+            "median_norm": 0.01858072596614589,
+            "coherent_ratio": 0.2708333333333333,
+            "median_vector_local": [
+              -0.02409302689915633,
+              0.0015505910634293438
+            ]
+          },
+          "heading": {
+            "n": 23,
+            "missing": 26,
+            "opposite_ratio": 0.13043478260869565
+          },
+          "candidate_rates": {
+            "E1": {
+              "count": 3,
+              "eligible": 23,
+              "rate": 0.13043478260869565
+            },
+            "E2": {
+              "count": 18,
+              "eligible": 49,
+              "rate": 0.3673469387755102
+            },
+            "E3": {
+              "count": 0,
+              "eligible": 49,
+              "rate": 0.0
+            },
+            "E6": {
+              "count": 0,
+              "eligible": 49,
+              "rate": 0.0
+            },
+            "E7": {
+              "count": 3,
+              "eligible": 48,
+              "rate": 0.0625
+            }
+          },
+          "by_range": {
+            "0-15m": {
+              "n": 4,
+              "candidate_counts": {
+                "E1": 1,
+                "E2": 3,
+                "E3": 0,
+                "E6": 0,
+                "E7": 1
+              }
+            },
+            "15-30m": {
+              "n": 24,
+              "candidate_counts": {
+                "E1": 2,
+                "E2": 9,
+                "E3": 0,
+                "E6": 0,
+                "E7": 2
+              }
+            },
+            "30-50m": {
+              "n": 21,
+              "candidate_counts": {
+                "E1": 0,
+                "E2": 6,
+                "E3": 0,
+                "E6": 0,
+                "E7": 0
+              }
+            }
+          }
+        },
+        "Pedestrian": {
+          "n": 10,
+          "median_base": -1.33325,
+          "median_size": {
+            "l": 0.98245,
+            "w": 0.7165,
+            "h": 1.758
+          },
+          "inside_table_ratio": 0.2,
+          "outside_size_ratio": {
+            "l": {
+              "below": 0.0,
+              "above": 0.8
+            },
+            "w": {
+              "below": 0.0,
+              "above": 0.0
+            },
+            "h": {
+              "below": 0.0,
+              "above": 0.0
+            }
+          },
+          "median_point_count": 31.5,
+          "ground": {
+            "n": 10,
+            "missing": 0,
+            "median_residual": 0.49401978864669793,
+            "positive_ratio": 0.6,
+            "negative_ratio": 0.1
+          },
+          "xy": {
+            "n": 8,
+            "median_vector_kitti": [
+              -0.03339227828979485,
+              -0.0025359600067140775
+            ],
+            "median_vector_vf": [
+              -0.0025359600067140775,
+              0.03339227828979485
+            ],
+            "median_norm": 0.03348843595241136,
+            "coherent_ratio": 0.5,
+            "median_vector_local": [
+              -0.009062356408652092,
+              0.05052692771734239
+            ]
+          },
+          "heading": {
+            "n": 0,
+            "missing": 0,
+            "opposite_ratio": null
+          },
+          "candidate_rates": {
+            "E1": {
+              "count": 0,
+              "eligible": 0,
+              "rate": null
+            },
+            "E2": {
+              "count": 7,
+              "eligible": 10,
+              "rate": 0.7
+            },
+            "E3": {
+              "count": 3,
+              "eligible": 10,
+              "rate": 0.3
+            },
+            "E6": {
+              "count": 0,
+              "eligible": 10,
+              "rate": 0.0
+            },
+            "E7": {
+              "count": 0,
+              "eligible": 8,
+              "rate": 0.0
+            }
+          },
+          "by_range": {
+            "0-15m": {
+              "n": 2,
+              "candidate_counts": {
+                "E1": 0,
+                "E2": 2,
+                "E3": 1,
+                "E6": 0,
+                "E7": 0
+              }
+            },
+            "15-30m": {
+              "n": 6,
+              "candidate_counts": {
+                "E1": 0,
+                "E2": 3,
+                "E3": 1,
+                "E6": 0,
+                "E7": 0
+              }
+            },
+            "30-50m": {
+              "n": 2,
+              "candidate_counts": {
+                "E1": 0,
+                "E2": 2,
+                "E3": 1,
+                "E6": 0,
+                "E7": 0
+              }
+            }
+          }
+        }
+      },
+      "evaluations": [
+        {
+          "rule": "batch_rule_base",
+          "flag": false,
+          "type": "L-NONE",
+          "evidence": {
+            "classes": {
+              "Car": {
+                "n": 114,
+                "missing": 9,
+                "median_residual": 0.1432956600189208,
+                "positive_ratio": 0.21052631578947367,
+                "negative_ratio": 0.10526315789473684,
+                "peer_median_residual": 0.07846454315185536,
+                "peer_lots": [
+                  "lo1",
+                  "lo2",
+                  "lo3",
+                  "lo4",
+                  "lo6"
+                ],
+                "peer_difference": 0.06483111686706544,
+                "same_sign_ratio": 0.21052631578947367,
+                "candidate": false,
+                "status": "below_threshold",
+                "reference_base": -1.74,
+                "reference_base_warning": false
+              },
+              "Cyclist": {
+                "n": 49,
+                "missing": 0,
+                "median_residual": 0.026459508895873896,
+                "positive_ratio": 0.1836734693877551,
+                "negative_ratio": 0.1836734693877551,
+                "peer_median_residual": 0.212536392402649,
+                "peer_lots": [
+                  "lo1",
+                  "lo2",
+                  "lo3",
+                  "lo4",
+                  "lo6"
+                ],
+                "peer_difference": 0.1860768835067751,
+                "same_sign_ratio": 0.1836734693877551,
+                "candidate": false,
+                "status": "below_threshold",
+                "reference_base": -1.56,
+                "reference_base_warning": false
+              },
+              "Pedestrian": {
+                "n": 10,
+                "missing": 0,
+                "median_residual": 0.49401978864669793,
+                "positive_ratio": 0.6,
+                "negative_ratio": 0.1,
+                "peer_median_residual": 0.16861745872497558,
+                "peer_lots": [
+                  "lo2"
+                ],
+                "peer_difference": 0.32540232992172236,
+                "same_sign_ratio": 0.6,
+                "candidate": false,
+                "status": "insufficient_peer_lots",
+                "reference_base": -1.46,
+                "reference_base_warning": false
+              }
+            },
+            "thresholds": {
+              "median_residual_abs_gt_m": 0.3,
+              "same_sign_ratio_ge": 0.6,
+              "peer_difference_ge_m": 0.2
+            },
+            "min_class_n": 10,
+            "min_peer_lots": 2,
+            "requires_visual_confirmation": true,
+            "median_base_car": -1.6196,
+            "n_car": 123,
+            "median_base_cyclist": -1.5827499999999999,
+            "n_cyclist": 49,
+            "median_base_pedestrian": -1.33325,
+            "n_pedestrian": 10
+          }
+        },
+        {
+          "rule": "batch_rule_size",
+          "flag": false,
+          "type": "L-NONE",
+          "evidence": {
+            "classes": {
+              "Car": {
+                "n": 123,
+                "axes": {
+                  "l": {
+                    "median": 4.1162,
+                    "table_range": [
+                      3.8,
+                      5.3
+                    ],
+                    "direction": null,
+                    "outside_same_side_ratio": 0.0,
+                    "peer_median": 4.0191,
+                    "relative_difference": 0.02415963772984009,
+                    "candidate": false
+                  },
+                  "w": {
+                    "median": 1.741,
+                    "table_range": [
+                      1.7,
+                      2.1
+                    ],
+                    "direction": null,
+                    "outside_same_side_ratio": 0.0,
+                    "peer_median": 1.7367,
+                    "relative_difference": 0.002475960154315837,
+                    "candidate": false
+                  },
+                  "h": {
+                    "median": 1.5037,
+                    "table_range": [
+                      1.4,
+                      2.1
+                    ],
+                    "direction": null,
+                    "outside_same_side_ratio": 0.0,
+                    "peer_median": 1.4958,
+                    "relative_difference": 0.005281454739938463,
+                    "candidate": false
+                  }
+                },
+                "peer_lots": [
+                  "lo1",
+                  "lo2",
+                  "lo3",
+                  "lo4",
+                  "lo6"
+                ],
+                "candidate": false,
+                "status": "below_threshold"
+              },
+              "Cyclist": {
+                "n": 49,
+                "axes": {
+                  "l": {
+                    "median": 1.886,
+                    "table_range": [
+                      1.6,
+                      3.5
+                    ],
+                    "direction": null,
+                    "outside_same_side_ratio": 0.0,
+                    "peer_median": 1.88785,
+                    "relative_difference": 0.0009799507376115901,
+                    "candidate": false
+                  },
+                  "w": {
+                    "median": 0.6978,
+                    "table_range": [
+                      0.5,
+                      1.5
+                    ],
+                    "direction": null,
+                    "outside_same_side_ratio": 0.0,
+                    "peer_median": 0.6974,
+                    "relative_difference": 0.0005735589331803403,
+                    "candidate": false
+                  },
+                  "h": {
+                    "median": 1.7609,
+                    "table_range": [
+                      1.4,
+                      2.0
+                    ],
+                    "direction": null,
+                    "outside_same_side_ratio": 0.0,
+                    "peer_median": 1.7438,
+                    "relative_difference": 0.009806170432389072,
+                    "candidate": false
+                  }
+                },
+                "peer_lots": [
+                  "lo1",
+                  "lo2",
+                  "lo3",
+                  "lo4",
+                  "lo6"
+                ],
+                "candidate": false,
+                "status": "below_threshold"
+              },
+              "Pedestrian": {
+                "n": 10,
+                "axes": {
+                  "l": {
+                    "median": 0.98245,
+                    "table_range": [
+                      0.3,
+                      0.9
+                    ],
+                    "direction": "above",
+                    "outside_same_side_ratio": 0.8,
+                    "peer_median": 0.7198,
+                    "relative_difference": 0.3648930258405114,
+                    "candidate": false
+                  },
+                  "w": {
+                    "median": 0.7165,
+                    "table_range": [
+                      0.3,
+                      0.9
+                    ],
+                    "direction": null,
+                    "outside_same_side_ratio": 0.0,
+                    "peer_median": 0.7028,
+                    "relative_difference": 0.019493454752419037,
+                    "candidate": false
+                  },
+                  "h": {
+                    "median": 1.758,
+                    "table_range": [
+                      0.9,
+                      1.95
+                    ],
+                    "direction": null,
+                    "outside_same_side_ratio": 0.0,
+                    "peer_median": 1.6652,
+                    "relative_difference": 0.05572904155656988,
+                    "candidate": false
+                  }
+                },
+                "peer_lots": [
+                  "lo2"
+                ],
+                "candidate": false,
+                "status": "insufficient_peer_lots"
+              }
+            },
+            "thresholds": {
+              "outside_same_side_ratio_ge": 0.6,
+              "relative_peer_difference_gt": 0.15
+            },
+            "min_class_n": 10,
+            "min_peer_lots": 2,
+            "requires_visual_confirmation": true
+          }
+        },
+        {
+          "rule": "batch_rule_xy",
+          "flag": false,
+          "type": "L-NONE",
+          "evidence": {
+            "classes": {
+              "Car": {
+                "n": 103,
+                "median_vector_kitti": [
+                  0.0033236549377440028,
+                  -0.030139883422851454
+                ],
+                "median_vector_vf": [
+                  -0.030139883422851454,
+                  -0.0033236549377440028
+                ],
+                "median_norm": 0.030322586546801478,
+                "coherent_ratio": 0.24271844660194175,
+                "median_vector_local": [
+                  -0.21921014063402078,
+                  0.07763841923430798
+                ],
+                "peer_vector_vf": [
+                  -0.11104788398742671,
+                  0.2191266578674318
+                ],
+                "peer_lots": [
+                  "lo1",
+                  "lo2",
+                  "lo3",
+                  "lo4",
+                  "lo6"
+                ],
+                "peer_difference_m": 0.23670708950616132,
+                "candidate": false,
+                "status": "below_threshold"
+              },
+              "Cyclist": {
+                "n": 48,
+                "median_vector_kitti": [
+                  0.00938865509033171,
+                  0.01603423004150173
+                ],
+                "median_vector_vf": [
+                  0.01603423004150173,
+                  -0.00938865509033171
+                ],
+                "median_norm": 0.01858072596614589,
+                "coherent_ratio": 0.2708333333333333,
+                "median_vector_local": [
+                  -0.02409302689915633,
+                  0.0015505910634293438
+                ],
+                "peer_vector_vf": [
+                  0.02104730682372935,
+                  0.012919837665557932
+                ],
+                "peer_lots": [
+                  "lo1",
+                  "lo2",
+                  "lo3",
+                  "lo4",
+                  "lo6"
+                ],
+                "peer_difference_m": 0.022864815500329108,
+                "candidate": false,
+                "status": "below_threshold"
+              },
+              "Pedestrian": {
+                "n": 8,
+                "median_vector_kitti": [
+                  -0.03339227828979485,
+                  -0.0025359600067140775
+                ],
+                "median_vector_vf": [
+                  -0.0025359600067140775,
+                  0.03339227828979485
+                ],
+                "median_norm": 0.03348843595241136,
+                "coherent_ratio": 0.5,
+                "median_vector_local": [
+                  -0.009062356408652092,
+                  0.05052692771734239
+                ],
+                "peer_vector_vf": [
+                  0.021660913085938205,
+                  -0.009961557006835875
+                ],
+                "peer_lots": [
+                  "lo2"
+                ],
+                "peer_difference_m": 0.04964920646283588,
+                "candidate": false,
+                "status": "insufficient_samples"
+              }
+            },
+            "thresholds": {
+              "median_vector_norm_gt_m": 0.3,
+              "coherent_ratio_ge": 0.6,
+              "peer_vector_difference_gt_m": 0.2,
+              "min_points_inside": 15
+            },
+            "min_class_n": 10,
+            "min_peer_lots": 2,
+            "requires_visual_confirmation": true
+          }
+        },
+        {
+          "rule": "batch_rule_heading",
+          "flag": false,
+          "type": "L-NONE",
+          "evidence": {
+            "classes": {
+              "Cyclist": {
+                "n": 23,
+                "missing": 26,
+                "opposite_ratio": 0.13043478260869565,
+                "peer_ratio": 0.3293269230769231,
+                "peer_lots": [
+                  "lo1",
+                  "lo3",
+                  "lo4",
+                  "lo6"
+                ],
+                "peer_difference": -0.19889214046822742,
+                "candidate": false,
+                "status": "below_threshold"
+              }
+            },
+            "thresholds": {
+              "neighbor_radius_m": 8,
+              "yaw_difference_gt_deg": 135,
+              "opposite_ratio_ge": 0.6,
+              "peer_ratio_difference_ge": 0.3,
+              "camera_confirmations_required": 2
+            },
+            "min_class_n": 10,
+            "min_peer_lots": 2,
+            "requires_visual_confirmation": true
+          }
+        }
+      ],
+      "unmeasured_codes": [
+        "E4",
+        "E5",
+        "E8"
+      ],
+      "max_range_m": 50.0
+    }
+  },
+  {
+    "lot": "lo6",
+    "flag": true,
+    "type": "L-Z",
+    "evidence": {
+      "classes": {
+        "Car": {
+          "n": 116,
+          "missing": 11,
+          "median_residual": 0.07846454315185536,
+          "positive_ratio": 0.22413793103448276,
+          "negative_ratio": 0.1206896551724138,
+          "peer_median_residual": 0.07913370018005361,
+          "peer_lots": [
+            "lo1",
+            "lo2",
+            "lo3",
+            "lo4",
+            "lo5"
+          ],
+          "peer_difference": 0.0006691570281982528,
+          "same_sign_ratio": 0.22413793103448276,
+          "candidate": false,
+          "status": "below_threshold",
+          "reference_base": -1.74,
+          "reference_base_warning": false
+        },
+        "Cyclist": {
+          "n": 54,
+          "missing": 3,
+          "median_residual": 0.5475454940795899,
+          "positive_ratio": 0.6851851851851852,
+          "negative_ratio": 0.0,
+          "peer_median_residual": 0.11612130718231206,
+          "peer_lots": [
+            "lo1",
+            "lo2",
+            "lo3",
+            "lo4",
+            "lo5"
+          ],
+          "peer_difference": 0.4314241868972778,
+          "same_sign_ratio": 0.6851851851851852,
+          "candidate": true,
+          "status": "candidate_requires_visual_confirmation",
+          "reference_base": -1.56,
+          "reference_base_warning": true
+        },
+        "Pedestrian": {
+          "n": 5,
+          "missing": 0,
+          "median_residual": 0.8731547676086426,
+          "positive_ratio": 0.8,
+          "negative_ratio": 0.0,
+          "peer_median_residual": 0.33131862368583676,
+          "peer_lots": [
+            "lo2",
+            "lo5"
+          ],
+          "peer_difference": 0.5418361439228059,
+          "same_sign_ratio": 0.8,
+          "candidate": false,
+          "status": "insufficient_samples",
+          "reference_base": -1.46,
+          "reference_base_warning": true
+        }
+      },
+      "thresholds": {
+        "median_residual_abs_gt_m": 0.3,
+        "same_sign_ratio_ge": 0.6,
+        "peer_difference_ge_m": 0.2
+      },
+      "min_class_n": 10,
+      "min_peer_lots": 2,
+      "requires_visual_confirmation": true,
+      "median_base_car": -1.66855,
+      "n_car": 127,
+      "median_base_cyclist": -0.90005,
+      "n_cyclist": 57,
+      "median_base_pedestrian": -0.8521,
+      "n_pedestrian": 5,
+      "statistics": {
+        "Car": {
+          "n": 127,
+          "median_base": -1.66855,
+          "median_size": {
+            "l": 3.9807,
+            "w": 1.7215,
+            "h": 1.4958
+          },
+          "inside_table_ratio": 0.5354330708661418,
+          "outside_size_ratio": {
+            "l": {
+              "below": 0.25196850393700787,
+              "above": 0.0
+            },
+            "w": {
+              "below": 0.3464566929133858,
+              "above": 0.0
+            },
+            "h": {
+              "below": 0.08661417322834646,
+              "above": 0.0
+            }
+          },
+          "median_point_count": 79.0,
+          "ground": {
+            "n": 116,
+            "missing": 11,
+            "median_residual": 0.07846454315185536,
+            "positive_ratio": 0.22413793103448276,
+            "negative_ratio": 0.1206896551724138
+          },
+          "xy": {
+            "n": 116,
+            "median_vector_kitti": [
+              -0.43848667144775355,
+              -0.1278571725964544
+            ],
+            "median_vector_vf": [
+              -0.1278571725964544,
+              0.43848667144775355
+            ],
+            "median_norm": 0.45674721413675823,
+            "coherent_ratio": 0.4396551724137931,
+            "median_vector_local": [
+              -0.8321700123116365,
+              0.046495902868254946
+            ]
+          },
+          "heading": {
+            "n": 0,
+            "missing": 0,
+            "opposite_ratio": null
+          },
+          "candidate_rates": {
+            "E1": {
+              "count": 0,
+              "eligible": 0,
+              "rate": null
+            },
+            "E2": {
+              "count": 40,
+              "eligible": 116,
+              "rate": 0.3448275862068966
+            },
+            "E3": {
+              "count": 0,
+              "eligible": 127,
+              "rate": 0.0
+            },
+            "E6": {
+              "count": 6,
+              "eligible": 127,
+              "rate": 0.047244094488188976
+            },
+            "E7": {
+              "count": 111,
+              "eligible": 116,
+              "rate": 0.9568965517241379
+            }
+          },
+          "by_range": {
+            "0-15m": {
+              "n": 31,
+              "candidate_counts": {
+                "E1": 0,
+                "E2": 8,
+                "E3": 0,
+                "E6": 1,
+                "E7": 27
+              }
+            },
+            "15-30m": {
+              "n": 51,
+              "candidate_counts": {
+                "E1": 0,
+                "E2": 18,
+                "E3": 0,
+                "E6": 3,
+                "E7": 47
+              }
+            },
+            "30-50m": {
+              "n": 45,
+              "candidate_counts": {
+                "E1": 0,
+                "E2": 14,
+                "E3": 0,
+                "E6": 2,
+                "E7": 37
+              }
+            }
+          }
+        },
+        "Cyclist": {
+          "n": 57,
+          "median_base": -0.90005,
+          "median_size": {
+            "l": 1.8653,
+            "w": 0.6632,
+            "h": 1.7512
+          },
+          "inside_table_ratio": 0.9649122807017544,
+          "outside_size_ratio": {
+            "l": {
+              "below": 0.03508771929824561,
+              "above": 0.0
+            },
+            "w": {
+              "below": 0.0,
+              "above": 0.0
+            },
+            "h": {
+              "below": 0.0,
+              "above": 0.0
+            }
+          },
+          "median_point_count": 65.0,
+          "ground": {
+            "n": 54,
+            "missing": 3,
+            "median_residual": 0.5475454940795899,
+            "positive_ratio": 0.6851851851851852,
+            "negative_ratio": 0.0
+          },
+          "xy": {
+            "n": 56,
+            "median_vector_kitti": [
+              -0.004234288692474386,
+              0.018135197448730267
+            ],
+            "median_vector_vf": [
+              0.018135197448730267,
+              0.004234288692474386
+            ],
+            "median_norm": 0.01862295860586199,
+            "coherent_ratio": 0.3392857142857143,
+            "median_vector_local": [
+              0.02281215027681174,
+              0.000578263234797179
+            ]
+          },
+          "heading": {
+            "n": 26,
+            "missing": 31,
+            "opposite_ratio": 0.34615384615384615
+          },
+          "candidate_rates": {
+            "E1": {
+              "count": 9,
+              "eligible": 26,
+              "rate": 0.34615384615384615
+            },
+            "E2": {
+              "count": 37,
+              "eligible": 54,
+              "rate": 0.6851851851851852
+            },
+            "E3": {
+              "count": 0,
+              "eligible": 57,
+              "rate": 0.0
+            },
+            "E6": {
+              "count": 0,
+              "eligible": 57,
+              "rate": 0.0
+            },
+            "E7": {
+              "count": 3,
+              "eligible": 56,
+              "rate": 0.05357142857142857
+            }
+          },
+          "by_range": {
+            "0-15m": {
+              "n": 7,
+              "candidate_counts": {
+                "E1": 1,
+                "E2": 6,
+                "E3": 0,
+                "E6": 0,
+                "E7": 0
+              }
+            },
+            "15-30m": {
+              "n": 31,
+              "candidate_counts": {
+                "E1": 7,
+                "E2": 25,
+                "E3": 0,
+                "E6": 0,
+                "E7": 3
+              }
+            },
+            "30-50m": {
+              "n": 19,
+              "candidate_counts": {
+                "E1": 1,
+                "E2": 6,
+                "E3": 0,
+                "E6": 0,
+                "E7": 0
+              }
+            }
+          }
+        },
+        "Pedestrian": {
+          "n": 5,
+          "median_base": -0.8521,
+          "median_size": {
+            "l": 0.9532,
+            "w": 0.7722,
+            "h": 1.7075
+          },
+          "inside_table_ratio": 0.4,
+          "outside_size_ratio": {
+            "l": {
+              "below": 0.0,
+              "above": 0.6
+            },
+            "w": {
+              "below": 0.0,
+              "above": 0.0
+            },
+            "h": {
+              "below": 0.0,
+              "above": 0.0
+            }
+          },
+          "median_point_count": 26.0,
+          "ground": {
+            "n": 5,
+            "missing": 0,
+            "median_residual": 0.8731547676086426,
+            "positive_ratio": 0.8,
+            "negative_ratio": 0.0
+          },
+          "xy": {
+            "n": 3,
+            "median_vector_kitti": [
+              -0.13759773559570476,
+              0.051777334594726554
+            ],
+            "median_vector_vf": [
+              0.051777334594726554,
+              0.13759773559570476
+            ],
+            "median_norm": 0.1470171051911979,
+            "coherent_ratio": 0.6666666666666666,
+            "median_vector_local": [
+              -0.1597308612132456,
+              -0.03552853779636802
+            ]
+          },
+          "heading": {
+            "n": 0,
+            "missing": 0,
+            "opposite_ratio": null
+          },
+          "candidate_rates": {
+            "E1": {
+              "count": 0,
+              "eligible": 0,
+              "rate": null
+            },
+            "E2": {
+              "count": 4,
+              "eligible": 5,
+              "rate": 0.8
+            },
+            "E3": {
+              "count": 0,
+              "eligible": 5,
+              "rate": 0.0
+            },
+            "E6": {
+              "count": 0,
+              "eligible": 5,
+              "rate": 0.0
+            },
+            "E7": {
+              "count": 0,
+              "eligible": 3,
+              "rate": 0.0
+            }
+          },
+          "by_range": {
+            "0-15m": {
+              "n": 0,
+              "candidate_counts": {
+                "E1": 0,
+                "E2": 0,
+                "E3": 0,
+                "E6": 0,
+                "E7": 0
+              }
+            },
+            "15-30m": {
+              "n": 3,
+              "candidate_counts": {
+                "E1": 0,
+                "E2": 2,
+                "E3": 0,
+                "E6": 0,
+                "E7": 0
+              }
+            },
+            "30-50m": {
+              "n": 2,
+              "candidate_counts": {
+                "E1": 0,
+                "E2": 2,
+                "E3": 0,
+                "E6": 0,
+                "E7": 0
+              }
+            }
+          }
+        }
+      },
+      "unmeasured_codes": [
+        "E4",
+        "E5",
+        "E8"
+      ],
+      "max_range_m": 50.0
+    },
+    "rule": "batch_rule_base"
+  }
+]
