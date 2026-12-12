@@ -22,7 +22,7 @@
             0.1232816372094673
           ],
           "peer_vector_vf": [
-            -0.08680845794677783,
+            -0.06954462585449228,
             0.16096946716308658
           ],
           "peer_lots": [
@@ -32,7 +32,7 @@
             "lo5",
             "lo6"
           ],
-          "peer_difference_m": 0.14732325927078044,
+          "peer_difference_m": 0.16265449694604325,
           "candidate": false,
           "status": "below_threshold"
         },
@@ -596,51 +596,51 @@
     "evidence": {
       "statistics": {
         "Car": {
-          "n": 61,
-          "median_base": -1.75265,
+          "n": 62,
+          "median_base": -1.757475,
           "median_size": {
-            "l": 4.3863,
-            "w": 1.8267,
-            "h": 1.559
+            "l": 4.37525,
+            "w": 1.8279,
+            "h": 1.55995
           },
-          "inside_table_ratio": 0.5081967213114754,
+          "inside_table_ratio": 0.5161290322580645,
           "outside_size_ratio": {
             "l": {
-              "below": 0.01639344262295082,
-              "above": 0.01639344262295082
+              "below": 0.016129032258064516,
+              "above": 0.016129032258064516
             },
             "w": {
-              "below": 0.21311475409836064,
-              "above": 0.09836065573770492
+              "below": 0.20967741935483872,
+              "above": 0.0967741935483871
             },
             "h": {
-              "below": 0.18032786885245902,
-              "above": 0.03278688524590164
+              "below": 0.1774193548387097,
+              "above": 0.03225806451612903
             }
           },
-          "median_point_count": 94.0,
+          "median_point_count": 99.5,
           "ground": {
-            "n": 55,
+            "n": 56,
             "missing": 6,
-            "median_residual": 0.07913370018005361,
-            "positive_ratio": 0.03636363636363636,
-            "negative_ratio": 0.09090909090909091
+            "median_residual": 0.07984950304031369,
+            "positive_ratio": 0.03571428571428571,
+            "negative_ratio": 0.08928571428571429
           },
           "xy": {
-            "n": 56,
+            "n": 57,
             "median_vector_kitti": [
-              -0.6084303114891052,
-              -0.08680845794677783
+              -0.5538512022018431,
+              -0.06954462585449228
             ],
             "median_vector_vf": [
-              -0.08680845794677783,
-              0.6084303114891052
+              -0.06954462585449228,
+              0.5538512022018431
             ],
-            "median_norm": 0.6145918583172307,
-            "coherent_ratio": 0.48214285714285715,
+            "median_norm": 0.5582003306749901,
+            "coherent_ratio": 0.47368421052631576,
             "median_vector_local": [
-              -0.4916426513851715,
-              0.23708054807614823
+              -0.5596836180872322,
+              0.2265986505209857
             ]
           },
           "heading": {
@@ -656,34 +656,34 @@
             },
             "E2": {
               "count": 7,
-              "eligible": 55,
-              "rate": 0.12727272727272726
+              "eligible": 56,
+              "rate": 0.125
             },
             "E3": {
               "count": 1,
-              "eligible": 61,
-              "rate": 0.01639344262295082
+              "eligible": 62,
+              "rate": 0.016129032258064516
             },
             "E6": {
               "count": 0,
-              "eligible": 61,
+              "eligible": 62,
               "rate": 0.0
             },
             "E7": {
-              "count": 56,
-              "eligible": 56,
+              "count": 57,
+              "eligible": 57,
               "rate": 1.0
             }
           },
           "by_range": {
             "0-15m": {
-              "n": 17,
+              "n": 18,
               "candidate_counts": {
                 "E1": 0,
                 "E2": 1,
                 "E3": 0,
                 "E6": 0,
-                "E7": 17
+                "E7": 18
               }
             },
             "15-30m": {
@@ -709,12 +709,12 @@
           }
         },
         "Truck": {
-          "n": 8,
-          "median_base": -1.6654749999999998,
+          "n": 7,
+          "median_base": -1.6112,
           "median_size": {
-            "l": 4.81115,
-            "w": 1.9291,
-            "h": 1.9567999999999999
+            "l": 4.9404,
+            "w": 1.9315,
+            "h": 2.2382
           },
           "inside_table_ratio": 1.0,
           "outside_size_ratio": {
@@ -731,29 +731,29 @@
               "above": 0.0
             }
           },
-          "median_point_count": 402.5,
+          "median_point_count": 157.0,
           "ground": {
-            "n": 6,
+            "n": 5,
             "missing": 2,
-            "median_residual": -0.08030852108001718,
+            "median_residual": -0.2782918018341065,
             "positive_ratio": 0.0,
-            "negative_ratio": 0.16666666666666666
+            "negative_ratio": 0.2
           },
           "xy": {
-            "n": 8,
+            "n": 7,
             "median_vector_kitti": [
-              -0.07930177693367008,
-              0.20748667421340972
+              -0.5383301993370057,
+              0.07548173465728761
             ],
             "median_vector_vf": [
-              0.20748667421340972,
-              0.07930177693367008
+              0.07548173465728761,
+              0.5383301993370057
             ],
-            "median_norm": 0.22212494637248467,
-            "coherent_ratio": 0.25,
+            "median_norm": 0.5435962617467981,
+            "coherent_ratio": 0.42857142857142855,
             "median_vector_local": [
-              -0.5502896395379314,
-              -0.16199909421154357
+              -0.5408956609886306,
+              0.054118201270605376
             ]
           },
           "heading": {
@@ -769,34 +769,34 @@
             },
             "E2": {
               "count": 1,
-              "eligible": 6,
-              "rate": 0.16666666666666666
+              "eligible": 5,
+              "rate": 0.2
             },
             "E3": {
               "count": 0,
-              "eligible": 8,
+              "eligible": 7,
               "rate": 0.0
             },
             "E6": {
               "count": 0,
-              "eligible": 8,
+              "eligible": 7,
               "rate": 0.0
             },
             "E7": {
-              "count": 8,
-              "eligible": 8,
+              "count": 7,
+              "eligible": 7,
               "rate": 1.0
             }
           },
           "by_range": {
             "0-15m": {
-              "n": 3,
+              "n": 2,
               "candidate_counts": {
                 "E1": 0,
                 "E2": 0,
                 "E3": 0,
                 "E6": 0,
-                "E7": 3
+                "E7": 2
               }
             },
             "15-30m": {
@@ -1169,11 +1169,11 @@
           "evidence": {
             "classes": {
               "Car": {
-                "n": 55,
+                "n": 56,
                 "missing": 6,
-                "median_residual": 0.07913370018005361,
-                "positive_ratio": 0.03636363636363636,
-                "negative_ratio": 0.09090909090909091,
+                "median_residual": 0.07984950304031369,
+                "positive_ratio": 0.03571428571428571,
+                "negative_ratio": 0.08928571428571429,
                 "peer_median_residual": 0.07846454315185536,
                 "peer_lots": [
                   "lo1",
@@ -1182,23 +1182,23 @@
                   "lo5",
                   "lo6"
                 ],
-                "peer_difference": 0.0006691570281982528,
-                "same_sign_ratio": 0.03636363636363636,
+                "peer_difference": 0.0013849598884583258,
+                "same_sign_ratio": 0.03571428571428571,
                 "candidate": false,
                 "status": "below_threshold",
                 "reference_base": -1.74,
                 "reference_base_warning": false
               },
               "Truck": {
-                "n": 6,
+                "n": 5,
                 "missing": 2,
-                "median_residual": -0.08030852108001718,
+                "median_residual": -0.2782918018341065,
                 "positive_ratio": 0.0,
-                "negative_ratio": 0.16666666666666666,
+                "negative_ratio": 0.2,
                 "peer_median_residual": null,
                 "peer_lots": [],
                 "peer_difference": null,
-                "same_sign_ratio": 0.16666666666666666,
+                "same_sign_ratio": 0.2,
                 "candidate": false,
                 "status": "insufficient_samples",
                 "reference_base": -1.65,
@@ -1266,10 +1266,10 @@
             "min_class_n": 10,
             "min_peer_lots": 2,
             "requires_visual_confirmation": true,
-            "median_base_car": -1.75265,
-            "n_car": 61,
-            "median_base_truck": -1.6654749999999998,
-            "n_truck": 8,
+            "median_base_car": -1.757475,
+            "n_car": 62,
+            "median_base_truck": -1.6112,
+            "n_truck": 7,
             "median_base_bus": -1.3993000000000002,
             "n_bus": 2,
             "median_base_cyclist": -1.4419749999999998,
@@ -1285,10 +1285,10 @@
           "evidence": {
             "classes": {
               "Car": {
-                "n": 61,
+                "n": 62,
                 "axes": {
                   "l": {
-                    "median": 4.3863,
+                    "median": 4.37525,
                     "table_range": [
                       3.8,
                       5.3
@@ -1296,11 +1296,11 @@
                     "direction": null,
                     "outside_same_side_ratio": 0.0,
                     "peer_median": 4.0191,
-                    "relative_difference": 0.09136373815033227,
+                    "relative_difference": 0.08861436640043796,
                     "candidate": false
                   },
                   "w": {
-                    "median": 1.8267,
+                    "median": 1.8279,
                     "table_range": [
                       1.7,
                       2.1
@@ -1308,11 +1308,11 @@
                     "direction": null,
                     "outside_same_side_ratio": 0.0,
                     "peer_median": 1.7367,
-                    "relative_difference": 0.0518224218345138,
+                    "relative_difference": 0.05251338745897405,
                     "candidate": false
                   },
                   "h": {
-                    "median": 1.559,
+                    "median": 1.55995,
                     "table_range": [
                       1.4,
                       2.1
@@ -1320,7 +1320,7 @@
                     "direction": null,
                     "outside_same_side_ratio": 0.0,
                     "peer_median": 1.4958,
-                    "relative_difference": 0.04225163791950792,
+                    "relative_difference": 0.04288674956544991,
                     "candidate": false
                   }
                 },
@@ -1335,10 +1335,10 @@
                 "status": "below_threshold"
               },
               "Truck": {
-                "n": 8,
+                "n": 7,
                 "axes": {
                   "l": {
-                    "median": 4.81115,
+                    "median": 4.9404,
                     "table_range": [
                       2.0,
                       16.0
@@ -1350,7 +1350,7 @@
                     "candidate": false
                   },
                   "w": {
-                    "median": 1.9291,
+                    "median": 1.9315,
                     "table_range": [
                       1.5,
                       2.6
@@ -1362,7 +1362,7 @@
                     "candidate": false
                   },
                   "h": {
-                    "median": 1.9567999999999999,
+                    "median": 2.2382,
                     "table_range": [
                       0.8,
                       4.1
@@ -1535,20 +1535,20 @@
           "evidence": {
             "classes": {
               "Car": {
-                "n": 56,
+                "n": 57,
                 "median_vector_kitti": [
-                  -0.6084303114891052,
-                  -0.08680845794677783
+                  -0.5538512022018431,
+                  -0.06954462585449228
                 ],
                 "median_vector_vf": [
-                  -0.08680845794677783,
-                  0.6084303114891052
+                  -0.06954462585449228,
+                  0.5538512022018431
                 ],
-                "median_norm": 0.6145918583172307,
-                "coherent_ratio": 0.48214285714285715,
+                "median_norm": 0.5582003306749901,
+                "coherent_ratio": 0.47368421052631576,
                 "median_vector_local": [
-                  -0.4916426513851715,
-                  0.23708054807614823
+                  -0.5596836180872322,
+                  0.2265986505209857
                 ],
                 "peer_vector_vf": [
                   -0.11104788398742671,
@@ -1561,25 +1561,25 @@
                   "lo5",
                   "lo6"
                 ],
-                "peer_difference_m": 0.5108435263812038,
+                "peer_difference_m": 0.45757512916866006,
                 "candidate": false,
                 "status": "below_threshold"
               },
               "Truck": {
-                "n": 8,
+                "n": 7,
                 "median_vector_kitti": [
-                  -0.07930177693367008,
-                  0.20748667421340972
+                  -0.5383301993370057,
+                  0.07548173465728761
                 ],
                 "median_vector_vf": [
-                  0.20748667421340972,
-                  0.07930177693367008
+                  0.07548173465728761,
+                  0.5383301993370057
                 ],
-                "median_norm": 0.22212494637248467,
-                "coherent_ratio": 0.25,
+                "median_norm": 0.5435962617467981,
+                "coherent_ratio": 0.42857142857142855,
                 "median_vector_local": [
-                  -0.5502896395379314,
-                  -0.16199909421154357
+                  -0.5408956609886306,
+                  0.054118201270605376
                 ],
                 "peer_vector_vf": null,
                 "peer_lots": [],
@@ -2077,7 +2077,7 @@
                 "median_residual": 0.04915732269287121,
                 "positive_ratio": 0.12307692307692308,
                 "negative_ratio": 0.1076923076923077,
-                "peer_median_residual": 0.07913370018005361,
+                "peer_median_residual": 0.07984950304031369,
                 "peer_lots": [
                   "lo1",
                   "lo2",
@@ -2085,7 +2085,7 @@
                   "lo5",
                   "lo6"
                 ],
-                "peer_difference": 0.029976377487182404,
+                "peer_difference": 0.030692180347442477,
                 "same_sign_ratio": 0.12307692307692308,
                 "candidate": false,
                 "status": "below_threshold",
@@ -3077,7 +3077,7 @@
                   0.16454488192269523
                 ],
                 "peer_vector_vf": [
-                  -0.08680845794677783,
+                  -0.06954462585449228,
                   0.09816218719482439
                 ],
                 "peer_lots": [
@@ -3087,7 +3087,7 @@
                   "lo5",
                   "lo6"
                 ],
-                "peer_difference_m": 0.06732238997385458,
+                "peer_difference_m": 0.07528130480179429,
                 "candidate": false,
                 "status": "below_threshold"
               },
@@ -3957,7 +3957,7 @@
           "median_residual": 0.07846454315185536,
           "positive_ratio": 0.22413793103448276,
           "negative_ratio": 0.1206896551724138,
-          "peer_median_residual": 0.07913370018005361,
+          "peer_median_residual": 0.07984950304031369,
           "peer_lots": [
             "lo1",
             "lo2",
@@ -3965,7 +3965,7 @@
             "lo4",
             "lo5"
           ],
-          "peer_difference": 0.0006691570281982528,
+          "peer_difference": 0.0013849598884583258,
           "same_sign_ratio": 0.22413793103448276,
           "candidate": false,
           "status": "below_threshold",

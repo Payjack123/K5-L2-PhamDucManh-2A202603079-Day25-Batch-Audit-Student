@@ -101,3 +101,10 @@ Sau lo4, các tệp cuối đang dùng là lo1_fixed.json, lo4_fixed.json và lo
 Bảy lượt thực tế mới (sáu box, một lần mở lại) đã ghi trong audit_log.csv. Xóa ba Cyclist bao cây/bụi pp676/231/658; riêng pp732/s04f15 sửa KITTI y thêm 0,3718 m, số điểm trong box 64 → 101, giữ 62/64 điểm cũ. pp823/s03f49 sửa occluded=true vì hàng rào che phần dưới. Không đổi yaw hoặc dịch toàn class từ vector trung vị. Ba frame đầu và các job khác giữ nguyên trong phiên này; bản lo1 xuất khớp 150 shape đã lưu.
 
 Đo lại sau lo1: 985 box trong 50 m; 1078 dòng cờ trên 831 box, còn ứng viên lo1 L-XY và lo6 L-Z. Các số 988/1085 ở phần lo4 phía trên là mốc trước phiên lo1. Tổng nhật ký mới 23 lượt; lượt cũ chưa rõ, không khẳng định còn 17 lượt hoặc đã tuân thủ ngân sách 40. Sự kiện CVAT không đủ dựng lại số lượt soi. QC cuối chưa thực hiện.
+
+
+## Kiểm và lưu lo2
+
+Đã xem năm mẫu theo phân bổ điều chỉnh. Đổi SUV shape6813/s04f12 từ Truck sang Car, đánh dấu che khuất cho shape6827/6715/6811; giữ mọi tọa độ, góc và kích thước. Đối chứng Car shape6804 có vật thật và footprint phù hợp trong phạm vi quan sát. Hai Bus và số Truck ít chưa đủ kết luận lỗi cả class; không giãn Bus chỉ để lọt Bảng 4.3. Các thuộc tính pp_id gốc của năm box đều trống; CVAT-xxxx chỉ là mã truy vết nội bộ, không phải pp_id gốc.
+
+Hiện đo trên bản xuất CVAT của lo1, lo2, lo4, lo6; các lô chưa xuất dùng prelabel.json gốc. Sau đo có 985 box trong 50 m, 1078 dòng cờ trên 831 box khác nhau. Nhật ký có 28 lượt kiểm mới (lo1=7, lo2=5, lo4=6, lo6=10); lượt cũ ba frame đầu lo1 vẫn chưa rõ. Không dùng tổng này để khẳng định đã tuân thủ ngân sách 40. Các lô/mục còn chờ: lo3, lo5; QC cuối chưa làm.

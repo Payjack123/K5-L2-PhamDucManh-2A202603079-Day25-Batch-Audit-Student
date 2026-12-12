@@ -105,3 +105,10 @@ Giữ nguyên ngưỡng H2 trên 15% và đối chứng ngẫu nhiên s03f52 pp1
 Giữ nguyên ngưỡng T2 và ba frame đầu đã lưu. Bảy lượt mới gồm bốn mẫu theo kế hoạch, một lần mở lại bản thử riêng pp732/s04f15 và hai box khác pp658/s05f39, pp823/s03f49. Ba mẫu là cây/bụi được xóa; chỉ sửa y riêng pp732 và thuộc tính che khuất pp823. Chưa đủ bằng chứng giữ dịch toàn class Cyclist.
 
 Điều chuyển một lượt mục tiêu Cyclist tương lai của lo2 sang lần mở lại ở lo1; lo2 giữ Bus, Truck, đối chứng ngẫu nhiên và hai mẫu kiểm bổ sung. Phân bổ các lượt mới: lo1=7, lo2=5, lo3=6, lo4=6, lo5=6, lo6=10, tổng 40. Đây là kế hoạch phần mới, chưa chứng minh tổng thực tế không vượt 40 vì các lượt cũ ở ba frame đầu lo1 chưa xác định. Nhật ký hiện có 23 lượt mới. Sự kiện CVAT ghi 68 lệnh xóa và một lần vẽ nhưng không đủ định danh lượt soi; không dùng số lệnh xóa thay số lượt mở.
+
+
+### Bổ sung phiên kiểm lo2 · thay đổi 09:42 ngày 12/12/2026 (Asia/Saigon)
+
+Lo2 dùng năm lượt: Bus shape6827, Truck shape6715, đối chứng Car shape6804 theo seed, hai mẫu khác Bus6811 và Truck6813. Mẫu Cyclist6750 được hoãn theo phân bổ đã ghi ở phiên lo1. Chỉ sửa class/che khuất ở bốn box đã thấy; không thay ngưỡng T2 hoặc suy rộng phép sửa hình học.
+
+Đã ghi thêm 5 lượt, tổng nhật ký mới 28; lượt cũ lo1 vẫn chưa xác định, không kết luận đây là toàn bộ ngân sách thực tế. QC cuối chưa làm.

@@ -58,11 +58,11 @@ Các thao tác từng box ở T1 và ba frame đầu lo1 khác với giả thuy�
 
 ## 5. Kết quả đo lại và phần chưa kiểm
 
-Sau khi dùng lo1_fixed.json, lo4_fixed.json và lo6_fixed.json, còn 985 box trong 50 m, 1078 dòng cảnh báo trên 831 box. Lo1 vẫn có ứng viên L-XY và lo6 vẫn có ứng viên L-Z. Việc số cờ giảm từ 1228 xuống 1078 xảy ra cùng các thao tác xóa/sửa ở lo1, lo4 và lo6, không tự chứng minh chất lượng tăng. Không xóa hay dịch thêm box để làm hết cờ.
+Sau khi dùng các bản xuất hiện tại, còn 985 box trong 50 m, 1078 dòng cảnh báo trên 831 box. Lo1 còn ứng viên L-XY và lo6 còn L-Z; giảm cờ không chứng minh chất lượng tăng. Không xóa hay dịch thêm box để làm hết cờ.
 
-Nguồn đo lại: batch_report_sau_sua.json; lo1, lo4 và lo6 dùng tệp đã xuất từ CVAT; lo2, lo3 và lo5 vẫn dùng prelabel.json gốc. Đó chưa phải kết quả QC hoặc quyết định Release.
+Nguồn đo lại: batch_report_sau_sua.json; Hiện đo trên bản xuất CVAT của lo1, lo2, lo4, lo6; các lô chưa xuất dùng prelabel.json gốc. Sau đo có 985 box trong 50 m, 1078 dòng cờ trên 831 box khác nhau. Nhật ký có 28 lượt kiểm mới (lo1=7, lo2=5, lo4=6, lo6=10); lượt cũ ba frame đầu lo1 vẫn chưa rõ. Không dùng tổng này để khẳng định đã tuân thủ ngân sách 40. Các lô/mục còn chờ: lo3, lo5; QC cuối chưa làm.
 
-Đã ghi 23 lượt kiểm mới: lo1=7, lo4=6, lo6=10, gồm bản thử và kiểm sau sửa. Các lượt được thực hiện theo quy trình ủy quyền, đối chiếu ảnh camera với góc nhìn LiDAR, không phải nhật ký tự soi trước đó của P1. Lượt cũ của ba frame đầu lo1 còn chưa rõ số lượng, nên không kết luận tổng thực tế là 23 hoặc còn 17 lượt. Lo2, lo3 và lo5 còn thiếu kiểm theo kế hoạch; dịch toàn class lo1 và kích thước lo4 chưa đủ bằng chứng; QC 60 box và tối thiểu tám box mỗi lô chưa làm. Có bốn phiếu: TK-1/TK-3 cần thêm bằng chứng; TK-2 đã sửa phần Car, còn nghi vấn Cyclist; TK-4 ghi tám E6 đã xác nhận và xóa ở lo1/lo4/lo6.
+Nhật ký hiện có 28 lượt mới; lượt cũ chưa xác định. QC 60 box và tối thiểu tám box mỗi lô chưa làm. Các phiếu trước phiên lo2: TK-1/TK-3 cần thêm bằng chứng; TK-2 đã sửa phần Car, còn nghi vấn Cyclist; TK-4 ghi tám E6 đã xác nhận và xóa ở lo1/lo4/lo6.
 
 ## 6. Phương pháp và kiểm chứng
 
@@ -104,3 +104,10 @@ Bảy lượt mới gồm sáu box khác nhau và một lần mở lại bản t
 Cyclist pp732/s04f15 có người và xe thật. Chỉ sửa KITTI y=1,9894 → 2,3612 m, dy=+0,3718 m; x/z, kích thước, yaw và class giữ nguyên. Bản thử được mở lại: hình chiếu phù hợp hơn, điểm trong box 64 → 101, giữ 62/64 điểm cũ. Đây là sửa riêng E7, không chứng minh vector dịch của cả class. Cyclist pp823/s03f49 bị hàng rào che bánh/phần dưới xe, đã sửa E8 bằng occluded=false → true, giữ nguyên hình học. Các mẫu cây/bụi và che khuất không đủ để giữ dịch toàn class dù T3 vẫn có L-XY.
 
 Lo1 hiện có 150 box: 118 Car, 24 Cyclist, 7 Pedestrian và 1 Truck. Đối chiếu API xác nhận ba frame đầu và tất cả shape ngoài năm shape nêu trên giữ nguyên so với đầu phiên này; các job khác cũng giữ nguyên. Việc chuẩn hóa bảy box đã xảy ra trước phiên này, không tính thành sửa mới ở ba frame đầu. Số lượt cũ vẫn chưa xác định: sự kiện CVAT có 68 lệnh xóa và một lần vẽ nhưng thiếu định danh lượt soi, không thể dùng chúng để dựng nhật ký quan sát. Chưa thực hiện QC cuối.
+
+
+## Kiểm và lưu lo2
+
+Đã xem năm mẫu theo phân bổ điều chỉnh. Đổi SUV shape6813/s04f12 từ Truck sang Car, đánh dấu che khuất cho shape6827/6715/6811; giữ mọi tọa độ, góc và kích thước. Đối chứng Car shape6804 có vật thật và footprint phù hợp trong phạm vi quan sát. Hai Bus và số Truck ít chưa đủ kết luận lỗi cả class; không giãn Bus chỉ để lọt Bảng 4.3. Các thuộc tính pp_id gốc của năm box đều trống; CVAT-xxxx chỉ là mã truy vết nội bộ, không phải pp_id gốc. Bản xuất lo2_fixed.json có 145 box.
+
+Hiện đo trên bản xuất CVAT của lo1, lo2, lo4, lo6; các lô chưa xuất dùng prelabel.json gốc. Sau đo có 985 box trong 50 m, 1078 dòng cờ trên 831 box khác nhau. Nhật ký có 28 lượt kiểm mới (lo1=7, lo2=5, lo4=6, lo6=10); lượt cũ ba frame đầu lo1 vẫn chưa rõ. Không dùng tổng này để khẳng định đã tuân thủ ngân sách 40. Các lô/mục còn chờ: lo3, lo5; QC cuối chưa làm.
