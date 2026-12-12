@@ -84,3 +84,13 @@ Cyclist pp487/s01f43 có người/xe hai bánh thật và được giữ sửa r
 Bản cuối `lo6_fixed.json` xuất từ job 50 có 189 box: 127 Car, 57 Cyclist và 5 Pedestrian. Phạm vi giữ lại: 119 box đổi z, ba box xóa; các x/y, kích thước, yaw, class của box giữ lại không đổi. API xác nhận toàn bộ các job khác không đổi trong phiên lo6. Bản xuất khớp toàn bộ 189 shape đã lưu. Kiểm trình duyệt thật đạt đủ 6/6 frame, mỗi frame đủ 7 camera, không có lỗi script bổ sung và không thay đổi annotation trong lúc kiểm.
 
 Lần đo trước phiên lo4, với lo1/lo6 đã xuất: 990 box trong 50 m, 1.090 dòng cờ trên 836 box. Lo1 còn L-XY; lo6 còn L-Z trên Cyclist: 54 nền hợp lệ, residual trung vị +0,5475 m. Tại thời điểm đó lo2–lo5 dùng pre-label gốc. Các số giảm không tự chứng minh lô đạt, vì có xóa box và chỉ giữ một phần phép sửa.
+
+## 9. Kiểm lo4 và loại bản thử tăng kích thước
+
+Đã ghi thêm sáu lượt kiểm: pp777/s02f06, đối chứng pp1/s03f52, pp691/s04f27, pp324/s02f27 và hai mẫu khác trên bản thử pp255/s02f06, pp792/s03f52. Hai mẫu mục tiêu ban đầu gần gốc cảm biến được thay bằng xe ngoài vùng ego từ dữ liệu số trước khi xem ảnh; đối chứng ngẫu nhiên giữ nguyên.
+
+Đã xóa hai E6: pp777 bao vùng xe mang cảm biến trên Cam01/Cam03; pp255 bao đảo giao thông/cột đường trên Cam05/Cam09. Các mẫu khác còn che khuất hoặc chưa tách được kích thước với vị trí, nên không gán OK/E3 khi chưa đủ bằng chứng. Bản lo4_fixed.json xuất từ job 48 có 168 box (133 Car, 30 Cyclist, 5 Pedestrian); chỉ hai shape bị xóa, hình học và thuộc tính của toàn bộ box giữ lại không đổi.
+
+Bản thử chỉ trong local/ tăng l/w/h 1/0,85, giữ đáy, trên 130 Car ngoài vùng sát cảm biến. Bản thử giữ toàn bộ điểm cũ và tăng điểm trong box 16.166 → 38.474, nhưng hai mẫu kiểm khác cho thấy E6 và che khuất, không đủ xác nhận phép sửa chung. Chưa từng áp dụng tăng kích thước lên CVAT. Ngưỡng H2 trên 15% giữ nguyên; chưa xác nhận L-SIZE.
+
+Sau lo4, các tệp cuối đang dùng là lo1_fixed.json, lo4_fixed.json và lo6_fixed.json; lo2/lo3/lo5 vẫn dùng pre-label gốc. Báo cáo sau sửa có 988 box trong 50 m, 1.085 dòng cờ trên 834 box. Vẫn còn L-XY ở lo1 và L-Z ở Cyclist lo6. Nhật ký mới có 16 lượt (lo4=6, lo6=10), chưa gồm lượt cũ lo1 chưa rõ; không suy ra ngân sách thực tế còn 24. QC và quyết định cuối chưa hoàn tất.

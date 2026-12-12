@@ -1,8 +1,55 @@
+# Báo cáo Day 25 · SOLO
 
-# Báo cáo nhóm · Day 25
+Mã vai P1 · hình thức cá nhân, phụ trách cả sáu lô. Phân công và thông tin thành viên ở [TEAM.md](../../TEAM.md). Đây là bản dự thảo tại mốc đã đo và xuất nhãn lo1/lo4/lo6; còn các mục kiểm trực quan, ngân sách và QC chưa hoàn tất.
 
-- Mã nhóm và level
-- Phân công trong [TEAM.md](../../TEAM.md)
-- Bảng 6 batch: chẩn đoán ban đầu, phép sửa giữ lại, kết quả QC, quyết định
-- Dẫn chứng trong [thư mục bài nộp](../../ket-qua/)
-- Kết luận sau phản biện và điều nhóm bỏ sót
+## 1. Mục tiêu và cách làm
+
+Tôi dùng thống kê theo class, khoảng cách và lô để chọn mẫu có mục tiêu thay vì sửa lần lượt mọi box. Kế hoạch T2 đã push ở commit `02761ad`; các ngưỡng giữ nguyên. Tất cả kết luận dưới đây tách số đo của script, thao tác đã lưu và phần chưa được xác nhận.
+
+## 2. Tiến độ có bằng chứng
+
+| Chặng | Kết quả đã có | Còn thiếu |
+| --- | --- | --- |
+| T1 | s05f01: 19 pre-label → 10 box được giữ; công sửa 4,0 | Day 24 v1 được chỉ định và lý do trực quan chi tiết |
+| T2 | Kế hoạch, giả thuyết, ngân sách 40 lượt; đã push | Đối chiếu lượt đã thực sự dùng |
+| T3 | 1060 box trong 50 m; 1228 dòng cờ trên 900 box; 11 kiểm tra đạt | Xác nhận cảnh báo bằng mẫu T4 |
+| T4 | Lo1 đã xuất 153 box; lo6 giữ hạ 118 Car và 1 Cyclist, xóa 3 E6, hoàn tác 53 phép thử; có 16 lượt kiểm thật (lo6=10, lo4=6); lo4 xóa 2 E6 và loại bản thử kích thước | Lượt cũ lo1, mẫu các lô còn lại và các trường hợp chưa đủ bằng chứng |
+| T5 | Báo cáo số liệu và bốn phiếu TK-1–TK-4 | Bằng chứng quan sát và mức lỗi cuối |
+| T6 | Chưa rút/kiểm mẫu QC cuối | Ít nhất 60 box, ít nhất 8 mỗi lô; quyết định và diagnosis.json |
+
+## 3. Sáu lô sau phần sửa đã lưu
+
+| Lô | Chẩn đoán ban đầu | Phép sửa đã giữ | Đo lại | QC / quyết định |
+| --- | --- | --- | --- | --- |
+| lo1 | Nghi L-XY trên Cyclist | Thao tác từng box ở ba frame đầu; chuẩn hóa 7 hộp đứng | Vẫn có ứng viên L-XY | Chưa hoàn tất |
+| lo2 | Chưa vượt ngưỡng; có class thiếu mẫu | Chưa sửa | Chưa vượt ngưỡng | Chưa hoàn tất |
+| lo3 | Chưa vượt ngưỡng | Chưa sửa | Chưa vượt ngưỡng | Chưa hoàn tất |
+| lo4 | Kích thước Car nhỏ, sát ngưỡng 15% | Xóa 2 E6; không giữ thử tăng kích thước 130 box | Còn 168 box; hình học các box giữ lại không đổi | Chưa hoàn tất |
+| lo5 | Chưa vượt ngưỡng | Chưa sửa | Chưa vượt ngưỡng | Chưa hoàn tất |
+| lo6 | Nghi L-Z trên Car/Cyclist | Giữ dz=-0,45 cho 118 Car và 1 Cyclist; xóa 3 E6; hoàn tác dịch cả class Cyclist | Car không còn đạt ngưỡng L-Z; Cyclist còn cảnh báo | Chưa hoàn tất |
+
+## 4. Sửa và kiểm chứng
+
+Tôi đã xác nhận có xóa box không thấy vật thật, chỉnh vị trí/kích thước và đổi class ở ba frame đầu lo1. Các thao tác đã Save được giữ trong bản xuất; lý do từng box và số lượt mở còn cần đối chiếu. Không suy ra số lượt soi từ số box đã xóa.
+
+Bảy box có roll/pitch khác 0 được chuyển về hộp đứng bao trọn tám góc cũ để phù hợp công cụ xuất. Tâm, yaw và class giữ nguyên. Số điểm trong bảy box từ 5852 thành 5901; toàn bộ điểm cũ được giữ. Riêng lần chuẩn hóa lo1, API xác nhận chỉ bảy shape thay đổi; các shape còn lại và job 46–51 không đổi tại thời điểm đó. Sau đó lo6 được xử lý trong phiên riêng. Phép này xử lý định dạng, chưa chứng minh nhãn đúng về mặt vật lý.
+
+Sau khi dùng bản lo1, lo4 và lo6 đã xuất, còn 988 box trong 50 m, 1085 dòng cờ trên 834 box. Cảnh báo lo1 và lo6 vẫn còn. Phần lo6 chỉ giữ phép hạ cho nhóm Car đủ điều kiện và một Cyclist đã xác nhận; 53 phép hạ thử Cyclist đã được hoàn tác. Chưa quyết định Release.
+
+## 5. Giới hạn và phần cần hoàn tất
+
+Nhật ký đã có 16 lượt kiểm mới (lo6=10, lo4=6), gồm hai lượt mở lại ở lo6; ảnh camera và LiDAR đã được đối chiếu theo quy trình ủy quyền. Các lượt cũ lo1 chưa xác định, nên tổng ngân sách thực tế vẫn chưa rõ. Các lô chưa kiểm còn thiếu xác nhận camera, mức lỗi và nguyên nhân gốc. QC chưa thực hiện, nên chưa có tỷ lệ lỗi, số lỗi nặng/đáng kể hoặc phán quyết cuối. Làm cá nhân nên chưa có kiểm tra độc lập giữa ba người.
+
+Kết quả sau phản biện và điều bỏ sót sẽ được bổ sung sau lượt kiểm thực tế; hiện chưa có phản biện để ghi thành kết luận.
+
+Nguồn: [báo cáo lỗi](../../ket-qua/model_defect_report.md), [ghi chú script](../../ket-qua/script_note.md), [nhật ký sửa](../../ket-qua/fix_log.csv), [phiếu lỗi](../../ket-qua/tickets/). Bài nộp chỉ dùng văn bản và số liệu nhãn.
+
+
+## 6. Kiểm sau sửa lo6
+
+Car pp81 là mẫu khác với các Car dùng quyết định phép hạ; độ cao sau sửa phù hợp hơn. Cyclist pp152 cũng là mẫu khác nhưng phát hiện E6 do bụi cây, nên đã xóa và thu hẹp phép sửa. Cyclist pp487 được mở lại để xem phép sửa riêng, không tính là mẫu độc lập với chính lượt trước. Bản cuối lo6 có 189 box; phần Car cải thiện residual trung vị +0,5178 → +0,0785 m. Cyclist còn cảnh báo và các ngoại lệ cần QC, chưa xem đây là lô đã đạt.
+
+
+## 7. Kiểm lo4
+
+Đã xem sáu box theo kế hoạch điều chỉnh có ghi lý do. Chỉ xóa pp777 và pp255/s02f06 vì là vùng xe mang cảm biến và đảo giao thông/cột đường; bản xuất còn 168 box. Bản thử tăng kích thước 130 Car chỉ nằm trong local/, chưa từng được đưa lên CVAT. Dù giữ toàn bộ điểm cũ và tăng điểm trong box từ 16.166 lên 38.474, các mẫu độc lập không đủ xác nhận do E6 và che khuất; vì vậy không giữ phép tăng kích thước. Chưa gán L-SIZE, chưa coi các lượt chưa rõ là OK và chưa chốt QC.
